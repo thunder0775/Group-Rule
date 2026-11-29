@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:07:51+00:00",
+  "generated_at": "2026-11-29T07:52:03+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1059,7 +1059,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 959361,
-          "sha256": "3f98376d7132c0e13ff14628b03e5a0ee038feb1a6e652ae17c21d0a092bad0d",
+          "sha256": "db6d3c7d40ed5339289e2a5e0184bb39f434777ba11069f26e6fbd9703e4cf71",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
           "rules": 27551,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1403997,
-          "sha256": "e2deadcf329ee82497e1d07a944a68dda3fd1ba7c706857c337fc1130d11fc5c",
+          "sha256": "f471b942ec9311cb1ee294be30c0b4d7385e682e7694e6e30f6d95b88ee0c3f3",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 48953,
@@ -1133,7 +1133,7 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 161746,
+      "rule_count": 162111,
       "previous_count": 161746,
       "healthy_sources": 4,
       "sources": [
@@ -1179,15 +1179,15 @@
           "policy_filter": "REJECT",
           "min_rules": 1,
           "previous_source_rules": 204788,
-          "considered_lines": 204788,
+          "considered_lines": 205161,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 8595096,
-          "sha256": "8912b7e5cc5fcc5c5b8703396d90f13f6b30e6863661a9b3872fc67ea144d804",
+          "bytes": 8610200,
+          "sha256": "88f1c0e8127a08f2c002735f931e87c7f9ab8bc3f165ad98102953ef3955cbe6",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 204788,
+          "rules": 205161,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 45009
+      "reject_proxy_overlap_removed": 45018
     },
     "reject/privacy": {
       "state": "updated",
@@ -1277,7 +1277,7 @@
     "service": 2106,
     "global": 51286,
     "china": 120214,
-    "reject": 161935
+    "reject": 162300
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -24370,7 +24370,7 @@
       "type_counts": {
         "DOMAIN": 782,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 160179,
+        "DOMAIN-SUFFIX": 160544,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24398,7 +24398,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 7201,
+    "count": 7202,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -29024,12 +29024,12 @@
     "cidr_rule_count": 9951
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 45010,
+    "removed_count": 45019,
     "per_item": {
       "advertising": {
-        "before": 206755,
-        "after": 161746,
-        "removed": 45009
+        "before": 207129,
+        "after": 162111,
+        "removed": 45018
       },
       "privacy": {
         "before": 20,
@@ -32482,7 +32482,7 @@
       "service": 2106,
       "global": 51286,
       "china": 120214,
-      "reject": 161935
+      "reject": 162300
     }
   },
   "config_audit": [],
@@ -32507,7 +32507,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 7201
+        "count": 7202
       },
       {
         "severity": "INFO",
@@ -32517,7 +32517,7 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 45010
+        "count": 45019
       },
       {
         "severity": "INFO",
@@ -32530,28 +32530,28 @@
     "exact_duplicate_occurrences": 2231,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1927,
-    "semantic_domain_redundancy_count": 7201,
+    "semantic_domain_redundancy_count": 7202,
     "semantic_cidr_redundancy_count": 506,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 45010,
+    "reject_proxy_overlap_removed": 45019,
     "child_policy_split_count": 0,
     "child_collapsed_count": 875
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111256,
+    "output_rules": 111257,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 322,
+      "proxy_category_overlap": 321,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 54662,
+    "proxy_domain_evidence_rules": 54623,
     "foreign_tld_count": 829
   }
 }
