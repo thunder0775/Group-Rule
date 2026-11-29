@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:52:03+00:00",
+  "generated_at": "2026-11-29T10:21:12+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1403997,
-          "sha256": "f471b942ec9311cb1ee294be30c0b4d7385e682e7694e6e30f6d95b88ee0c3f3",
+          "sha256": "0f4a0a60e15d3eb243d6bb8aa01e7b9661b8c70018c631ca63d3918f25a7ce15",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 48953,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1133,8 +1133,8 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 162111,
-      "previous_count": 161746,
+      "rule_count": 162110,
+      "previous_count": 162111,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1161,15 +1161,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 204783,
-          "considered_lines": 204783,
+          "considered_lines": 205156,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7161411,
-          "sha256": "ac9d8666e83cac65797feefb2184e3e580934fe7f23c66e686629e5b327f49fe",
+          "bytes": 7173904,
+          "sha256": "3040e90fc76af8f00b26c4860fb1d23f3237521410e21fd4f14dc3aa6aff488d",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 204783,
+          "rules": 205156,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 204788,
+          "previous_source_rules": 205161,
           "considered_lines": 205161,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1277,7 +1277,7 @@
     "service": 2106,
     "global": 51286,
     "china": 120214,
-    "reject": 162300
+    "reject": 162299
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -24370,7 +24370,7 @@
       "type_counts": {
         "DOMAIN": 782,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 160544,
+        "DOMAIN-SUFFIX": 160543,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24398,7 +24398,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 7202,
+    "count": 7201,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -29027,8 +29027,8 @@
     "removed_count": 45019,
     "per_item": {
       "advertising": {
-        "before": 207129,
-        "after": 162111,
+        "before": 207128,
+        "after": 162110,
         "removed": 45018
       },
       "privacy": {
@@ -32482,7 +32482,7 @@
       "service": 2106,
       "global": 51286,
       "china": 120214,
-      "reject": 162300
+      "reject": 162299
     }
   },
   "config_audit": [],
@@ -32507,7 +32507,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 7202
+        "count": 7201
       },
       {
         "severity": "INFO",
@@ -32530,7 +32530,7 @@
     "exact_duplicate_occurrences": 2231,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1927,
-    "semantic_domain_redundancy_count": 7202,
+    "semantic_domain_redundancy_count": 7201,
     "semantic_cidr_redundancy_count": 506,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
@@ -32542,16 +32542,16 @@
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 54623,
+    "proxy_domain_evidence_rules": 54662,
     "foreign_tld_count": 829
   }
 }
