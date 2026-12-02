@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:31:05+00:00",
+  "generated_at": "2026-12-02T09:40:23+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1403997,
-          "sha256": "c8e6a89ad2f331caa803aa8e6a0b16237db3333392b6af57ace620d5c7b60383",
+          "sha256": "928f4e23e3ff71091cfa657f584eb5e7363cb4803cd436274d53d7035120a8c6",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 48953,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1116,12 +1116,12 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 0,
-          "considered_lines": 110251,
-          "malformed_lines": 110251,
+          "considered_lines": 110257,
+          "malformed_lines": 110257,
           "invalid_ratio": 1.0,
           "status_code": 200,
-          "bytes": 2277951,
-          "sha256": "90575b69cf5f8acd8aa70ddeb9752fbbc170c81d525a920b023a7049e94967b6",
+          "bytes": 2278065,
+          "sha256": "74bb332aadf21c7c1a8822900b94be5759fe76971a0089c5903c4c2c620a3a7d",
           "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
           "content_type": "text/plain; charset=utf-8",
           "rules": 0,
@@ -32542,16 +32542,16 @@
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 54624,
+    "proxy_domain_evidence_rules": 54663,
     "foreign_tld_count": 829
   }
 }
