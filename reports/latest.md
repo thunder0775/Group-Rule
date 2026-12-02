@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-02T09:40:23+00:00`
+生成时间：`2026-12-02T21:56:00+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -20,22 +20,22 @@
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`45776`
+- reject 与代理域重叠已剔除：`45782`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`875`
+- 子域并入父分类：`874`
 
 ## 分类统计
 
 - `ai`：81 条
 - `streaming`：1804 条
 - `social`：769 条
-- `developer`：167 条
+- `developer`：166 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：2106 条
-- `global`：51287 条
+- `service`：2107 条
+- `global`：51288 条
 - `china`：120214 条
-- `reject`：164296 条
+- `reject`：164643 条
 
 ## 闸门结果
 
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`506`
 
 ## reject 代理域重叠清理
 
-剔除条数：`45776`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`45782`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`506`
 
 ## 子域并入父分类
 
-移动条数：`875`
+移动条数：`874`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
@@ -270,7 +270,7 @@ CIDR 父网覆盖子网：`506`
 - `DOMAIN,antigravity-pa.googleapis.com`：`global/proxy` → `service/google`
 - `DOMAIN,antigravity.googleapis.com`：`global/proxy` → `service/google`
 - `DOMAIN,api.viu.now.com`：`global/proxy` → `streaming/max`
-- `DOMAIN,apple.com.akadns.net`：`global/proxy` → `developer/developer`
+- `DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net`：`global/proxy` → `developer/developer`
 
 ## 跨分类冲突（最多 100 条）
 
@@ -383,8 +383,8 @@ CIDR 父网覆盖子网：`506`
 ## 中国直连安全过滤
 
 - 原始中国规则：`120528`
-- 发布中国域名规则：`111256`
+- 发布中国域名规则：`111257`
 - 移除非域名/关键词/IP规则：`8065`
 - 移除非 CN TLD：`841`
 - 移除显式海外回归域名：`2`
-- 移除与海外高优先级分类重叠：`322`
+- 移除与海外高优先级分类重叠：`321`
