@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:56:00+00:00",
+  "generated_at": "2026-12-03T12:09:07+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -515,7 +515,7 @@
     "developer/developer": {
       "state": "updated",
       "rule_count": 100,
-      "previous_count": 101,
+      "previous_count": 100,
       "healthy_sources": 1,
       "sources": [
         {
@@ -845,7 +845,7 @@
     "service/icloud": {
       "state": "updated",
       "rule_count": 59,
-      "previous_count": 57,
+      "previous_count": 59,
       "healthy_sources": 1,
       "sources": [
         {
@@ -853,7 +853,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 52,
+          "previous_source_rules": 53,
           "considered_lines": 53,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -871,7 +871,7 @@
     "service/microsoft": {
       "state": "updated",
       "rule_count": 871,
-      "previous_count": 872,
+      "previous_count": 871,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 52452,
-      "previous_count": 52451,
+      "previous_count": 52452,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27294,
+          "previous_source_rules": 27291,
           "considered_lines": 27291,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27552,
+          "previous_source_rules": 27549,
           "considered_lines": 27561,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1403997,
-          "sha256": "8867d4938af0dae813affc7f30311bf44422abe85401dd35a6aa011e4e611b63",
+          "sha256": "787d7fe10d796aae8950e4fe93f090a3bc7f3797eed26138d4b313185a49b2bd",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 48953,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1116,12 +1116,12 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 0,
-          "considered_lines": 110257,
-          "malformed_lines": 110257,
+          "considered_lines": 110261,
+          "malformed_lines": 110261,
           "invalid_ratio": 1.0,
           "status_code": 200,
-          "bytes": 2278065,
-          "sha256": "74bb332aadf21c7c1a8822900b94be5759fe76971a0089c5903c4c2c620a3a7d",
+          "bytes": 2278147,
+          "sha256": "d02f2c6690cc96f4603c8c8d53adef51a4f4f6ffcec9ff5febb88574a687f59c",
           "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
           "content_type": "text/plain; charset=utf-8",
           "rules": 0,
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 164454,
-      "previous_count": 164107,
+      "previous_count": 164454,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 207910,
+          "previous_source_rules": 208263,
           "considered_lines": 208263,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 207915,
+          "previous_source_rules": 208268,
           "considered_lines": 208268,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -32542,16 +32542,16 @@
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 54625,
+    "proxy_domain_evidence_rules": 54664,
     "foreign_tld_count": 829
   }
 }
