@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:22:48+00:00",
+  "generated_at": "2026-12-04T07:57:12+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -514,7 +514,7 @@
     },
     "developer/developer": {
       "state": "updated",
-      "rule_count": 100,
+      "rule_count": 99,
       "previous_count": 100,
       "healthy_sources": 1,
       "sources": [
@@ -844,7 +844,7 @@
     },
     "service/icloud": {
       "state": "updated",
-      "rule_count": 59,
+      "rule_count": 58,
       "previous_count": 59,
       "healthy_sources": 1,
       "sources": [
@@ -870,7 +870,7 @@
     },
     "service/microsoft": {
       "state": "updated",
-      "rule_count": 871,
+      "rule_count": 868,
       "previous_count": 871,
       "healthy_sources": 1,
       "sources": [
@@ -1026,8 +1026,8 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 52454,
-      "previous_count": 52452,
+      "rule_count": 51044,
+      "previous_count": 52454,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27291,
+          "previous_source_rules": 27293,
           "considered_lines": 27293,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27549,
+          "previous_source_rules": 27551,
           "considered_lines": 27563,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1072,15 +1072,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 48953,
-          "considered_lines": 48960,
+          "considered_lines": 47511,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 1403997,
-          "sha256": "87ba8db36682acb00f8adcfb03303e55b126cc914f01db86e5de9bd4789a7dbd",
+          "bytes": 1363224,
+          "sha256": "03e9990a863d2d5100f4de2f3d13ec65fc32098046ac4f824b11739db22fa679",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 48953,
+          "rules": 47511,
           "status": "ok",
           "redirect_host_changed": false
         }
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1133,8 +1133,8 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 164809,
-      "previous_count": 164454,
+      "rule_count": 164848,
+      "previous_count": 164809,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 208263,
+          "previous_source_rules": 208626,
           "considered_lines": 208626,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 208268,
+          "previous_source_rules": 208631,
           "considered_lines": 208631,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 45789
+      "reject_proxy_overlap_removed": 45750
     },
     "reject/privacy": {
       "state": "updated",
@@ -1271,13 +1271,13 @@
     "ai": 81,
     "streaming": 1804,
     "social": 769,
-    "developer": 166,
+    "developer": 165,
     "gaming": 723,
     "shopping": 453,
-    "service": 2107,
-    "global": 51290,
+    "service": 2103,
+    "global": 49914,
     "china": 120214,
-    "reject": 164998
+    "reject": 165037
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -2465,10 +2465,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,blizzard.com": [
-      "gaming",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,battlenet.com": [
       "gaming",
       "global"
     ],
@@ -4236,59 +4232,7 @@
       "global",
       "shopping"
     ],
-    "IP-CIDR,13.35.0.0/17": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,18.184.0.0/15": [
-      "global",
-      "shopping"
-    ],
     "IP-CIDR,18.194.0.0/15": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,18.208.0.0/13": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,18.232.0.0/14": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,52.200.0.0/13": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,52.58.0.0/15": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,52.74.0.0/16": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,52.77.0.0/16": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,52.84.0.0/15": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,54.156.0.0/14": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,54.226.0.0/15": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,54.230.156.0/22": [
-      "global",
-      "shopping"
-    ],
-    "IP-CIDR,54.93.0.0/16": [
       "global",
       "shopping"
     ],
@@ -5217,14 +5161,6 @@
       "shopping"
     ],
     "DOMAIN-SUFFIX,xoomcom.com": [
-      "global",
-      "shopping"
-    ],
-    "DOMAIN-KEYWORD,paypal": [
-      "global",
-      "shopping"
-    ],
-    "USER-AGENT,PayPal*": [
       "global",
       "shopping"
     ],
@@ -7332,10 +7268,6 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,busytrade.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,c7.net": [
       "china",
       "global"
@@ -7345,14 +7277,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,cdn2020.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,chuizi.net": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,cnabc.com": [
       "china",
       "global"
     ],
@@ -7388,10 +7312,6 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,duanzhihu.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,dy2018.com": [
       "china",
       "global"
@@ -7405,14 +7325,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,g8hh.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,galaxymacau.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,galstars.net": [
       "china",
       "global"
     ],
@@ -7440,19 +7352,7 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,happy-vpn.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,huaban.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,icntv.xyz": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,iddddg.com": [
       "china",
       "global"
     ],
@@ -7465,14 +7365,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,iplaysoft.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,istarshine.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,jiepang.com": [
       "china",
       "global"
     ],
@@ -7512,10 +7404,6 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,lidecheng.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,liuhanyu.com": [
       "china",
       "global"
@@ -7549,10 +7437,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,mtime.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,mysinablog.com": [
       "china",
       "global"
     ],
@@ -7592,19 +7476,11 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,ozxw.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,piaohua.com": [
       "china",
       "global"
     ],
     "DOMAIN-SUFFIX,pixivic.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,play-analytics.com": [
       "china",
       "global"
     ],
@@ -7648,14 +7524,6 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,teo-rum.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,thaicn.com": [
-      "china",
-      "global"
-    ],
     "DOMAIN-SUFFIX,tianyabook.com": [
       "china",
       "global"
@@ -7677,10 +7545,6 @@
       "global"
     ],
     "DOMAIN-SUFFIX,wenku8.com": [
-      "china",
-      "global"
-    ],
-    "DOMAIN-SUFFIX,wenweipo.com": [
       "china",
       "global"
     ],
@@ -12511,13 +12375,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,battlenet.com": {
-      "winner": "gaming",
-      "categories": [
-        "gaming",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,blizzardgearstore.com": {
       "winner": "gaming",
       "categories": [
@@ -15605,98 +15462,7 @@
         "shopping"
       ]
     },
-    "IP-CIDR,13.35.0.0/17": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,18.184.0.0/15": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
     "IP-CIDR,18.194.0.0/15": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,18.208.0.0/13": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,18.232.0.0/14": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,52.200.0.0/13": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,52.58.0.0/15": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,52.74.0.0/16": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,52.77.0.0/16": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,52.84.0.0/15": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,54.156.0.0/14": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,54.226.0.0/15": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,54.230.156.0/22": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "IP-CIDR,54.93.0.0/16": {
       "winner": "shopping",
       "categories": [
         "global",
@@ -17321,20 +17087,6 @@
       ]
     },
     "DOMAIN-SUFFIX,xoomcom.com": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "DOMAIN-KEYWORD,paypal": {
-      "winner": "shopping",
-      "categories": [
-        "global",
-        "shopping"
-      ]
-    },
-    "USER-AGENT,PayPal*": {
       "winner": "shopping",
       "categories": [
         "global",
@@ -21023,13 +20775,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,busytrade.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,c7.net": {
       "winner": "china",
       "categories": [
@@ -21045,20 +20790,6 @@
       ]
     },
     "DOMAIN-SUFFIX,cdn2020.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,chuizi.net": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,cnabc.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -21121,13 +20852,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,duanzhihu.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,dy2018.com": {
       "winner": "china",
       "categories": [
@@ -21150,20 +20874,6 @@
       ]
     },
     "DOMAIN-SUFFIX,g8hh.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,galaxymacau.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,galstars.net": {
       "winner": "china",
       "categories": [
         "china",
@@ -21212,28 +20922,7 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,happy-vpn.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,huaban.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,icntv.xyz": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,iddddg.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -21255,20 +20944,6 @@
       ]
     },
     "DOMAIN-SUFFIX,iplaysoft.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,istarshine.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,jiepang.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -21338,13 +21013,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,lidecheng.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,liuhanyu.com": {
       "winner": "china",
       "categories": [
@@ -21402,13 +21070,6 @@
       ]
     },
     "DOMAIN-SUFFIX,mtime.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,mysinablog.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -21478,13 +21139,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,ozxw.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,piaohua.com": {
       "winner": "china",
       "categories": [
@@ -21493,13 +21147,6 @@
       ]
     },
     "DOMAIN-SUFFIX,pixivic.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,play-analytics.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -21576,20 +21223,6 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,teo-rum.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,thaicn.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
     "DOMAIN-SUFFIX,tianyabook.com": {
       "winner": "china",
       "categories": [
@@ -21626,13 +21259,6 @@
       ]
     },
     "DOMAIN-SUFFIX,wenku8.com": {
-      "winner": "china",
-      "categories": [
-        "china",
-        "global"
-      ]
-    },
-    "DOMAIN-SUFFIX,wenweipo.com": {
       "winner": "china",
       "categories": [
         "china",
@@ -24153,7 +23779,7 @@
     },
     "developer/developer": {
       "type_counts": {
-        "DOMAIN": 5,
+        "DOMAIN": 4,
         "DOMAIN-SUFFIX": 95
       },
       "invalid_domains": [],
@@ -24273,7 +23899,6 @@
     },
     "service/icloud": {
       "type_counts": {
-        "DOMAIN": 1,
         "DOMAIN-SUFFIX": 58
       },
       "invalid_domains": [],
@@ -24282,9 +23907,9 @@
     },
     "service/microsoft": {
       "type_counts": {
-        "DOMAIN": 105,
+        "DOMAIN": 103,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 762,
+        "DOMAIN-SUFFIX": 761,
         "USER-AGENT": 3
       },
       "invalid_domains": [],
@@ -24338,13 +23963,12 @@
     },
     "global/proxy": {
       "type_counts": {
-        "DOMAIN": 2282,
-        "DOMAIN-KEYWORD": 49,
-        "DOMAIN-SUFFIX": 49886,
-        "IP-CIDR": 81,
-        "IP-CIDR6": 4,
+        "DOMAIN": 2273,
+        "DOMAIN-KEYWORD": 39,
+        "DOMAIN-SUFFIX": 48572,
+        "IP-CIDR": 13,
         "URL-REGEX": 145,
-        "USER-AGENT": 7
+        "USER-AGENT": 2
       },
       "invalid_domains": [],
       "invalid_cidrs": [],
@@ -24370,7 +23994,7 @@
       "type_counts": {
         "DOMAIN": 782,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 163242,
+        "DOMAIN-SUFFIX": 163281,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24398,7 +24022,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 7202,
+    "count": 6709,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -27018,7 +26642,7 @@
     ]
   },
   "semantic_cidr_audit": {
-    "count": 506,
+    "count": 457,
     "samples": [
       {
         "rule": "IP-CIDR,0.0.0.1/32",
@@ -28011,16 +27635,6 @@
         }
       },
       {
-        "rule": "IP-CIDR,120.232.181.162/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
-        }
-      },
-      {
         "rule": "IP-CIDR,120.240.95.37/32",
         "category": "reject",
         "item": "advertising",
@@ -28048,56 +27662,6 @@
         "covered_by": {
           "category": "reject",
           "item": "advertising"
-        }
-      },
-      {
-        "rule": "IP-CIDR,120.241.147.226/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
-        }
-      },
-      {
-        "rule": "IP-CIDR,120.253.253.226/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
-        }
-      },
-      {
-        "rule": "IP-CIDR,120.253.255.162/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
-        }
-      },
-      {
-        "rule": "IP-CIDR,120.253.255.34/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
-        }
-      },
-      {
-        "rule": "IP-CIDR,120.253.255.98/32",
-        "category": "global",
-        "item": "proxy",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "china",
-          "item": "domains"
         }
       },
       {
@@ -28731,26 +28295,6 @@
         }
       },
       {
-        "rule": "IP-CIDR,13.35.0.0/17",
-        "category": "shopping",
-        "item": "amazon",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
-        "rule": "IP-CIDR,13.35.23.0/24",
-        "category": "streaming",
-        "item": "netflix",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
         "rule": "IP-CIDR,13.35.23.0/24",
         "category": "streaming",
         "item": "netflix",
@@ -28921,26 +28465,6 @@
         }
       },
       {
-        "rule": "IP-CIDR,18.184.0.0/15",
-        "category": "shopping",
-        "item": "amazon",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
-        "rule": "IP-CIDR,18.184.138.224/27",
-        "category": "streaming",
-        "item": "netflix",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
         "rule": "IP-CIDR,18.184.138.224/27",
         "category": "streaming",
         "item": "netflix",
@@ -28956,28 +28480,8 @@
         "item": "netflix",
         "reason": "covered_by_parent_cidr",
         "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
-        "rule": "IP-CIDR,18.184.2.128/25",
-        "category": "streaming",
-        "item": "netflix",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
           "category": "shopping",
           "item": "amazon"
-        }
-      },
-      {
-        "rule": "IP-CIDR,18.184.203.128/27",
-        "category": "streaming",
-        "item": "netflix",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
         }
       },
       {
@@ -29001,35 +28505,155 @@
         }
       },
       {
-        "rule": "IP-CIDR,18.208.0.0/13",
-        "category": "shopping",
-        "item": "amazon",
-        "reason": "covered_by_parent_cidr",
-        "covered_by": {
-          "category": "global",
-          "item": "proxy"
-        }
-      },
-      {
         "rule": "IP-CIDR,18.209.113.240/28",
         "category": "streaming",
         "item": "netflix",
         "reason": "covered_by_parent_cidr",
         "covered_by": {
-          "category": "global",
-          "item": "proxy"
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,18.209.113.64/27",
+        "category": "streaming",
+        "item": "netflix",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,18.213.156.96/28",
+        "category": "streaming",
+        "item": "netflix",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,18.232.1.128/25",
+        "category": "streaming",
+        "item": "netflix",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,18.232.1.32/27",
+        "category": "streaming",
+        "item": "netflix",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,18.232.1.64/26",
+        "category": "streaming",
+        "item": "netflix",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "shopping",
+          "item": "amazon"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.153.103.224/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.166.52.24/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.166.52.24/32",
+        "category": "reject",
+        "item": "hijacking",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.166.52.24/32",
+        "category": "reject",
+        "item": "hijacking",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "reject",
+          "item": "advertising"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.168.41.175/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.76.155.58/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.76.162.60/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
+        }
+      },
+      {
+        "rule": "IP-CIDR,180.76.171.28/32",
+        "category": "reject",
+        "item": "advertising",
+        "reason": "covered_by_parent_cidr",
+        "covered_by": {
+          "category": "china",
+          "item": "domains"
         }
       }
     ],
-    "cidr_rule_count": 9951
+    "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 45790,
+    "removed_count": 45751,
     "per_item": {
       "advertising": {
         "before": 210598,
-        "after": 164809,
-        "removed": 45789
+        "after": 164848,
+        "removed": 45750
       },
       "privacy": {
         "before": 20,
@@ -30050,7 +29674,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 874,
+    "moved_count": 869,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -32476,13 +32100,13 @@
       "ai": 81,
       "streaming": 1804,
       "social": 769,
-      "developer": 166,
+      "developer": 165,
       "gaming": 723,
       "shopping": 453,
-      "service": 2107,
-      "global": 51290,
+      "service": 2103,
+      "global": 49914,
       "china": 120214,
-      "reject": 164998
+      "reject": 165037
     }
   },
   "config_audit": [],
@@ -32507,51 +32131,51 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 7202
+        "count": 6709
       },
       {
         "severity": "INFO",
         "reason": "semantic_cidr_redundancy",
-        "count": 506
+        "count": 457
       },
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 45790
+        "count": 45751
       },
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 874
+        "count": 869
       }
     ]
   },
   "global_quality": {
-    "exact_duplicate_occurrences": 2231,
+    "exact_duplicate_occurrences": 2197,
     "same_category_duplicate_rule_count": 144,
-    "cross_category_conflict_count": 1927,
-    "semantic_domain_redundancy_count": 7202,
-    "semantic_cidr_redundancy_count": 506,
+    "cross_category_conflict_count": 1893,
+    "semantic_domain_redundancy_count": 6709,
+    "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 45790,
+    "reject_proxy_overlap_removed": 45751,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 874
+    "child_collapsed_count": 869
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 54627,
+    "proxy_domain_evidence_rules": 53357,
     "foreign_tld_count": 817
   }
 }

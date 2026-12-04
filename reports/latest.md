@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-04T01:22:48+00:00`
+生成时间：`2026-12-04T07:57:12+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -12,30 +12,30 @@
 
 ## 总体质量
 
-- 精确重复出现次数：`2231`
+- 精确重复出现次数：`2197`
 - 同分类重复规则：`144`
-- 跨分类重复规则：`1927`
-- DOMAIN 语义冗余：`7202`
-- CIDR 语义冗余：`506`
+- 跨分类重复规则：`1893`
+- DOMAIN 语义冗余：`6709`
+- CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`45790`
+- reject 与代理域重叠已剔除：`45751`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`874`
+- 子域并入父分类：`869`
 
 ## 分类统计
 
 - `ai`：81 条
 - `streaming`：1804 条
 - `social`：769 条
-- `developer`：166 条
+- `developer`：165 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：2107 条
-- `global`：51290 条
+- `service`：2103 条
+- `global`：49914 条
 - `china`：120214 条
-- `reject`：164998 条
+- `reject`：165037 条
 
 ## 闸门结果
 
@@ -53,8 +53,8 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`7202`（排除裸 TLD）
-CIDR 父网覆盖子网：`506`
+DOMAIN 父子覆盖：`6709`（排除裸 TLD）
+CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
 
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`506`
 
 ## reject 代理域重叠清理
 
-剔除条数：`45790`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`45751`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`506`
 
 ## 子域并入父分类
 
-移动条数：`874`
+移动条数：`869`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
@@ -275,7 +275,6 @@ CIDR 父网覆盖子网：`506`
 ## 跨分类冲突（最多 100 条）
 
 - `DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net` → 胜出 `gaming`；涉及 gaming, service
-- `DOMAIN-KEYWORD,paypal` → 胜出 `shopping`；涉及 global, shopping
 - `DOMAIN-SUFFIX,003store.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,100classicbooks.com` → 胜出 `gaming`；涉及 gaming, global
 - `DOMAIN-SUFFIX,11222.com` → 胜出 `china`；涉及 china, global
@@ -374,6 +373,7 @@ CIDR 父网覆盖子网：`506`
 - `DOMAIN-SUFFIX,adsame.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adsmogo.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adsmogo.mobi` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,adsmogo.net` → 胜出 `reject`；涉及 china, reject
 
 ## 编译输出校验
 
@@ -383,8 +383,8 @@ CIDR 父网覆盖子网：`506`
 ## 中国直连安全过滤
 
 - 原始中国规则：`120528`
-- 发布中国域名规则：`111257`
+- 发布中国域名规则：`111256`
 - 移除非域名/关键词/IP规则：`8065`
 - 移除非 CN TLD：`841`
 - 移除显式海外回归域名：`2`
-- 移除与海外高优先级分类重叠：`321`
+- 移除与海外高优先级分类重叠：`322`
