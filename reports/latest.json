@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:01:08+00:00",
+  "generated_at": "2026-12-06T11:07:47+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 51055,
-      "previous_count": 51049,
+      "previous_count": 51055,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27299,
+          "previous_source_rules": 27305,
           "considered_lines": 27305,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27557,
+          "previous_source_rules": 27563,
           "considered_lines": 27575,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363375,
-          "sha256": "c417a619ab6a0bb0cc56843d0681533e7e5d6dd4821147c5cdac543428eae9f2",
+          "sha256": "357e49a29203ec8287266bb3a0e798045bfa6dbc57e0de1b842039cbeeb34861",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47516,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 165451,
-      "previous_count": 165095,
+      "previous_count": 165451,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 208802,
+          "previous_source_rules": 209169,
           "considered_lines": 209169,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 208807,
+          "previous_source_rules": 209174,
           "considered_lines": 209174,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -32144,16 +32144,16 @@
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53329,
+    "proxy_domain_evidence_rules": 53368,
     "foreign_tld_count": 817
   }
 }
