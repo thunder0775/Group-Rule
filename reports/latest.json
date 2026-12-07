@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:21:56+00:00",
+  "generated_at": "2026-12-07T01:27:08+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -184,7 +184,7 @@
     },
     "streaming/disney": {
       "state": "updated",
-      "rule_count": 177,
+      "rule_count": 178,
       "previous_count": 177,
       "healthy_sources": 1,
       "sources": [
@@ -774,7 +774,7 @@
     },
     "service/google": {
       "state": "updated",
-      "rule_count": 988,
+      "rule_count": 987,
       "previous_count": 988,
       "healthy_sources": 1,
       "sources": [
@@ -870,7 +870,7 @@
     },
     "service/microsoft": {
       "state": "updated",
-      "rule_count": 868,
+      "rule_count": 861,
       "previous_count": 868,
       "healthy_sources": 1,
       "sources": [
@@ -1026,7 +1026,7 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 51055,
+      "rule_count": 51075,
       "previous_count": 51055,
       "healthy_sources": 3,
       "sources": [
@@ -1072,15 +1072,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 47516,
-          "considered_lines": 47516,
+          "considered_lines": 47521,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 1363375,
-          "sha256": "a1008a27974c5aa1acd9a19e18364760c0a11f92d97444831652511a9b9be576",
+          "bytes": 1363364,
+          "sha256": "780a8b6b349bce1e4f4f39c5e4eabdd5719bfcb388a92f73a80f7a476cef91bf",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 47516,
+          "rules": 47521,
           "status": "ok",
           "redirect_host_changed": false
         }
@@ -1116,12 +1116,12 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 0,
-          "considered_lines": 110166,
-          "malformed_lines": 110166,
+          "considered_lines": 109482,
+          "malformed_lines": 109482,
           "invalid_ratio": 1.0,
           "status_code": 200,
-          "bytes": 2275950,
-          "sha256": "4e676012478149343ece65893b3907abc8c84609a118ec6b93239e5e0b53f77d",
+          "bytes": 2261199,
+          "sha256": "868d4c5c3cf6f51e084aa079b4ecd45986c0a880162e1dc507dc370bb1b90820",
           "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
           "content_type": "text/plain; charset=utf-8",
           "rules": 0,
@@ -1133,7 +1133,7 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 165451,
+      "rule_count": 165438,
       "previous_count": 165451,
       "healthy_sources": 4,
       "sources": [
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 45690
+      "reject_proxy_overlap_removed": 45703
     },
     "reject/privacy": {
       "state": "updated",
@@ -1269,15 +1269,15 @@
   },
   "compiled_counts": {
     "ai": 81,
-    "streaming": 1804,
+    "streaming": 1805,
     "social": 769,
     "developer": 165,
     "gaming": 723,
     "shopping": 453,
-    "service": 2103,
-    "global": 49925,
-    "china": 120216,
-    "reject": 165640
+    "service": 2095,
+    "global": 49944,
+    "china": 120217,
+    "reject": 165627
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -7532,6 +7532,10 @@
       "china",
       "global"
     ],
+    "DOMAIN-SUFFIX,tiqcdn.com": [
+      "china",
+      "global"
+    ],
     "DOMAIN-SUFFIX,tutuapp.com": [
       "china",
       "global"
@@ -8565,10 +8569,6 @@
       "reject"
     ],
     "DOMAIN-SUFFIX,tc911.vip": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tiqcdn.com": [
       "china",
       "reject"
     ],
@@ -21229,6 +21229,13 @@
         "global"
       ]
     },
+    "DOMAIN-SUFFIX,tiqcdn.com": {
+      "winner": "china",
+      "categories": [
+        "china",
+        "global"
+      ]
+    },
     "DOMAIN-SUFFIX,tutuapp.com": {
       "winner": "china",
       "categories": [
@@ -23042,13 +23049,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,tiqcdn.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,tkll12131nb.com": {
       "winner": "reject",
       "categories": [
@@ -23638,7 +23638,7 @@
     "streaming/disney": {
       "type_counts": {
         "DOMAIN": 5,
-        "DOMAIN-SUFFIX": 171,
+        "DOMAIN-SUFFIX": 172,
         "USER-AGENT": 1
       },
       "invalid_domains": [],
@@ -23853,7 +23853,7 @@
     },
     "service/google": {
       "type_counts": {
-        "DOMAIN": 129,
+        "DOMAIN": 128,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 849,
         "IP-CIDR": 2,
@@ -23885,7 +23885,7 @@
     },
     "service/microsoft": {
       "type_counts": {
-        "DOMAIN": 103,
+        "DOMAIN": 96,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 761,
         "USER-AGENT": 3
@@ -23941,9 +23941,9 @@
     },
     "global/proxy": {
       "type_counts": {
-        "DOMAIN": 2273,
+        "DOMAIN": 2283,
         "DOMAIN-KEYWORD": 39,
-        "DOMAIN-SUFFIX": 48583,
+        "DOMAIN-SUFFIX": 48593,
         "IP-CIDR": 13,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -23970,9 +23970,9 @@
     },
     "reject/advertising": {
       "type_counts": {
-        "DOMAIN": 782,
+        "DOMAIN": 780,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 163884,
+        "DOMAIN-SUFFIX": 163873,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24000,7 +24000,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6709,
+    "count": 6702,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -28626,12 +28626,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 45691,
+    "removed_count": 45704,
     "per_item": {
       "advertising": {
         "before": 211141,
-        "after": 165451,
-        "removed": 45690
+        "after": 165438,
+        "removed": 45703
       },
       "privacy": {
         "before": 20,
@@ -29652,7 +29652,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 869,
+    "moved_count": 862,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -32076,15 +32076,15 @@
     "problems": [],
     "counts": {
       "ai": 81,
-      "streaming": 1804,
+      "streaming": 1805,
       "social": 769,
       "developer": 165,
       "gaming": 723,
       "shopping": 453,
-      "service": 2103,
-      "global": 49925,
-      "china": 120216,
-      "reject": 165640
+      "service": 2095,
+      "global": 49944,
+      "china": 120217,
+      "reject": 165627
     }
   },
   "config_audit": [],
@@ -32109,7 +32109,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6709
+        "count": 6702
       },
       {
         "severity": "INFO",
@@ -32119,12 +32119,12 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 45691
+        "count": 45704
       },
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 869
+        "count": 862
       }
     ]
   },
@@ -32132,15 +32132,15 @@
     "exact_duplicate_occurrences": 2195,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1891,
-    "semantic_domain_redundancy_count": 6709,
+    "semantic_domain_redundancy_count": 6702,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 45691,
+    "reject_proxy_overlap_removed": 45704,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 869
+    "child_collapsed_count": 862
   },
   "direct_sanitization": {
     "input_rules": 120528,
@@ -32153,7 +32153,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53368,
+    "proxy_domain_evidence_rules": 53380,
     "foreign_tld_count": 817
   }
 }
