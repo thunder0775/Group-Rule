@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:55:59+00:00",
+  "generated_at": "2026-12-08T08:49:42+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1059,7 +1059,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 959776,
-          "sha256": "22db855efba460148ce9d715138b50ac491ff6d7ebcd69f95cd42abaaf2f6d99",
+          "sha256": "273c16e9f3ece97fbcd9a3af043494cfb1c15b64146b853f93821d4afacca752",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
           "rules": 27563,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363364,
-          "sha256": "f36d7bf6c0401453d25bb02c00498a1a49df6a290ab2f31f3aec76e9040869b2",
+          "sha256": "b67705691ddd14726a97cbd34935c0b5ed8f5fc8091afc0e74eeda83155a0368",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47521,
@@ -1133,7 +1133,7 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 165774,
+      "rule_count": 166919,
       "previous_count": 165774,
       "healthy_sources": 4,
       "sources": [
@@ -1161,15 +1161,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 209513,
-          "considered_lines": 209513,
+          "considered_lines": 210950,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7332182,
-          "sha256": "61876e7239887523bf6967008b1b03a90d444069525cb7078c323174946d066e",
+          "bytes": 7384750,
+          "sha256": "669863bf9ccace2a539cf45e57d46b57650f47ed0801f78e822a9368029a677b",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 209513,
+          "rules": 210950,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1179,15 +1179,15 @@
           "policy_filter": "REJECT",
           "min_rules": 1,
           "previous_source_rules": 209518,
-          "considered_lines": 209518,
+          "considered_lines": 210955,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 8798977,
-          "sha256": "0ab42a3db072618ecd5c406bf4189bca5708a6cbe59adb5f9edc752ab75ec06c",
+          "bytes": 8861604,
+          "sha256": "789e5174a4b58aca2dd464282244d361254590cd056eaaa927183721febee9cf",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 209518,
+          "rules": 210955,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 45711
+      "reject_proxy_overlap_removed": 46003
     },
     "reject/privacy": {
       "state": "updated",
@@ -1277,7 +1277,7 @@
     "service": 2095,
     "global": 49944,
     "china": 120217,
-    "reject": 165963
+    "reject": 167108
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -23972,7 +23972,7 @@
       "type_counts": {
         "DOMAIN": 780,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 164209,
+        "DOMAIN-SUFFIX": 165354,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24000,7 +24000,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6702,
+    "count": 6703,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -28626,12 +28626,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 45712,
+    "removed_count": 46004,
     "per_item": {
       "advertising": {
-        "before": 211485,
-        "after": 165774,
-        "removed": 45711
+        "before": 212922,
+        "after": 166919,
+        "removed": 46003
       },
       "privacy": {
         "before": 20,
@@ -28833,11 +28833,6 @@
       {
         "item": "advertising",
         "rule": "DOMAIN-SUFFIX,16ao.mathon.fr",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,16i6nuuc2ej.koelewijn.nl",
         "reason": "covered_by_proxy"
       },
       {
@@ -29643,6 +29638,11 @@
       {
         "item": "advertising",
         "rule": "DOMAIN-SUFFIX,316feq0nc.de",
+        "reason": "covered_by_proxy"
+      },
+      {
+        "item": "advertising",
+        "rule": "DOMAIN-SUFFIX,317796hmh.de",
         "reason": "covered_by_proxy"
       }
     ]
@@ -32084,7 +32084,7 @@
       "service": 2095,
       "global": 49944,
       "china": 120217,
-      "reject": 165963
+      "reject": 167108
     }
   },
   "config_audit": [],
@@ -32109,7 +32109,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6702
+        "count": 6703
       },
       {
         "severity": "INFO",
@@ -32119,7 +32119,7 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 45712
+        "count": 46004
       },
       {
         "severity": "INFO",
@@ -32132,13 +32132,13 @@
     "exact_duplicate_occurrences": 2195,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1891,
-    "semantic_domain_redundancy_count": 6702,
+    "semantic_domain_redundancy_count": 6703,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 45712,
+    "reject_proxy_overlap_removed": 46004,
     "child_policy_split_count": 0,
     "child_collapsed_count": 862
   },

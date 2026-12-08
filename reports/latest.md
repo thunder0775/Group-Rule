@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-07T23:55:59+00:00`
+生成时间：`2026-12-08T08:49:42+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -15,12 +15,12 @@
 - 精确重复出现次数：`2195`
 - 同分类重复规则：`144`
 - 跨分类重复规则：`1891`
-- DOMAIN 语义冗余：`6702`
+- DOMAIN 语义冗余：`6703`
 - CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`45712`
+- reject 与代理域重叠已剔除：`46004`
 - 父子策略分裂（跨代理分类）：`0`
 - 子域并入父分类：`862`
 
@@ -35,7 +35,7 @@
 - `service`：2095 条
 - `global`：49944 条
 - `china`：120217 条
-- `reject`：165963 条
+- `reject`：167108 条
 
 ## 闸门结果
 
@@ -53,7 +53,7 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6702`（排除裸 TLD）
+DOMAIN 父子覆盖：`6703`（排除裸 TLD）
 CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`457`
 
 ## reject 代理域重叠清理
 
-剔除条数：`45712`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`46004`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -204,7 +204,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,1548164934.rsc.cdn77.org` ← covered by `None`
 - `DOMAIN-SUFFIX,1675450967.rsc.cdn77.org` ← covered by `None`
 - `DOMAIN-SUFFIX,16ao.mathon.fr` ← covered by `None`
-- `DOMAIN-SUFFIX,16i6nuuc2ej.koelewijn.nl` ← covered by `None`
 - `DOMAIN-SUFFIX,16iis7i2p.de` ← covered by `None`
 - `DOMAIN-SUFFIX,16pr72tb5.de` ← covered by `None`
 - `DOMAIN-SUFFIX,17co2k5a.de` ← covered by `None`
@@ -216,6 +215,7 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,191920.bambonature.de` ← covered by `None`
 - `DOMAIN-SUFFIX,19515bia.de` ← covered by `None`
 - `DOMAIN-SUFFIX,1991482557.rsc.cdn77.org` ← covered by `None`
+- `DOMAIN-SUFFIX,1a8f9rq9c.de` ← covered by `None`
 
 ## 子域并入父分类
 
