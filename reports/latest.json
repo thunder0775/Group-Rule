@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:10:28+00:00",
+  "generated_at": "2026-12-08T21:06:20+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363364,
-          "sha256": "553bc4b0b0a7bfb1bbe12f6fcab10f7524b5c77a215056529f76c0784e747267",
+          "sha256": "fd50d70bd83660203ea71455b31c9f30b0da5324a7c6be64328c4558df9e2a5f",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47521,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -32144,16 +32144,16 @@
   },
   "direct_sanitization": {
     "input_rules": 120528,
-    "output_rules": 111257,
+    "output_rules": 111256,
     "removed": {
       "non_domain": 8065,
       "foreign_tld": 841,
       "explicit_deny": 2,
-      "proxy_category_overlap": 321,
+      "proxy_category_overlap": 322,
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53341,
+    "proxy_domain_evidence_rules": 53380,
     "foreign_tld_count": 817
   }
 }
