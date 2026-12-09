@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:06:20+00:00",
+  "generated_at": "2026-12-09T05:43:28+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363364,
-          "sha256": "fd50d70bd83660203ea71455b31c9f30b0da5324a7c6be64328c4558df9e2a5f",
+          "sha256": "544306fe3efe3e27010464c66d11e5aad14eb159b99346c075fae8f7b29645a9",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47521,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111257,
+      "previous_count": 111256,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1116,12 +1116,12 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 0,
-          "considered_lines": 109482,
-          "malformed_lines": 109482,
+          "considered_lines": 108803,
+          "malformed_lines": 108803,
           "invalid_ratio": 1.0,
           "status_code": 200,
-          "bytes": 2261199,
-          "sha256": "868d4c5c3cf6f51e084aa079b4ecd45986c0a880162e1dc507dc370bb1b90820",
+          "bytes": 2243520,
+          "sha256": "a9cf2b0e5f10abf222677100f63f457f45310f4b82fdca367b528c4335e6834e",
           "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
           "content_type": "text/plain; charset=utf-8",
           "rules": 0,
