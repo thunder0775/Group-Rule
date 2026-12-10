@@ -59,3 +59,75 @@ GitHub Actions 每天自动更新，也支持手动 `workflow_dispatch`。配置
 ## 首次部署
 
 仓库部署完成后，在 GitHub Actions 页面手动运行一次 **Update Shadowrocket Rules**，生成第一批远程规则文件。
+
+## Xray geosite.dat / geoip.dat 自动编译
+
+除原有 Shadowrocket `.list` 外，Actions 还会从同一批 `rules/compiled/*.list` 生成 Xray 原生 GeoData 文件。这里**不使用 sing-box SRS**，也不会修改原始 `.list` 和原有 Shadowrocket 规则输出。
+
+生成目录：`rules/xray/`
+
+| 文件 | 用途 |
+|---|---|
+| `gr-geosite.dat` | 域名规则，Xray protobuf GeoSiteList 格式 |
+| `gr-geoip.dat` | IPv4 / IPv6 CIDR，Xray protobuf GeoIPList 格式 |
+| `compile-report.json` | 每个分类的输入、编译数量和跳过数量 |
+| `unsupported-rules.txt` | 无法等价转换的原始规则及来源行号 |
+
+### 分类标签
+
+分类名保持 `config/priority.json` 的顺序。Xray 标签统一为大写：
+
+| Group-Rule 分类 | geosite 域名规则 | geoip IP 规则 |
+|---|---|---|
+| reject | `GR-REJECT` | `GR-REJECT` |
+| china | `GR-CHINA` | `GR-CHINA` |
+| ai | `GR-AI` | `GR-AI` |
+| tiktok | `GR-TIKTOK` | `GR-TIKTOK` |
+| streaming | `GR-STREAMING` | `GR-STREAMING` |
+| gaming | `GR-GAMING` | `GR-GAMING` |
+| developer | `GR-DEVELOPER` | `GR-DEVELOPER` |
+| social | `GR-SOCIAL` | `GR-SOCIAL` |
+| shopping | `GR-SHOPPING` | `GR-SHOPPING` |
+| service | `GR-SERVICE` | `GR-SERVICE` |
+| global | `GR-GLOBAL` | `GR-GLOBAL` |
+
+某分类没有 IP 规则时，不会在 `gr-geoip.dat` 中创建空标签；以编译报告为准。
+
+### v2rayN / Xray 使用
+
+1. 从仓库下载 `rules/xray/gr-geosite.dat` 和 `rules/xray/gr-geoip.dat`。
+2. 将两个文件放到 **Xray 核心的 GeoData assets 目录**，与 Xray 默认的 `geosite.dat`、`geoip.dat` 放在同一目录。不要覆盖默认文件。
+3. 在 v2rayN 使用 Xray 核心；路由规则的 Domain / IP 字段分别填写以下格式。出站标签仍由你的 v2rayN 配置决定。
+
+域名规则示例：
+
+```json
+{
+  "type": "field",
+  "domain": ["ext:gr-geosite.dat:GR-REJECT"],
+  "outboundTag": "block"
+}
+```
+
+IP 规则示例：
+
+```json
+{
+  "type": "field",
+  "ip": ["ext:gr-geoip.dat:GR-CHINA"],
+  "outboundTag": "direct"
+}
+```
+
+例如 AI 分类使用 `ext:gr-geosite.dat:GR-AI`；流媒体分类使用 `ext:gr-geosite.dat:GR-STREAMING`。含有 IP 规则的分类，也可用对应的 `ext:gr-geoip.dat:GR-分类名`。路由顺序继续按原设计：reject → china → ai → tiktok → streaming → gaming → developer → social → shopping → service → global → final。
+
+### 转换边界
+
+- `DOMAIN` → Xray `Full`；`DOMAIN-SUFFIX` → Xray `Domain`（同时匹配主域和子域）；`DOMAIN-KEYWORD` → Xray `Substr`。
+- `IP-CIDR` / `IP-CIDR6` → 对应分类的 GeoIP CIDR，原生保留 IPv4 / IPv6。
+- `URL-REGEX` 和 `USER-AGENT` 不等价于 Xray GeoSite 域名规则，因此只记录在 `unsupported-rules.txt`，不伪转换。
+- 未知规则类型、非法 CIDR、带有额外匹配修饰符的 IP 规则会使编译失败，避免静默改变规则含义。
+- 编译器只读取 `rules/compiled/*.list`；原始规则抓取、审计、冲突裁决和 Shadowrocket 发布流程不变。
+
+`Update Shadowrocket Rules` 与 `Monitor Upstream Rules` 都会在原有规则构建/审计通过后运行 Xray DAT 单元测试和编译步骤。只要上游规则有变化，生成的 DAT 与报告就会随规则一起更新、提交。
+\n
