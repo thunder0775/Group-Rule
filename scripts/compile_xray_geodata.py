@@ -140,9 +140,9 @@ def parse_list(path: Path, display_path: str) -> tuple[dict[str, Any], dict[str,
         elif kind in {"IP-CIDR", "IP-CIDR6"}:
             try: network = ipaddress.ip_network(value, strict=False)
             except ValueError as exc: raise CompileError(f"{path}:{line_no}: invalid CIDR {value!r}: {exc}") from exc
-            expected_version = 6 if kind == "IP-CIDR6" else 4
-            if network.version != expected_version:
-                raise CompileError(f"{path}:{line_no}: {kind} has wrong address family: {value}")
+            # Accept either family in either CIDR rule type. Upstream lists
+            # occasionally carry IPv6 in IP-CIDR; Xray GeoIP identifies family
+            # from the packed address length, not from the source rule label.
             canonical = str(network)
             if canonical not in seen_cidrs:
                 cidrs.append(canonical); seen_cidrs.add(canonical)

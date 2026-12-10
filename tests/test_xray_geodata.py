@@ -27,6 +27,17 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(parsed["domains"][compiler.DOMAIN_SUBSTR],["google"])
         self.assertEqual(parsed["cidrs"],["192.0.2.0/24","2001:db8::/32"])
         self.assertEqual(stats["compiled_rule_count"],5)
+
+    def test_ipv6_is_accepted_in_ip_cidr_and_ipv4_in_ip_cidr6(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"mixed-family.list"
+            path.write_text(
+                "IP-CIDR,2402:4e00::/32\\n"
+                "IP-CIDR6,192.0.2.7/24\\n",
+                encoding="utf-8",
+            )
+            parsed, _ = compiler.parse_list(path,"mixed-family.list")
+        self.assertEqual(parsed["cidrs"],["2402:4e00::/32","192.0.2.0/24"])
     def test_unsupported_types_are_reported(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"sample.list"
