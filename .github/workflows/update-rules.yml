@@ -17,6 +17,7 @@ on:
     paths:
       - "config/**"
       - "scripts/**"
+      - "tests/**"
       - ".github/workflows/update-rules.yml"
 
 permissions:
@@ -59,6 +60,12 @@ jobs:
 
       - name: Regression test direct rules
         run: python scripts/direct_rule_regression.py
+
+      - name: Run Xray DAT compiler tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Compile Xray geosite.dat and geoip.dat
+        run: python scripts/compile_xray_dat.py
 
       - name: Show report
         if: always()
