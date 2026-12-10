@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:46:52+00:00",
+  "generated_at": "2026-12-10T20:15:53+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 51074,
-      "previous_count": 51075,
+      "previous_count": 51074,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27305,
+          "previous_source_rules": 27304,
           "considered_lines": 27304,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27563,
+          "previous_source_rules": 27562,
           "considered_lines": 27574,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363364,
-          "sha256": "81a6c6eb2be06e3125325a000b58a20875b60ced07e9f926776ef7c97e08e295",
+          "sha256": "19d8d666f96ab177160428961122a893f3a13769e1c03569228afe1f4a38c55a",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47521,
@@ -1089,7 +1089,7 @@
     "china/domains": {
       "state": "updated",
       "rule_count": 120528,
-      "previous_count": 111256,
+      "previous_count": 111257,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 167676,
-      "previous_count": 167302,
+      "previous_count": 167676,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 211341,
+          "previous_source_rules": 211725,
           "considered_lines": 211725,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 211346,
+          "previous_source_rules": 211730,
           "considered_lines": 211730,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
