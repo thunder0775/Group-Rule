@@ -44,7 +44,7 @@
       "source": "rules/compiled/reject.list",
       "tag": "geosite-gr-reject",
       "filename": "gr-reject.srs",
-      "srs_size_bytes": 1511697,
+      "srs_size_bytes": 1434295,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-reject.srs"
     },
     "china": {
@@ -61,7 +61,7 @@
       "source": "rules/compiled/china.list",
       "tag": "geosite-gr-china",
       "filename": "gr-china.srs",
-      "srs_size_bytes": 499682,
+      "srs_size_bytes": 444110,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-china.srs"
     },
     "ai-openai": {
@@ -80,7 +80,7 @@
       "source": "rules/atomic/ai/openai.list",
       "tag": "geosite-gr-ai-openai",
       "filename": "gr-ai-openai.srs",
-      "srs_size_bytes": 524,
+      "srs_size_bytes": 505,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-ai-openai.srs"
     },
     "ai-anthropic": {
@@ -97,7 +97,7 @@
       "source": "rules/atomic/ai/anthropic.list",
       "tag": "geosite-gr-ai-anthropic",
       "filename": "gr-ai-anthropic.srs",
-      "srs_size_bytes": 85,
+      "srs_size_bytes": 81,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-ai-anthropic.srs"
     },
     "ai-gemini": {
@@ -115,7 +115,7 @@
       "source": "rules/atomic/ai/gemini.list",
       "tag": "geosite-gr-ai-gemini",
       "filename": "gr-ai-gemini.srs",
-      "srs_size_bytes": 224,
+      "srs_size_bytes": 219,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-ai-gemini.srs"
     },
     "ai-copilot": {
@@ -134,7 +134,7 @@
       "source": "rules/atomic/ai/copilot.list",
       "tag": "geosite-gr-ai-copilot",
       "filename": "gr-ai-copilot.srs",
-      "srs_size_bytes": 727,
+      "srs_size_bytes": 705,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-ai-copilot.srs"
     },
     "ai-xai": {
@@ -150,7 +150,7 @@
       "source": "rules/atomic/ai/xai.list",
       "tag": "geosite-gr-ai-xai",
       "filename": "gr-ai-xai.srs",
-      "srs_size_bytes": 52,
+      "srs_size_bytes": 48,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-ai-xai.srs"
     },
     "tiktok": {
@@ -172,7 +172,7 @@
       "source": "rules/compiled/tiktok.list",
       "tag": "geosite-gr-tiktok",
       "filename": "gr-tiktok.srs",
-      "srs_size_bytes": 574,
+      "srs_size_bytes": 555,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-tiktok.srs"
     },
     "streaming": {
@@ -206,7 +206,7 @@
       "source": "rules/compiled/streaming.list",
       "tag": "geosite-gr-streaming",
       "filename": "gr-streaming.srs",
-      "srs_size_bytes": 12979,
+      "srs_size_bytes": 12546,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-streaming.srs"
     },
     "gaming": {
@@ -225,7 +225,7 @@
       "source": "rules/compiled/gaming.list",
       "tag": "geosite-gr-gaming",
       "filename": "gr-gaming.srs",
-      "srs_size_bytes": 6867,
+      "srs_size_bytes": 6455,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-gaming.srs"
     },
     "developer": {
@@ -243,7 +243,7 @@
       "source": "rules/compiled/developer.list",
       "tag": "geosite-gr-developer",
       "filename": "gr-developer.srs",
-      "srs_size_bytes": 1732,
+      "srs_size_bytes": 1638,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-developer.srs"
     },
     "social": {
@@ -262,7 +262,7 @@
       "source": "rules/compiled/social.list",
       "tag": "geosite-gr-social",
       "filename": "gr-social.srs",
-      "srs_size_bytes": 6174,
+      "srs_size_bytes": 5785,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-social.srs"
     },
     "shopping": {
@@ -288,7 +288,7 @@
       "source": "rules/compiled/shopping.list",
       "tag": "geosite-gr-shopping",
       "filename": "gr-shopping.srs",
-      "srs_size_bytes": 4371,
+      "srs_size_bytes": 4126,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-shopping.srs"
     },
     "service": {
@@ -343,7 +343,7 @@
       "source": "rules/compiled/service.list",
       "tag": "geosite-gr-service",
       "filename": "gr-service.srs",
-      "srs_size_bytes": 18644,
+      "srs_size_bytes": 17686,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-service.srs"
     },
     "global": {
@@ -513,7 +513,7 @@
       "source": "rules/compiled/global.list",
       "tag": "geosite-gr-global",
       "filename": "gr-global.srs",
-      "srs_size_bytes": 317328,
+      "srs_size_bytes": 290751,
       "url": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/gr-global.srs"
     }
   }
