@@ -56,6 +56,10 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: python scripts/rule_engine.py
 
+      - name: Split TikTok dedicated rules
+        if: steps.check.outputs.changed == 'true'
+        run: python scripts/split_tiktok.py
+
       - name: Sanitize China direct rules
         if: steps.check.outputs.changed == 'true'
         run: python scripts/direct_rule_sanitize.py
