@@ -73,10 +73,9 @@ def _normalise_domain(rule_type: str, value: str, source: Path, line_no: int) ->
     value = value.strip().lower().rstrip(".")
     if not value or any(ch.isspace() for ch in value) or "," in value:
         raise RuleCompileError(f"{source}:{line_no}: invalid {rule_type} value: {value!r}")
-    if rule_type == "DOMAIN-SUFFIX" and not value.startswith("."):
-        # The leading dot enforces label-boundary matching; the sing-box matcher
-        # also matches the apex domain itself.
-        value = "." + value
+    # sing-box domain_suffix without a leading dot matches both the
+    # apex domain and its subdomains, matching Clash DOMAIN-SUFFIX semantics.
+    value = value.lstrip(".") if rule_type == "DOMAIN-SUFFIX" else value
     return value
 
 

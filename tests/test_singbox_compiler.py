@@ -29,7 +29,7 @@ class ParseListTests(unittest.TestCase):
             rules, stats = compile_singbox.parse_list_file(path)
 
         self.assertEqual(rules["domain"], ["example.com"])
-        self.assertEqual(rules["domain_suffix"], [".example.org"])
+        self.assertEqual(rules["domain_suffix"], ["example.org"])
         self.assertEqual(rules["domain_keyword"], ["tracker"])
         self.assertIn("192.0.2.0/24", rules["ip_cidr"])
         self.assertIn("2001:db8::/32", rules["ip_cidr"])

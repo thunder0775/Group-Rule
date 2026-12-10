@@ -92,7 +92,7 @@ GitHub Actions 在原有规则审计与编译完成后，使用固定版本 **si
 
 ### 转换边界
 
-- `DOMAIN`、`DOMAIN-SUFFIX`、`DOMAIN-KEYWORD`、`IP-CIDR` 和 `IP-CIDR6` 转为 sing-box 对应字段；`.list` 原文件不作修改。
+- `DOMAIN`、`DOMAIN-SUFFIX`、`DOMAIN-KEYWORD`、`IP-CIDR` 和 `IP-CIDR6` 转为 sing-box 对应字段；`DOMAIN-SUFFIX` 保持不带前导点，使根域及子域都匹配；`.list` 原文件不作修改。
 - `URL-REGEX` 与 `USER-AGENT` 无法在 sing-box 路由规则集中等价表达，因此不会伪转换。被跳过的原始行会写入 `rules/singbox/unsupported-rules.txt`，数量和分类写入 `compile-report.json`。
 - Clash 的 `no-resolve` 没有可直接写入 SRS 的逐规则等价字段。若选定输入中出现该标记，编译会失败并阻止发布，避免静默改变语义。静态 IPv6 放行/丢弃和 STUN 端口规则应继续作为 v2rayN 普通路由规则单独配置，不属于这些远程分类 SRS。
 - AI/TikTok 等出站策略、DNS 强制远程解析、IPv6 默认丢弃和最终兜底均不写进 SRS；仍由 v2rayN 的路由/DNS 配置负责。
