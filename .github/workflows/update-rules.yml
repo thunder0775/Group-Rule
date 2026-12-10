@@ -68,8 +68,8 @@ jobs:
         run: |
           set -euo pipefail
           version="1.14.4"
-          archive="sing-box-\${version}-linux-amd64.tar.gz"
-          url="https://github.com/SagerNet/sing-box/releases/download/v\${version}/\${archive}"
+          archive="sing-box-$version-linux-amd64.tar.gz"
+          url="https://github.com/SagerNet/sing-box/releases/download/v$version/$archive"
           curl -fL --retry 3 --retry-delay 2 -o "$RUNNER_TEMP/$archive" "$url"
           echo "699a1b510aa4396b2176d32d1181920399ebf1e267835da6f3b598d0f7c24968  $RUNNER_TEMP/$archive" | sha256sum --check -
           mkdir -p "$RUNNER_TEMP/sing-box"
