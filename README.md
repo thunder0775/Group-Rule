@@ -59,3 +59,42 @@ GitHub Actions 每天自动更新，也支持手动 `workflow_dispatch`。配置
 ## 首次部署
 
 仓库部署完成后，在 GitHub Actions 页面手动运行一次 **Update Shadowrocket Rules**，生成第一批远程规则文件。
+## sing-box / v2rayN 远程规则自动更新
+
+GitHub Actions 在原有规则审计与编译完成后，使用固定版本 **sing-box 1.14.4** 将下列 15 个 `.list` 输入编译为二进制 `.srs`，并与原有 `.list` 一起提交。原有 Shadowrocket 输出和编译流程不变。
+
+| 规则集 | 输入文件 | v2rayN Domain 值 |
+|---|---|---|
+| reject | `rules/compiled/reject.list` | `geosite:gr-reject` |
+| china | `rules/compiled/china.list` | `geosite:gr-china` |
+| OpenAI | `rules/atomic/ai/openai.list` | `geosite:gr-ai-openai` |
+| Anthropic | `rules/atomic/ai/anthropic.list` | `geosite:gr-ai-anthropic` |
+| Gemini | `rules/atomic/ai/gemini.list` | `geosite:gr-ai-gemini` |
+| Copilot | `rules/atomic/ai/copilot.list` | `geosite:gr-ai-copilot` |
+| xAI | `rules/atomic/ai/xai.list` | `geosite:gr-ai-xai` |
+| TikTok | `rules/compiled/tiktok.list` | `geosite:gr-tiktok` |
+| streaming | `rules/compiled/streaming.list` | `geosite:gr-streaming` |
+| gaming | `rules/compiled/gaming.list` | `geosite:gr-gaming` |
+| developer | `rules/compiled/developer.list` | `geosite:gr-developer` |
+| social | `rules/compiled/social.list` | `geosite:gr-social` |
+| shopping | `rules/compiled/shopping.list` | `geosite:gr-shopping` |
+| service | `rules/compiled/service.list` | `geosite:gr-service` |
+| global | `rules/compiled/global.list` | `geosite:gr-global` |
+
+### v2rayN 设置
+
+1. 下载 [v2rayn_custom_rulesets.json](https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/singbox/v2rayn_custom_rulesets.json) 保存到本机。它是 v2rayN 使用的本地规则集清单，不是 SRS 本体。
+2. v2rayN 使用 sing-box 核心，在路由规则设置的「自定义 sing-box Rule Set 路径」中选择这个 JSON 文件。
+3. 在每条路由规则的 Domain 字段填写上表对应的 `geosite:gr-*` 值，并按本机已有出站标签设置 outbound。规则优先级仍由 v2rayN 路由规则顺序决定；SRS 只提供匹配数据，不内置 `DIRECT / REJECT / AI / 策略选择`。
+4. 按当前分流设计，路由规则顺序应保持：reject → 自定义直连例外 → china → AI 原子规则 → TikTok → streaming → gaming → developer → social → shopping → service → global → GEOIP CN → final。
+
+清单中的远程规则集 `update_interval` 为 `1d`。以后 Actions 更新并提交同名 `.srs` 文件后，sing-box 会按间隔自动重新获取；本地 JSON 清单通常只需设置一次。
+
+### 转换边界
+
+- `DOMAIN`、`DOMAIN-SUFFIX`、`DOMAIN-KEYWORD`、`IP-CIDR` 和 `IP-CIDR6` 转为 sing-box 对应字段；`.list` 原文件不作修改。
+- `URL-REGEX` 与 `USER-AGENT` 无法在 sing-box 路由规则集中等价表达，因此不会伪转换。被跳过的原始行会写入 `rules/singbox/unsupported-rules.txt`，数量和分类写入 `compile-report.json`。
+- Clash 的 `no-resolve` 没有可直接写入 SRS 的逐规则等价字段。若选定输入中出现该标记，编译会失败并阻止发布，避免静默改变语义。静态 IPv6 放行/丢弃和 STUN 端口规则应继续作为 v2rayN 普通路由规则单独配置，不属于这些远程分类 SRS。
+- AI/TikTok 等出站策略、DNS 强制远程解析、IPv6 默认丢弃和最终兜底均不写进 SRS；仍由 v2rayN 的路由/DNS 配置负责。
+
+产物位于 `rules/singbox/`：`gr-*.srs`、`v2rayn_custom_rulesets.json`、`compile-report.json` 和 `unsupported-rules.txt`。
