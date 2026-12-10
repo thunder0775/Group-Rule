@@ -32,8 +32,8 @@ class ParseTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"mixed-family.list"
             path.write_text(
-                "IP-CIDR,2402:4e00::/32\\n"
-                "IP-CIDR6,192.0.2.7/24\\n",
+                "IP-CIDR,2402:4e00::/32\n"
+                "IP-CIDR6,192.0.2.7/24\n",
                 encoding="utf-8",
             )
             parsed, _ = compiler.parse_list(path,"mixed-family.list")
