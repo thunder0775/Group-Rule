@@ -1,0 +1,95 @@
+{
+  "note": "Domain and IP matchers must be separate Xray routing rules. Different attributes in one Xray rule are ANDed.",
+  "categories": [
+    {
+      "name": "gr-reject",
+      "domain": "geosite:gr-reject",
+      "ip": "geoip:gr-reject",
+      "source": "rules/compiled/reject.list"
+    },
+    {
+      "name": "gr-china",
+      "domain": "geosite:gr-china",
+      "ip": null,
+      "source": "rules/compiled/china.list"
+    },
+    {
+      "name": "gr-ai-openai",
+      "domain": "geosite:gr-ai-openai",
+      "ip": "geoip:gr-ai-openai",
+      "source": "rules/atomic/ai/openai.list"
+    },
+    {
+      "name": "gr-ai-anthropic",
+      "domain": "geosite:gr-ai-anthropic",
+      "ip": null,
+      "source": "rules/atomic/ai/anthropic.list"
+    },
+    {
+      "name": "gr-ai-gemini",
+      "domain": "geosite:gr-ai-gemini",
+      "ip": null,
+      "source": "rules/atomic/ai/gemini.list"
+    },
+    {
+      "name": "gr-ai-copilot",
+      "domain": "geosite:gr-ai-copilot",
+      "ip": "geoip:gr-ai-copilot",
+      "source": "rules/atomic/ai/copilot.list"
+    },
+    {
+      "name": "gr-ai-xai",
+      "domain": "geosite:gr-ai-xai",
+      "ip": null,
+      "source": "rules/atomic/ai/xai.list"
+    },
+    {
+      "name": "gr-tiktok",
+      "domain": "geosite:gr-tiktok",
+      "ip": null,
+      "source": "rules/compiled/tiktok.list"
+    },
+    {
+      "name": "gr-streaming",
+      "domain": "geosite:gr-streaming",
+      "ip": "geoip:gr-streaming",
+      "source": "rules/compiled/streaming.list"
+    },
+    {
+      "name": "gr-gaming",
+      "domain": "geosite:gr-gaming",
+      "ip": "geoip:gr-gaming",
+      "source": "rules/compiled/gaming.list"
+    },
+    {
+      "name": "gr-developer",
+      "domain": "geosite:gr-developer",
+      "ip": null,
+      "source": "rules/compiled/developer.list"
+    },
+    {
+      "name": "gr-social",
+      "domain": "geosite:gr-social",
+      "ip": "geoip:gr-social",
+      "source": "rules/compiled/social.list"
+    },
+    {
+      "name": "gr-shopping",
+      "domain": "geosite:gr-shopping",
+      "ip": "geoip:gr-shopping",
+      "source": "rules/compiled/shopping.list"
+    },
+    {
+      "name": "gr-service",
+      "domain": "geosite:gr-service",
+      "ip": "geoip:gr-service",
+      "source": "rules/compiled/service.list"
+    },
+    {
+      "name": "gr-global",
+      "domain": "geosite:gr-global",
+      "ip": "geoip:gr-global",
+      "source": "rules/compiled/global.list"
+    }
+  ]
+}
