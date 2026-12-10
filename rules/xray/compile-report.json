@@ -1,0 +1,332 @@
+{
+  "format": "Xray geodata protobuf (common/geodata/geodat.proto)",
+  "geosite_file": "gr-geosite.dat",
+  "geoip_file": "gr-geoip.dat",
+  "category_count": 11,
+  "geosite_category_count": 11,
+  "geoip_category_count": 8,
+  "source_rule_count": 335159,
+  "compiled_domain_rule_count": 333169,
+  "compiled_ip_rule_count": 1779,
+  "ignored_rule_count": 211,
+  "ignored_by_type": {
+    "URL-REGEX": 160,
+    "USER-AGENT": 51
+  },
+  "geosite_size_bytes": 7395983,
+  "geoip_size_bytes": 18111,
+  "categories": {
+    "reject": {
+      "source_rule_count": 167865,
+      "domain_rule_count": 167357,
+      "ip_rule_count": 494,
+      "compiled_rule_count": 167851,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 282,
+        "DOMAIN-SUFFIX": 166295,
+        "DOMAIN": 780
+      },
+      "compiled_ip_families": {
+        "ipv4": 491,
+        "ipv6": 3
+      },
+      "ignored_rule_count": 14,
+      "ignored_by_type": {
+        "URL-REGEX": 14
+      },
+      "input_by_type": {
+        "DOMAIN": 780,
+        "DOMAIN-KEYWORD": 282,
+        "DOMAIN-SUFFIX": 166295,
+        "IP-CIDR": 494,
+        "URL-REGEX": 14
+      },
+      "source": "rules/compiled/reject.list",
+      "geosite_code": "GR-REJECT",
+      "geoip_code": "GR-REJECT"
+    },
+    "china": {
+      "source_rule_count": 111257,
+      "domain_rule_count": 111257,
+      "ip_rule_count": 0,
+      "compiled_rule_count": 111257,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 0,
+        "DOMAIN-SUFFIX": 111255,
+        "DOMAIN": 2
+      },
+      "compiled_ip_families": {
+        "ipv4": 0,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "input_by_type": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 111255
+      },
+      "source": "rules/compiled/china.list",
+      "geosite_code": "GR-CHINA",
+      "geoip_code": null
+    },
+    "ai": {
+      "source_rule_count": 81,
+      "domain_rule_count": 79,
+      "ip_rule_count": 2,
+      "compiled_rule_count": 81,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 5,
+        "DOMAIN-SUFFIX": 47,
+        "DOMAIN": 27
+      },
+      "compiled_ip_families": {
+        "ipv4": 2,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "input_by_type": {
+        "DOMAIN": 27,
+        "DOMAIN-KEYWORD": 5,
+        "DOMAIN-SUFFIX": 47,
+        "IP-CIDR": 2
+      },
+      "source": "rules/compiled/ai.list",
+      "geosite_code": "GR-AI",
+      "geoip_code": "GR-AI"
+    },
+    "tiktok": {
+      "source_rule_count": 47,
+      "domain_rule_count": 46,
+      "ip_rule_count": 0,
+      "compiled_rule_count": 46,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 39,
+        "DOMAIN": 5
+      },
+      "compiled_ip_families": {
+        "ipv4": 0,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 1,
+      "ignored_by_type": {
+        "USER-AGENT": 1
+      },
+      "input_by_type": {
+        "DOMAIN": 5,
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 39,
+        "USER-AGENT": 1
+      },
+      "source": "rules/compiled/tiktok.list",
+      "geosite_code": "GR-TIKTOK",
+      "geoip_code": null
+    },
+    "streaming": {
+      "source_rule_count": 1805,
+      "domain_rule_count": 669,
+      "ip_rule_count": 1124,
+      "compiled_rule_count": 1793,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 6,
+        "DOMAIN-SUFFIX": 645,
+        "DOMAIN": 18
+      },
+      "compiled_ip_families": {
+        "ipv4": 1119,
+        "ipv6": 5
+      },
+      "ignored_rule_count": 12,
+      "ignored_by_type": {
+        "USER-AGENT": 12
+      },
+      "input_by_type": {
+        "DOMAIN": 18,
+        "DOMAIN-KEYWORD": 6,
+        "DOMAIN-SUFFIX": 645,
+        "IP-CIDR": 1124,
+        "USER-AGENT": 12
+      },
+      "source": "rules/compiled/streaming.list",
+      "geosite_code": "GR-STREAMING",
+      "geoip_code": "GR-STREAMING"
+    },
+    "gaming": {
+      "source_rule_count": 723,
+      "domain_rule_count": 665,
+      "ip_rule_count": 58,
+      "compiled_rule_count": 723,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 652,
+        "DOMAIN": 9
+      },
+      "compiled_ip_families": {
+        "ipv4": 58,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "input_by_type": {
+        "DOMAIN": 9,
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 652,
+        "IP-CIDR": 58
+      },
+      "source": "rules/compiled/gaming.list",
+      "geosite_code": "GR-GAMING",
+      "geoip_code": "GR-GAMING"
+    },
+    "developer": {
+      "source_rule_count": 165,
+      "domain_rule_count": 165,
+      "ip_rule_count": 0,
+      "compiled_rule_count": 165,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 141,
+        "DOMAIN": 20
+      },
+      "compiled_ip_families": {
+        "ipv4": 0,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "input_by_type": {
+        "DOMAIN": 20,
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 141
+      },
+      "source": "rules/compiled/developer.list",
+      "geosite_code": "GR-DEVELOPER",
+      "geoip_code": null
+    },
+    "social": {
+      "source_rule_count": 727,
+      "domain_rule_count": 680,
+      "ip_rule_count": 47,
+      "compiled_rule_count": 727,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 5,
+        "DOMAIN-SUFFIX": 663,
+        "DOMAIN": 12
+      },
+      "compiled_ip_families": {
+        "ipv4": 42,
+        "ipv6": 5
+      },
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "input_by_type": {
+        "DOMAIN": 12,
+        "DOMAIN-KEYWORD": 5,
+        "DOMAIN-SUFFIX": 663,
+        "IP-CIDR": 47
+      },
+      "source": "rules/compiled/social.list",
+      "geosite_code": "GR-SOCIAL",
+      "geoip_code": "GR-SOCIAL"
+    },
+    "shopping": {
+      "source_rule_count": 453,
+      "domain_rule_count": 434,
+      "ip_rule_count": 15,
+      "compiled_rule_count": 449,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 432,
+        "DOMAIN": 0
+      },
+      "compiled_ip_families": {
+        "ipv4": 15,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 4,
+      "ignored_by_type": {
+        "URL-REGEX": 1,
+        "USER-AGENT": 3
+      },
+      "input_by_type": {
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 432,
+        "IP-CIDR": 15,
+        "URL-REGEX": 1,
+        "USER-AGENT": 3
+      },
+      "source": "rules/compiled/shopping.list",
+      "geosite_code": "GR-SHOPPING",
+      "geoip_code": "GR-SHOPPING"
+    },
+    "service": {
+      "source_rule_count": 2095,
+      "domain_rule_count": 2035,
+      "ip_rule_count": 27,
+      "compiled_rule_count": 2062,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 13,
+        "DOMAIN-SUFFIX": 1729,
+        "DOMAIN": 293
+      },
+      "compiled_ip_families": {
+        "ipv4": 23,
+        "ipv6": 4
+      },
+      "ignored_rule_count": 33,
+      "ignored_by_type": {
+        "USER-AGENT": 33
+      },
+      "input_by_type": {
+        "DOMAIN": 293,
+        "DOMAIN-KEYWORD": 13,
+        "DOMAIN-SUFFIX": 1729,
+        "IP-CIDR": 27,
+        "USER-AGENT": 33
+      },
+      "source": "rules/compiled/service.list",
+      "geosite_code": "GR-SERVICE",
+      "geoip_code": "GR-SERVICE"
+    },
+    "global": {
+      "source_rule_count": 49941,
+      "domain_rule_count": 49782,
+      "ip_rule_count": 12,
+      "compiled_rule_count": 49794,
+      "compiled_domain_types": {
+        "DOMAIN-KEYWORD": 39,
+        "DOMAIN-SUFFIX": 47461,
+        "DOMAIN": 2282
+      },
+      "compiled_ip_families": {
+        "ipv4": 12,
+        "ipv6": 0
+      },
+      "ignored_rule_count": 147,
+      "ignored_by_type": {
+        "URL-REGEX": 145,
+        "USER-AGENT": 2
+      },
+      "input_by_type": {
+        "DOMAIN": 2282,
+        "DOMAIN-KEYWORD": 39,
+        "DOMAIN-SUFFIX": 47461,
+        "IP-CIDR": 12,
+        "URL-REGEX": 145,
+        "USER-AGENT": 2
+      },
+      "source": "rules/compiled/global.list",
+      "geosite_code": "GR-GLOBAL",
+      "geoip_code": "GR-GLOBAL"
+    }
+  },
+  "routing_syntax": {
+    "domain": "ext:gr-geosite.dat:GR-<CATEGORY>",
+    "ip": "ext:gr-geoip.dat:GR-<CATEGORY>"
+  },
+  "notes": [
+    "DOMAIN-SUFFIX maps to Xray Domain; DOMAIN maps to Full; DOMAIN-KEYWORD maps to Substr.",
+    "IP-CIDR/IP-CIDR6 are stored in the corresponding GeoIP category.",
+    "URL-REGEX and USER-AGENT are reported and skipped because their semantics are not representable as Xray geodata domains."
+  ]
+}

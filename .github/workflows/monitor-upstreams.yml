@@ -48,7 +48,7 @@ jobs:
           echo "changed=false" >> "$GITHUB_OUTPUT"
           exit "$status"
 
-      - name: Run SRS compiler tests
+      - name: Run Xray DAT compiler tests
         if: steps.check.outputs.changed == 'true'
         run: python -m unittest discover -s tests -v
 
@@ -72,22 +72,9 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: python scripts/direct_rule_regression.py
 
-      - name: Download and verify sing-box 1.14.4
+      - name: Compile Xray geosite.dat and geoip.dat
         if: steps.check.outputs.changed == 'true'
-        run: |
-          set -euo pipefail
-          version="1.14.4"
-          archive="sing-box-$version-linux-amd64.tar.gz"
-          url="https://github.com/SagerNet/sing-box/releases/download/v$version/$archive"
-          curl -fL --retry 3 --retry-delay 2 -o "$RUNNER_TEMP/$archive" "$url"
-          echo "699a1b510aa4396b2176d32d1181920399ebf1e267835da6f3b598d0f7c24968  $RUNNER_TEMP/$archive" | sha256sum --check -
-          mkdir -p "$RUNNER_TEMP/sing-box"
-          tar -xzf "$RUNNER_TEMP/$archive" --strip-components=1 -C "$RUNNER_TEMP/sing-box"
-          "$RUNNER_TEMP/sing-box/sing-box" version
-
-      - name: Compile remote sing-box SRS rule sets
-        if: steps.check.outputs.changed == 'true'
-        run: python scripts/compile_singbox.py --sing-box "$RUNNER_TEMP/sing-box/sing-box"
+        run: python scripts/compile_xray_dat.py
 
       - name: Show report
         if: always()
@@ -103,7 +90,7 @@ jobs:
             echo "No generated changes."
             exit 0
           fi
-          git commit -m "chore: update generated shadowrocket and sing-box rules"
+          git commit -m "chore: update generated shadowrocket and Xray GeoData rules"
           git fetch origin "${{ github.ref_name }}"
           git rebase "origin/${{ github.ref_name }}"
           git push origin "HEAD:${{ github.ref_name }}"

@@ -1,5 +1,3 @@
-# sing-box 无法等价表达的 Shadowrocket 规则；这些规则仍保留在原始 .list 文件中。
-# URL-REGEX 不能安全等价转换成 domain_regex；USER-AGENT 没有 sing-box 路由规则对应字段。
 rules/compiled/reject.list:283: URL-REGEX,/\d+/resolve
 rules/compiled/reject.list:284: URL-REGEX,/\d+/sign_d
 rules/compiled/reject.list:285: URL-REGEX,^https?:\/\/.+?\.beacon\.qq\.com
