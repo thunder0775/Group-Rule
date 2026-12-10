@@ -117,7 +117,7 @@ IP 规则示例：
 }
 ```
 
-其他分类按表格替换标签，例如 AI 使用 `ext:gr-geosite.dat:GR-AI`，China IP 使用 `ext:gr-geoip.dat:GR-REJECT`（以实际报告中含 IP 的分类为准）。原路由优先级保持：reject → china → ai → tiktok → streaming → gaming → developer → social → shopping → service → global → final。
+其他分类按表格替换标签，例如 AI 使用 `ext:gr-geosite.dat:GR-AI`。China 当前只有域名规则，没有 `GR-CHINA` GeoIP 标签，因此不要为 China 配置 GeoIP 引用。原路由优先级保持：reject → china → ai → tiktok → streaming → gaming → developer → social → shopping → service → global → final。
 
 ### 转换边界
 
