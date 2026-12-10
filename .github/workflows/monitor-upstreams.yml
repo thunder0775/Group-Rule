@@ -64,6 +64,14 @@ jobs:
         if: steps.check.outputs.changed == 'true'
         run: python scripts/direct_rule_regression.py
 
+      - name: Run Xray DAT compiler tests
+        if: steps.check.outputs.changed == 'true'
+        run: python -m unittest discover -s tests -v
+
+      - name: Compile Xray geosite.dat and geoip.dat
+        if: steps.check.outputs.changed == 'true'
+        run: python scripts/compile_xray_dat.py
+
       - name: Show report
         if: always()
         run: cat reports/latest.md
