@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:00:23+00:00",
+  "generated_at": "2026-12-13T13:45:48+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -774,7 +774,7 @@
     },
     "service/google": {
       "state": "updated",
-      "rule_count": 987,
+      "rule_count": 992,
       "previous_count": 987,
       "healthy_sources": 1,
       "sources": [
@@ -1026,8 +1026,8 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 51075,
-      "previous_count": 51074,
+      "rule_count": 51077,
+      "previous_count": 51075,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,16 +1035,16 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27304,
-          "considered_lines": 27305,
+          "previous_source_rules": 27305,
+          "considered_lines": 27312,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 782071,
-          "sha256": "761e40471cde546f5110a3b7f52aef256ef6bd8a36c50fdcdb10490cbbd948f5",
+          "bytes": 782347,
+          "sha256": "052dc73094529f6330d9b08091d563257f42d147698096bfb84b2c568fdfa6eb",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27305,
+          "rules": 27312,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1053,16 +1053,16 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27562,
-          "considered_lines": 27575,
+          "previous_source_rules": 27563,
+          "considered_lines": 27582,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 959730,
-          "sha256": "df7140baab0bea781ba99dec4f34e7a741620f6c4da38b60962bf0538c4901a1",
+          "bytes": 960048,
+          "sha256": "d502b6e0da2f8ba9539b07c9f30939db1b9755b737239882c1457e1158415ead",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27563,
+          "rules": 27570,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1071,16 +1071,16 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 47521,
-          "considered_lines": 47522,
+          "previous_source_rules": 47522,
+          "considered_lines": 47523,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 1363389,
-          "sha256": "b224c6ffceb8f87c2af1d7c903d97afc8a3ca45ea3157571606c7c9bb0da8d17",
+          "bytes": 1363412,
+          "sha256": "57aae193c97d1f160ff4f9f5bacfa84342b331ca53bc176b2ea80ed7bddc6f9e",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 47522,
+          "rules": 47523,
           "status": "ok",
           "redirect_host_changed": false
         }
@@ -1116,12 +1116,12 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 0,
-          "considered_lines": 108682,
-          "malformed_lines": 108682,
+          "considered_lines": 108646,
+          "malformed_lines": 108646,
           "invalid_ratio": 1.0,
           "status_code": 200,
-          "bytes": 2240914,
-          "sha256": "dd50de96a4a50f92ff448b9fad4405334457f60048f9202419a4b1c36ca17255",
+          "bytes": 2240155,
+          "sha256": "e58661d8bd071c74eb6029e8a7d1d231779c0cc492f118e4e6b7e1ac950e559b",
           "final_url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
           "content_type": "text/plain; charset=utf-8",
           "rules": 0,
@@ -1133,8 +1133,8 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 168425,
-      "previous_count": 168042,
+      "rule_count": 168723,
+      "previous_count": 168425,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,16 +1160,16 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 212101,
-          "considered_lines": 212490,
+          "previous_source_rules": 212490,
+          "considered_lines": 212797,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7436121,
-          "sha256": "8f39d2dd55633d1417756876c3828af8635bd458d7229cf3b87ff0d9bb3dc532",
+          "bytes": 7446394,
+          "sha256": "fc57c12f02b9c76f87ee910de49c4233fc79b5486cd187026f5a413a018e94c6",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 212490,
+          "rules": 212797,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1178,16 +1178,16 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 212106,
-          "considered_lines": 212495,
+          "previous_source_rules": 212495,
+          "considered_lines": 212802,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 8923755,
-          "sha256": "ce2a90ffc40e2101d15610c07532f74b76c852e0316c5c5497dc74661ca1e61a",
+          "bytes": 8936177,
+          "sha256": "8869a12d0ee01f7b3e1896dc94d7373fb1bfd54b5e7cf32aeb5182eda521e1ef",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 212495,
+          "rules": 212802,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 46037
+      "reject_proxy_overlap_removed": 46046
     },
     "reject/privacy": {
       "state": "updated",
@@ -1274,10 +1274,10 @@
     "developer": 165,
     "gaming": 723,
     "shopping": 453,
-    "service": 2095,
-    "global": 49942,
+    "service": 2100,
+    "global": 49944,
     "china": 120217,
-    "reject": 168614
+    "reject": 168912
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -23875,7 +23875,7 @@
     },
     "service/google": {
       "type_counts": {
-        "DOMAIN": 128,
+        "DOMAIN": 133,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 849,
         "IP-CIDR": 2,
@@ -23963,9 +23963,9 @@
     },
     "global/proxy": {
       "type_counts": {
-        "DOMAIN": 2282,
+        "DOMAIN": 2283,
         "DOMAIN-KEYWORD": 39,
-        "DOMAIN-SUFFIX": 48594,
+        "DOMAIN-SUFFIX": 48595,
         "IP-CIDR": 13,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -23994,7 +23994,7 @@
       "type_counts": {
         "DOMAIN": 780,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 166860,
+        "DOMAIN-SUFFIX": 167158,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24022,7 +24022,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6700,
+    "count": 6706,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -26445,6 +26445,32 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN,aicode.clients.google.com"
+        },
+        "covering": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN-SUFFIX,google.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN,aicode.clients6.google.com"
+        },
+        "covering": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN-SUFFIX,google.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,aiseet.aa.atianqi.com"
@@ -26551,7 +26577,33 @@
         "covered": {
           "category": "service",
           "item": "google",
+          "rule": "DOMAIN,alkalicore-pa.clients.google.com"
+        },
+        "covering": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN-SUFFIX,google.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "service",
+          "item": "google",
           "rule": "DOMAIN,alkalicore-pa.clients6.google.com"
+        },
+        "covering": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN-SUFFIX,google.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "service",
+          "item": "google",
+          "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com"
         },
         "covering": {
           "category": "service",
@@ -26565,58 +26617,6 @@
           "category": "ai",
           "item": "gemini",
           "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,alog.umeng.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,umeng.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,alogus.umeng.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,umeng.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,alt1-mtalk.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,alt2-mtalk.google.com"
         },
         "covering": {
           "category": "service",
@@ -28648,12 +28648,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 46038,
+    "removed_count": 46047,
     "per_item": {
       "advertising": {
-        "before": 214462,
-        "after": 168425,
-        "removed": 46037
+        "before": 214769,
+        "after": 168723,
+        "removed": 46046
       },
       "privacy": {
         "before": 20,
@@ -29674,7 +29674,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 862,
+    "moved_count": 867,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -30109,7 +30109,55 @@
         "parent_rule": "DOMAIN-SUFFIX,apple.com.akadns.net"
       },
       {
+        "rule": "DOMAIN,aicode.clients.google.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "rule": "DOMAIN,aicode.clients6.google.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "rule": "DOMAIN,alkalicore-pa.clients.google.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
         "rule": "DOMAIN,alkalicore-pa.clients6.google.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32027,54 +32075,6 @@
           "item": "google"
         },
         "parent_rule": "DOMAIN-SUFFIX,google.com.gt"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.com.hk",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.hk"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.com.ly",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.ly"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.com.mx",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.mx"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.com.my",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.my"
       }
     ],
     "passes": 2
@@ -32103,10 +32103,10 @@
       "developer": 165,
       "gaming": 723,
       "shopping": 453,
-      "service": 2095,
-      "global": 49942,
+      "service": 2100,
+      "global": 49944,
       "china": 120217,
-      "reject": 168614
+      "reject": 168912
     }
   },
   "config_audit": [],
@@ -32131,7 +32131,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6700
+        "count": 6706
       },
       {
         "severity": "INFO",
@@ -32141,12 +32141,12 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 46038
+        "count": 46047
       },
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 862
+        "count": 867
       }
     ]
   },
@@ -32154,15 +32154,15 @@
     "exact_duplicate_occurrences": 2197,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1893,
-    "semantic_domain_redundancy_count": 6700,
+    "semantic_domain_redundancy_count": 6706,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 46038,
+    "reject_proxy_overlap_removed": 46047,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 862
+    "child_collapsed_count": 867
   },
   "direct_sanitization": {
     "input_rules": 120528,
@@ -32175,7 +32175,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53339,
+    "proxy_domain_evidence_rules": 53346,
     "foreign_tld_count": 817
   }
 }

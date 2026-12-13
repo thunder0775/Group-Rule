@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-12T15:00:23+00:00`
+生成时间：`2026-12-13T13:45:48+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -15,14 +15,14 @@
 - 精确重复出现次数：`2197`
 - 同分类重复规则：`144`
 - 跨分类重复规则：`1893`
-- DOMAIN 语义冗余：`6700`
+- DOMAIN 语义冗余：`6706`
 - CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`46038`
+- reject 与代理域重叠已剔除：`46047`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`862`
+- 子域并入父分类：`867`
 
 ## 分类统计
 
@@ -32,10 +32,10 @@
 - `developer`：165 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：2095 条
-- `global`：49942 条
+- `service`：2100 条
+- `global`：49944 条
 - `china`：120217 条
-- `reject`：168614 条
+- `reject`：168912 条
 
 ## 闸门结果
 
@@ -53,7 +53,7 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6700`（排除裸 TLD）
+DOMAIN 父子覆盖：`6706`（排除裸 TLD）
 CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`457`
 
 ## reject 代理域重叠清理
 
-剔除条数：`46038`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`46047`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`457`
 
 ## 子域并入父分类
 
-移动条数：`862`
+移动条数：`867`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
@@ -257,7 +257,11 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,swdist.apple.com.akadns.net`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,weather-data.apple.com.akadns.net`：`service/apple` → `developer/developer`
+- `DOMAIN,aicode.clients.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,aicode.clients6.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,alkalicore-pa.clients.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alkalicore-pa.clients6.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,alkalimakersuite-pa.clients.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt1-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt2-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt3-mtalk.google.com`：`global/proxy` → `service/google`
@@ -267,10 +271,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN,alt7-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt8-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,android.googlesource.com`：`global/proxy` → `service/google`
-- `DOMAIN,antigravity-pa.googleapis.com`：`global/proxy` → `service/google`
-- `DOMAIN,antigravity.googleapis.com`：`global/proxy` → `service/google`
-- `DOMAIN,api.viu.now.com`：`global/proxy` → `streaming/max`
-- `DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net`：`global/proxy` → `developer/developer`
 
 ## 跨分类冲突（最多 100 条）
 
