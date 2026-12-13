@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:45:48+00:00",
+  "generated_at": "2026-12-13T15:08:14+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -775,7 +775,7 @@
     "service/google": {
       "state": "updated",
       "rule_count": 992,
-      "previous_count": 987,
+      "previous_count": 992,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 51077,
-      "previous_count": 51075,
+      "previous_count": 51077,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27305,
+          "previous_source_rules": 27312,
           "considered_lines": 27312,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27563,
+          "previous_source_rules": 27570,
           "considered_lines": 27582,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1071,13 +1071,13 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 47522,
+          "previous_source_rules": 47523,
           "considered_lines": 47523,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363412,
-          "sha256": "57aae193c97d1f160ff4f9f5bacfa84342b331ca53bc176b2ea80ed7bddc6f9e",
+          "sha256": "cc869e1fc5d4e6250b917be4244c076b093f7507649a8043962ee35291f0708f",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47523,
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 168723,
-      "previous_count": 168425,
+      "previous_count": 168723,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 212490,
+          "previous_source_rules": 212797,
           "considered_lines": 212797,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 212495,
+          "previous_source_rules": 212802,
           "considered_lines": 212802,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
