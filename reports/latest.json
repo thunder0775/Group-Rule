@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:29:42+00:00",
+  "generated_at": "2026-12-15T17:02:47+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1026,7 +1026,7 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 51077,
+      "rule_count": 51080,
       "previous_count": 51077,
       "healthy_sources": 3,
       "sources": [
@@ -1036,15 +1036,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 27312,
-          "considered_lines": 27312,
+          "considered_lines": 27315,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 782347,
-          "sha256": "052dc73094529f6330d9b08091d563257f42d147698096bfb84b2c568fdfa6eb",
+          "bytes": 782424,
+          "sha256": "311a40636789384ebdb231a708617c15f77b42f6ab2819b759c0a498008feabd",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27312,
+          "rules": 27315,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1054,15 +1054,15 @@
           "policy_filter": "PROXY",
           "min_rules": 1,
           "previous_source_rules": 27570,
-          "considered_lines": 27582,
+          "considered_lines": 27585,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 960048,
-          "sha256": "bfcb2f32f3855fdf4d572745a0dda6ca0076a4c6b2cf7dbf58d52a87b14ec748",
+          "bytes": 960143,
+          "sha256": "88e70e802c90f672fb97e9a009e74f8cd727c6f9fbc83beb45195aff9360ecc3",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27570,
+          "rules": 27573,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363435,
-          "sha256": "5fe297e5b666d897d27cb851cb1209efd7cc32e74f1a5211a8a27199a1fe0f17",
+          "sha256": "4b43bc3f3af94d0f3fa99cdd8a3f4ddcd73cbed173e2136acca8bf347ca88749",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47524,
@@ -1133,7 +1133,7 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 169073,
+      "rule_count": 169547,
       "previous_count": 169073,
       "healthy_sources": 4,
       "sources": [
@@ -1161,15 +1161,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 213157,
-          "considered_lines": 213157,
+          "considered_lines": 214969,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7458531,
-          "sha256": "b31679f5aa302fe592776ef50665ab5af1fd8a72526202ef6c07ca087fa81712",
+          "bytes": 7527537,
+          "sha256": "dc0b6091e173f12ca34e68004a3effd95c32690cd364fbaa3940941989523f34",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 213157,
+          "rules": 214969,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1179,15 +1179,15 @@
           "policy_filter": "REJECT",
           "min_rules": 1,
           "previous_source_rules": 213162,
-          "considered_lines": 213162,
+          "considered_lines": 214974,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 8950834,
-          "sha256": "0aeb91077addb2e8dd50f338de29318d984c4592f75d384b903a7f9f619a0d94",
+          "bytes": 9032524,
+          "sha256": "429817ff8a27f40780521b4340760156e8f5f1107ffe16f91f1878f9569cf414",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 213162,
+          "rules": 214974,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 46056
+      "reject_proxy_overlap_removed": 47394
     },
     "reject/privacy": {
       "state": "updated",
@@ -1275,9 +1275,9 @@
     "gaming": 723,
     "shopping": 453,
     "service": 2100,
-    "global": 49944,
+    "global": 49947,
     "china": 120217,
-    "reject": 169262
+    "reject": 169736
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -23965,7 +23965,7 @@
       "type_counts": {
         "DOMAIN": 2283,
         "DOMAIN-KEYWORD": 39,
-        "DOMAIN-SUFFIX": 48595,
+        "DOMAIN-SUFFIX": 48598,
         "IP-CIDR": 13,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -23994,7 +23994,7 @@
       "type_counts": {
         "DOMAIN": 780,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 167508,
+        "DOMAIN-SUFFIX": 167982,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24022,7 +24022,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6706,
+    "count": 6707,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -28648,12 +28648,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 46057,
+    "removed_count": 47395,
     "per_item": {
       "advertising": {
-        "before": 215129,
-        "after": 169073,
-        "removed": 46056
+        "before": 216941,
+        "after": 169547,
+        "removed": 47394
       },
       "privacy": {
         "before": 20,
@@ -29055,6 +29055,11 @@
       {
         "item": "advertising",
         "rule": "DOMAIN-SUFFIX,1mrmsp0ki.de",
+        "reason": "covered_by_proxy"
+      },
+      {
+        "item": "advertising",
+        "rule": "DOMAIN-SUFFIX,1n1lyt93s.stoll-fenstertechnik.de",
         "reason": "covered_by_proxy"
       },
       {
@@ -29660,11 +29665,6 @@
       {
         "item": "advertising",
         "rule": "DOMAIN-SUFFIX,316feq0nc.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,317796hmh.de",
         "reason": "covered_by_proxy"
       }
     ]
@@ -32104,9 +32104,9 @@
       "gaming": 723,
       "shopping": 453,
       "service": 2100,
-      "global": 49944,
+      "global": 49947,
       "china": 120217,
-      "reject": 169262
+      "reject": 169736
     }
   },
   "config_audit": [],
@@ -32131,7 +32131,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6706
+        "count": 6707
       },
       {
         "severity": "INFO",
@@ -32141,7 +32141,7 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 46057
+        "count": 47395
       },
       {
         "severity": "INFO",
@@ -32154,13 +32154,13 @@
     "exact_duplicate_occurrences": 2197,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1893,
-    "semantic_domain_redundancy_count": 6706,
+    "semantic_domain_redundancy_count": 6707,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 46057,
+    "reject_proxy_overlap_removed": 47395,
     "child_policy_split_count": 0,
     "child_collapsed_count": 867
   },
@@ -32175,7 +32175,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53346,
+    "proxy_domain_evidence_rules": 53349,
     "foreign_tld_count": 817
   }
 }
