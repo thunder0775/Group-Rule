@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-16T08:08:36+00:00`
+生成时间：`2026-12-16T11:53:37+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -20,7 +20,7 @@
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`47395`
+- reject 与代理域重叠已剔除：`47403`
 - 父子策略分裂（跨代理分类）：`0`
 - 子域并入父分类：`867`
 
@@ -33,9 +33,9 @@
 - `gaming`：723 条
 - `shopping`：453 条
 - `service`：2100 条
-- `global`：49947 条
+- `global`：49954 条
 - `china`：120217 条
-- `reject`：169736 条
+- `reject`：170087 条
 
 ## 闸门结果
 
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`457`
 
 ## reject 代理域重叠清理
 
-剔除条数：`47395`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`47403`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
