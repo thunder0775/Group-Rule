@@ -39,10 +39,10 @@
     "URL-REGEX": 160,
     "USER-AGENT": 51
   },
-  "geosite_size_bytes": 15198365,
-  "geoip_size_bytes": 2263706,
-  "geosite_sha256": "e90e98e1f7023984e3d12e531bcf91514eff643f5ce45d5c88fbd174a9f0f702",
-  "geoip_sha256": "2c20be27c68a0d68b6f5924d9f4f88ae19b86428ea60b5508cbfc47c48a45760",
+  "geosite_size_bytes": 15196872,
+  "geoip_size_bytes": 2263828,
+  "geosite_sha256": "9e0caf4358a826c3a27abea45da3a7adc64547c2b3baaf64d388371de1fe2015",
+  "geoip_sha256": "c81237c89e7ee86be6182fa472c625032f49ef04f30bb9b88a9a207ce7b7deae",
   "categories": {
     "gr-reject": {
       "source": "rules/compiled/reject.list",
