@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:25:57+00:00",
+  "generated_at": "2026-12-17T06:51:32+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363512,
-          "sha256": "aaf801511936832afa87bc390898261df44160b7913aee8a7551315b0f5da921",
+          "sha256": "d754707d437947e48691f9082279c319b290f45cd7156a7a7948948d07d2cf54",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47527,
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 170281,
-      "previous_count": 169898,
+      "previous_count": 170281,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 215328,
+          "previous_source_rules": 215720,
           "considered_lines": 215720,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 215333,
+          "previous_source_rules": 215725,
           "considered_lines": 215725,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
