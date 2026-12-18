@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-17T22:44:12+00:00`
+生成时间：`2026-12-18T01:53:13+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -12,30 +12,30 @@
 
 ## 总体质量
 
-- 精确重复出现次数：`2197`
+- 精确重复出现次数：`2198`
 - 同分类重复规则：`144`
-- 跨分类重复规则：`1893`
-- DOMAIN 语义冗余：`6707`
+- 跨分类重复规则：`1894`
+- DOMAIN 语义冗余：`6840`
 - CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`47412`
+- reject 与代理域重叠已剔除：`47452`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`867`
+- 子域并入父分类：`878`
 
 ## 分类统计
 
-- `ai`：81 条
-- `streaming`：1805 条
+- `ai`：86 条
+- `streaming`：1808 条
 - `social`：769 条
 - `developer`：165 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：2100 条
-- `global`：49954 条
-- `china`：120217 条
-- `reject`：170470 条
+- `service`：2102 条
+- `global`：50119 条
+- `china`：120216 条
+- `reject`：170826 条
 
 ## 闸门结果
 
@@ -53,7 +53,7 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6707`（排除裸 TLD）
+DOMAIN 父子覆盖：`6840`（排除裸 TLD）
 CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
@@ -96,6 +96,8 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN,1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
 - `DOMAIN,1gr5dgmttgha1hcttgrzdnpo.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
 - `DOMAIN,1graukmttga4nhcjtgozdgce.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,1l-hit.mail.ru` ← `DOMAIN-SUFFIX,mail.ru`
+- `DOMAIN,1l-hit.vkplay.ru` ← `DOMAIN-SUFFIX,vkplay.ru`
 - `DOMAIN,218-91-225-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
 - `DOMAIN,219-155-150-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
 - `DOMAIN,222-188-6-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
@@ -106,8 +108,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN,3dns-3.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
 - `DOMAIN,3dns-4.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
 - `DOMAIN,3dns-5.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3dns.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
 
 ### CIDR 示例
 
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`457`
 
 ## reject 代理域重叠清理
 
-剔除条数：`47412`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`47452`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`457`
 
 ## 子域并入父分类
 
-移动条数：`867`
+移动条数：`878`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`

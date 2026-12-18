@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:44:12+00:00",
+  "generated_at": "2026-12-18T01:53:13+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -99,7 +99,7 @@
     },
     "ai/copilot": {
       "state": "updated",
-      "rule_count": 56,
+      "rule_count": 61,
       "previous_count": 56,
       "healthy_sources": 1,
       "sources": [
@@ -236,7 +236,7 @@
     },
     "streaming/spotify": {
       "state": "updated",
-      "rule_count": 33,
+      "rule_count": 36,
       "previous_count": 33,
       "healthy_sources": 1,
       "sources": [
@@ -774,7 +774,7 @@
     },
     "service/google": {
       "state": "updated",
-      "rule_count": 992,
+      "rule_count": 993,
       "previous_count": 992,
       "healthy_sources": 1,
       "sources": [
@@ -870,7 +870,7 @@
     },
     "service/microsoft": {
       "state": "updated",
-      "rule_count": 861,
+      "rule_count": 862,
       "previous_count": 861,
       "healthy_sources": 1,
       "sources": [
@@ -1026,7 +1026,7 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 51087,
+      "rule_count": 51252,
       "previous_count": 51087,
       "healthy_sources": 3,
       "sources": [
@@ -1054,15 +1054,15 @@
           "policy_filter": "PROXY",
           "min_rules": 1,
           "previous_source_rules": 27580,
-          "considered_lines": 27592,
+          "considered_lines": 27130,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 960365,
-          "sha256": "ce87bc7006ba38f65b9d494e977fb8f035525c78aced352f418d70f896c1072d",
+          "bytes": 940225,
+          "sha256": "1833a9f219032d485d02087ddda2f83821725d6ebb096a0bc6b834936ab01020",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27580,
+          "rules": 27118,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1072,15 +1072,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 47527,
-          "considered_lines": 47527,
+          "considered_lines": 47528,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 1363512,
-          "sha256": "8624ffbec79b0b03ca5ea03dbc8d7790975816fb544038cb063cef914f5b6627",
+          "bytes": 1363539,
+          "sha256": "45e15cf56095954a70431602895645bd06143ad44850985eaa21f265bb8fbfa3",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 47527,
+          "rules": 47528,
           "status": "ok",
           "redirect_host_changed": false
         }
@@ -1133,7 +1133,7 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 170281,
+      "rule_count": 170637,
       "previous_count": 170281,
       "healthy_sources": 4,
       "sources": [
@@ -1179,15 +1179,15 @@
           "policy_filter": "REJECT",
           "min_rules": 1,
           "previous_source_rules": 215725,
-          "considered_lines": 215725,
+          "considered_lines": 216120,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 9062925,
-          "sha256": "c119e9dcb5cbd4b6493f7cd11c0517b9968cc5a6cc2299cb00ba765417b2e36c",
+          "bytes": 9078884,
+          "sha256": "bfcab4eb09afba91a0544fd80f874bbcc61c7b58efdb81133e914b9ec3b2dcf5",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 215725,
+          "rules": 216120,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 47411
+      "reject_proxy_overlap_removed": 47451
     },
     "reject/privacy": {
       "state": "updated",
@@ -1268,16 +1268,16 @@
     }
   },
   "compiled_counts": {
-    "ai": 81,
-    "streaming": 1805,
+    "ai": 86,
+    "streaming": 1808,
     "social": 769,
     "developer": 165,
     "gaming": 723,
     "shopping": 453,
-    "service": 2100,
-    "global": 49954,
-    "china": 120217,
-    "reject": 170470
+    "service": 2102,
+    "global": 50119,
+    "china": 120216,
+    "reject": 170826
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -8813,6 +8813,10 @@
       "reject"
     ],
     "DOMAIN-SUFFIX,zantainet.com": [
+      "china",
+      "reject"
+    ],
+    "DOMAIN-SUFFIX,zbhuafx.com": [
       "china",
       "reject"
     ],
@@ -23484,6 +23488,13 @@
         "reject"
       ]
     },
+    "DOMAIN-SUFFIX,zbhuafx.com": {
+      "winner": "reject",
+      "categories": [
+        "china",
+        "reject"
+      ]
+    },
     "DOMAIN-SUFFIX,zbrushcn.com": {
       "winner": "reject",
       "categories": [
@@ -23617,7 +23628,7 @@
     },
     "ai/copilot": {
       "type_counts": {
-        "DOMAIN": 22,
+        "DOMAIN": 27,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 31,
         "IP-CIDR": 2
@@ -23679,7 +23690,7 @@
     },
     "streaming/spotify": {
       "type_counts": {
-        "DOMAIN": 8,
+        "DOMAIN": 11,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 21,
         "IP-CIDR": 2,
@@ -23875,7 +23886,7 @@
     },
     "service/google": {
       "type_counts": {
-        "DOMAIN": 133,
+        "DOMAIN": 134,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 849,
         "IP-CIDR": 2,
@@ -23909,7 +23920,7 @@
       "type_counts": {
         "DOMAIN": 96,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 761,
+        "DOMAIN-SUFFIX": 762,
         "USER-AGENT": 3
       },
       "invalid_domains": [],
@@ -23963,9 +23974,9 @@
     },
     "global/proxy": {
       "type_counts": {
-        "DOMAIN": 2283,
+        "DOMAIN": 2405,
         "DOMAIN-KEYWORD": 39,
-        "DOMAIN-SUFFIX": 48605,
+        "DOMAIN-SUFFIX": 48648,
         "IP-CIDR": 13,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -23992,9 +24003,9 @@
     },
     "reject/advertising": {
       "type_counts": {
-        "DOMAIN": 780,
+        "DOMAIN": 776,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 168716,
+        "DOMAIN-SUFFIX": 169076,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24022,7 +24033,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6707,
+    "count": 6840,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -24521,6 +24532,32 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,1l-hit.mail.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mail.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,1l-hit.vkplay.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vkplay.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "service",
           "item": "bilibili",
           "rule": "DOMAIN,218-91-225-1.ksyungslb.com"
@@ -24924,6 +24961,32 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ad-channel.diwodiwo.xyz"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,diwodiwo.xyz"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ad-display.diwodiwo.xyz"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,diwodiwo.xyz"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,ad-files.4pyun.com"
@@ -25093,6 +25156,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ad.ozone.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,ozone.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,ad.partner.gifshow.com"
@@ -25210,6 +25286,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ad4.mail.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mail.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,adapi.izuiyou.com"
@@ -25283,6 +25372,32 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,taobao.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adblogger.vk.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adblogger.vk.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.ru"
         }
       },
       {
@@ -25379,6 +25494,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "streaming",
+          "item": "spotify",
+          "rule": "DOMAIN,adeventtracker.spotify.com"
+        },
+        "covering": {
+          "category": "streaming",
+          "item": "spotify",
+          "rule": "DOMAIN-SUFFIX,spotify.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,adexpo.tencentmusic.com"
@@ -25400,6 +25528,19 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,qq.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adfstat.yandex.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,yandex.ru"
         }
       },
       {
@@ -25574,6 +25715,58 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads-gate.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads-img.mozilla.org"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mozilla.org"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads-integration.rustore.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,rustore.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads-media.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,ads-sdk-api.ranfenghd.com"
@@ -25639,6 +25832,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.dahlmessenger.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,dahlmessenger.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,ads.huan.tv"
@@ -25665,6 +25871,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.icq.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,icq.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,ads.inmobi.com"
@@ -25686,6 +25905,32 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,ishansong.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.mozilla.org"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mozilla.org"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.rustore.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,rustore.ru"
         }
       },
       {
@@ -25725,6 +25970,71 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,v3mh.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.vk.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.vk.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.yandex.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,yandex.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,ads.yango.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,yango.com"
         }
       },
       {
@@ -25829,6 +26139,58 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,zijieapi.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adsapp.dahlmessenger.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,dahlmessenger.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adsapp.stage.telega.info"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,telega.info"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adsapp.telega.info"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,telega.info"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adsdk.yandex.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,yandex.ru"
         }
       },
       {
@@ -26159,6 +26521,19 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "streaming",
+          "item": "spotify",
+          "rule": "DOMAIN,adstudio-assets.scdn.co"
+        },
+        "covering": {
+          "category": "streaming",
+          "item": "spotify",
+          "rule": "DOMAIN-SUFFIX,scdn.co"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,adtracker.adfunlink.com"
@@ -26211,6 +26586,32 @@
       {
         "type": "exact_domain_covered",
         "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adv.ozon.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,ozon.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adv.rustore.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,rustore.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,adv.sec.intl.miui.com"
@@ -26232,396 +26633,6 @@
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN-SUFFIX,adv.sec.miui.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-bj-req.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-bj.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-cn.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-open-service.youku.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adx-open-service.youku.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-os.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-os.bridgeoos.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adx-os.bridgeoos.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-saas.advlion.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,advlion.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-strategy-api-cn.statisticslinks.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,statisticslinks.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx.ads.heytapmobi.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ads.heytapmobi.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx.ads.oppomobile.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ads.oppomobile.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx.tuia.cn"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "hijacking",
-          "rule": "DOMAIN-SUFFIX,tuia.cn"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adxlog-adnet.vivo.com.cn"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adxlog-adnet.vivo.com.cn"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,aegis.qq.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,aegis.qq.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,afa7f374f51cc8991.awsglobalaccelerator.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,awsglobalaccelerator.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,agn.aty.sohu.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,sohu.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "ai",
-          "item": "gemini",
-          "rule": "DOMAIN,ai.google.dev"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.dev"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,aicode.clients.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,aicode.clients6.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,aiseet.aa.atianqi.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,atianqi.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "microsoft",
-          "rule": "DOMAIN,ajax.microsoft.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "microsoft",
-          "rule": "DOMAIN-SUFFIX,microsoft.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,ak.sail-horizon.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,sail-horizon.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "microsoft",
-          "rule": "DOMAIN,alcdn.msauth.net"
-        },
-        "covering": {
-          "category": "service",
-          "item": "microsoft",
-          "rule": "DOMAIN-SUFFIX,msauth.net"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,ali-ad.a.yximgs.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ali-ad.a.yximgs.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,ali-p2p-v2.pull.yximgs.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,yximgs.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,alicoccdncnc-xn.inter.71edge.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,71edge.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,alicoccdnct-xn.inter.71edge.com"
-        },
-        "covering": {
-          "category": "china",
-          "item": "domains",
-          "rule": "DOMAIN-SUFFIX,71edge.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,alkalicore-pa.clients.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,alkalicore-pa.clients6.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "ai",
-          "item": "gemini",
-          "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com"
-        },
-        "covering": {
-          "category": "service",
-          "item": "google",
-          "rule": "DOMAIN-SUFFIX,google.com"
         }
       }
     ],
@@ -28648,12 +28659,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 47412,
+    "removed_count": 47452,
     "per_item": {
       "advertising": {
-        "before": 217692,
-        "after": 170281,
-        "removed": 47411
+        "before": 218088,
+        "after": 170637,
+        "removed": 47451
       },
       "privacy": {
         "before": 20,
@@ -29674,7 +29685,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 867,
+    "moved_count": 878,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -32097,16 +32108,16 @@
     "problem_count": 0,
     "problems": [],
     "counts": {
-      "ai": 81,
-      "streaming": 1805,
+      "ai": 86,
+      "streaming": 1808,
       "social": 769,
       "developer": 165,
       "gaming": 723,
       "shopping": 453,
-      "service": 2100,
-      "global": 49954,
-      "china": 120217,
-      "reject": 170470
+      "service": 2102,
+      "global": 50119,
+      "china": 120216,
+      "reject": 170826
     }
   },
   "config_audit": [],
@@ -32131,7 +32142,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6707
+        "count": 6840
       },
       {
         "severity": "INFO",
@@ -32141,28 +32152,28 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 47412
+        "count": 47452
       },
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 867
+        "count": 878
       }
     ]
   },
   "global_quality": {
-    "exact_duplicate_occurrences": 2197,
+    "exact_duplicate_occurrences": 2198,
     "same_category_duplicate_rule_count": 144,
-    "cross_category_conflict_count": 1893,
-    "semantic_domain_redundancy_count": 6707,
+    "cross_category_conflict_count": 1894,
+    "semantic_domain_redundancy_count": 6840,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 47412,
+    "reject_proxy_overlap_removed": 47452,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 867
+    "child_collapsed_count": 878
   },
   "direct_sanitization": {
     "input_rules": 120528,
@@ -32175,7 +32186,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53356,
+    "proxy_domain_evidence_rules": 53531,
     "foreign_tld_count": 817
   }
 }
