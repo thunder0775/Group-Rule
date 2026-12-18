@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:47:43+00:00",
+  "generated_at": "2026-12-18T07:30:53+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -100,7 +100,7 @@
     "ai/copilot": {
       "state": "updated",
       "rule_count": 59,
-      "previous_count": 61,
+      "previous_count": 59,
       "healthy_sources": 1,
       "sources": [
         {
@@ -159,7 +159,7 @@
     "streaming/netflix": {
       "state": "updated",
       "rule_count": 1159,
-      "previous_count": 1160,
+      "previous_count": 1159,
       "healthy_sources": 1,
       "sources": [
         {
@@ -185,7 +185,7 @@
     "streaming/disney": {
       "state": "updated",
       "rule_count": 173,
-      "previous_count": 178,
+      "previous_count": 173,
       "healthy_sources": 1,
       "sources": [
         {
@@ -211,7 +211,7 @@
     "streaming/max": {
       "state": "updated",
       "rule_count": 53,
-      "previous_count": 54,
+      "previous_count": 53,
       "healthy_sources": 1,
       "sources": [
         {
@@ -237,7 +237,7 @@
     "streaming/spotify": {
       "state": "updated",
       "rule_count": 34,
-      "previous_count": 36,
+      "previous_count": 34,
       "healthy_sources": 1,
       "sources": [
         {
@@ -333,7 +333,7 @@
     "social/facebook": {
       "state": "updated",
       "rule_count": 582,
-      "previous_count": 590,
+      "previous_count": 582,
       "healthy_sources": 1,
       "sources": [
         {
@@ -437,7 +437,7 @@
     "social/discord": {
       "state": "updated",
       "rule_count": 34,
-      "previous_count": 36,
+      "previous_count": 34,
       "healthy_sources": 1,
       "sources": [
         {
@@ -463,7 +463,7 @@
     "developer/github": {
       "state": "updated",
       "rule_count": 37,
-      "previous_count": 47,
+      "previous_count": 37,
       "healthy_sources": 1,
       "sources": [
         {
@@ -515,7 +515,7 @@
     "developer/developer": {
       "state": "updated",
       "rule_count": 95,
-      "previous_count": 99,
+      "previous_count": 95,
       "healthy_sources": 1,
       "sources": [
         {
@@ -541,7 +541,7 @@
     "developer/dropbox": {
       "state": "updated",
       "rule_count": 19,
-      "previous_count": 21,
+      "previous_count": 19,
       "healthy_sources": 1,
       "sources": [
         {
@@ -775,7 +775,7 @@
     "service/google": {
       "state": "updated",
       "rule_count": 871,
-      "previous_count": 993,
+      "previous_count": 871,
       "healthy_sources": 1,
       "sources": [
         {
@@ -801,7 +801,7 @@
     "service/apple": {
       "state": "updated",
       "rule_count": 193,
-      "previous_count": 198,
+      "previous_count": 193,
       "healthy_sources": 2,
       "sources": [
         {
@@ -871,7 +871,7 @@
     "service/microsoft": {
       "state": "updated",
       "rule_count": 836,
-      "previous_count": 862,
+      "previous_count": 836,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 50831,
-      "previous_count": 51252,
+      "previous_count": 50831,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1035,7 +1035,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 27322,
+          "previous_source_rules": 26857,
           "considered_lines": 26857,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363539,
-          "sha256": "e1abab26ddae062858a582a9b355ebd69fb26add6e362ef32660be2ed9639343",
+          "sha256": "febbd6ecda9a43f28524d4d96b203167f56068f0caa59728301201b4752a5437",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47528,
@@ -1134,7 +1134,7 @@
     "reject/advertising": {
       "state": "updated",
       "rule_count": 170636,
-      "previous_count": 170637,
+      "previous_count": 170636,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1160,7 +1160,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 215720,
+          "previous_source_rules": 216115,
           "considered_lines": 216115,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
