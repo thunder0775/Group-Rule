@@ -660,14 +660,6 @@ IP-CIDR,54.162.243.80/32
 IP-CIDR,54.173.34.141/32
 IP-CIDR,54.235.23.242/32
 IP-CIDR,54.93.124.31/32
-DOMAIN,developers.facebook.com
-DOMAIN,fbcdn-a.akamaihd.net
-DOMAIN,time.facebook.com
-DOMAIN,time1.facebook.com
-DOMAIN,time2.facebook.com
-DOMAIN,time3.facebook.com
-DOMAIN,time4.facebook.com
-DOMAIN,time5.facebook.com
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,apps.fbsbx.com
 DOMAIN-SUFFIX,attachment.fbsbx.com
@@ -721,8 +713,6 @@ DOMAIN-SUFFIX,discordsays.com
 DOMAIN-SUFFIX,discordstatus.com
 DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,watchanimeattheoffice.com
-DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
-DOMAIN,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,dl-canary.discordapp.net
 DOMAIN-SUFFIX,dl.discordapp.net
 DOMAIN-SUFFIX,images-ext-1.discordapp.net

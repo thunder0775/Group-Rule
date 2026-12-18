@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-18T01:53:13+00:00`
+生成时间：`2026-12-18T05:47:43+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -12,30 +12,30 @@
 
 ## 总体质量
 
-- 精确重复出现次数：`2198`
+- 精确重复出现次数：`2197`
 - 同分类重复规则：`144`
-- 跨分类重复规则：`1894`
-- DOMAIN 语义冗余：`6840`
+- 跨分类重复规则：`1893`
+- DOMAIN 语义冗余：`6123`
 - CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
 - reject 与代理域重叠已剔除：`47452`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`878`
+- 子域并入父分类：`687`
 
 ## 分类统计
 
-- `ai`：86 条
-- `streaming`：1808 条
-- `social`：769 条
-- `developer`：165 条
+- `ai`：84 条
+- `streaming`：1799 条
+- `social`：759 条
+- `developer`：149 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：2102 条
-- `global`：50119 条
+- `service`：1950 条
+- `global`：49698 条
 - `china`：120216 条
-- `reject`：170826 条
+- `reject`：170825 条
 
 ## 闸门结果
 
@@ -53,7 +53,7 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6840`（排除裸 TLD）
+DOMAIN 父子覆盖：`6123`（排除裸 TLD）
 CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
@@ -103,11 +103,11 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN,222-188-6-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
 - `DOMAIN,36-104-134-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
 - `DOMAIN,36-25-252-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,3dns-1.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3dns-2.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3dns-3.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3dns-4.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
-- `DOMAIN,3dns-5.adobe.com` ← `DOMAIN-SUFFIX,adobe.com`
+- `DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,3geauymtsgrzdnqbofa5do.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
 
 ### CIDR 示例
 
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`457`
 
 ## 子域并入父分类
 
-移动条数：`878`
+移动条数：`687`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
@@ -257,24 +257,23 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,swdist.apple.com.akadns.net`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,weather-data.apple.com.akadns.net`：`service/apple` → `developer/developer`
-- `DOMAIN,aicode.clients.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,aicode.clients6.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,alkalicore-pa.clients.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,alkalicore-pa.clients6.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,alkalimakersuite-pa.clients.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,adeventtracker.spotify.com`：`global/proxy` → `streaming/spotify`
+- `DOMAIN,adstudio-assets.scdn.co`：`global/proxy` → `streaming/spotify`
 - `DOMAIN,alt1-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt2-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt3-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt4-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt5-mtalk.google.com`：`global/proxy` → `service/google`
 - `DOMAIN,alt6-mtalk.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,alt7-mtalk.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,alt8-mtalk.google.com`：`global/proxy` → `service/google`
-- `DOMAIN,android.googlesource.com`：`global/proxy` → `service/google`
+- `DOMAIN,analytics.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,bloodhound.spotify.com`：`global/proxy` → `streaming/spotify`
+- `DOMAIN,copilot-telemetry-service.githubusercontent.com`：`global/proxy` → `developer/github`
+- `DOMAIN,copilot-telemetry.githubusercontent.com`：`global/proxy` → `developer/github`
+- `DOMAIN,dc.applicationinsights.azure.com`：`global/proxy` → `service/microsoft`
+- `DOMAIN,dc.services.visualstudio.com`：`global/proxy` → `service/microsoft`
 
 ## 跨分类冲突（最多 100 条）
 
-- `DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net` → 胜出 `gaming`；涉及 gaming, service
 - `DOMAIN-SUFFIX,003store.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,100classicbooks.com` → 胜出 `gaming`；涉及 gaming, global
 - `DOMAIN-SUFFIX,11222.com` → 胜出 `china`；涉及 china, global
@@ -374,6 +373,7 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,adsmogo.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adsmogo.mobi` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adsmogo.net` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,adukwai.com` → 胜出 `reject`；涉及 china, reject
 
 ## 编译输出校验
 

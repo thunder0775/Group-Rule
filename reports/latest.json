@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:53:13+00:00",
+  "generated_at": "2026-12-18T05:47:43+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -99,8 +99,8 @@
     },
     "ai/copilot": {
       "state": "updated",
-      "rule_count": 61,
-      "previous_count": 56,
+      "rule_count": 59,
+      "previous_count": 61,
       "healthy_sources": 1,
       "sources": [
         {
@@ -158,7 +158,7 @@
     },
     "streaming/netflix": {
       "state": "updated",
-      "rule_count": 1160,
+      "rule_count": 1159,
       "previous_count": 1160,
       "healthy_sources": 1,
       "sources": [
@@ -184,7 +184,7 @@
     },
     "streaming/disney": {
       "state": "updated",
-      "rule_count": 178,
+      "rule_count": 173,
       "previous_count": 178,
       "healthy_sources": 1,
       "sources": [
@@ -210,7 +210,7 @@
     },
     "streaming/max": {
       "state": "updated",
-      "rule_count": 54,
+      "rule_count": 53,
       "previous_count": 54,
       "healthy_sources": 1,
       "sources": [
@@ -236,8 +236,8 @@
     },
     "streaming/spotify": {
       "state": "updated",
-      "rule_count": 36,
-      "previous_count": 33,
+      "rule_count": 34,
+      "previous_count": 36,
       "healthy_sources": 1,
       "sources": [
         {
@@ -332,7 +332,7 @@
     },
     "social/facebook": {
       "state": "updated",
-      "rule_count": 590,
+      "rule_count": 582,
       "previous_count": 590,
       "healthy_sources": 1,
       "sources": [
@@ -436,7 +436,7 @@
     },
     "social/discord": {
       "state": "updated",
-      "rule_count": 36,
+      "rule_count": 34,
       "previous_count": 36,
       "healthy_sources": 1,
       "sources": [
@@ -462,7 +462,7 @@
     },
     "developer/github": {
       "state": "updated",
-      "rule_count": 47,
+      "rule_count": 37,
       "previous_count": 47,
       "healthy_sources": 1,
       "sources": [
@@ -514,7 +514,7 @@
     },
     "developer/developer": {
       "state": "updated",
-      "rule_count": 99,
+      "rule_count": 95,
       "previous_count": 99,
       "healthy_sources": 1,
       "sources": [
@@ -540,7 +540,7 @@
     },
     "developer/dropbox": {
       "state": "updated",
-      "rule_count": 21,
+      "rule_count": 19,
       "previous_count": 21,
       "healthy_sources": 1,
       "sources": [
@@ -774,8 +774,8 @@
     },
     "service/google": {
       "state": "updated",
-      "rule_count": 993,
-      "previous_count": 992,
+      "rule_count": 871,
+      "previous_count": 993,
       "healthy_sources": 1,
       "sources": [
         {
@@ -800,7 +800,7 @@
     },
     "service/apple": {
       "state": "updated",
-      "rule_count": 198,
+      "rule_count": 193,
       "previous_count": 198,
       "healthy_sources": 2,
       "sources": [
@@ -859,7 +859,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1550,
-          "sha256": "c5279e1a56dcd8cebc9f08d407d0c3edf8cc6e12633c33ef9d4c227936bdd6c5",
+          "sha256": "187fc602218009876224c8dae97cd1f3971bfeb8dd2ae2430a19282e4cc93fe1",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/icloud.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 53,
@@ -870,8 +870,8 @@
     },
     "service/microsoft": {
       "state": "updated",
-      "rule_count": 862,
-      "previous_count": 861,
+      "rule_count": 836,
+      "previous_count": 862,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1026,8 +1026,8 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 51252,
-      "previous_count": 51087,
+      "rule_count": 50831,
+      "previous_count": 51252,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1036,15 +1036,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 27322,
-          "considered_lines": 27322,
+          "considered_lines": 26857,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 782604,
-          "sha256": "a30d7452464d2daac9a65f2cb16015b9d559fbf861dbfe8b61c4bbf81280e659",
+          "bytes": 765074,
+          "sha256": "3220b6e97b6e94cdde440fb583b8ee445b1f3a90ae137765b15085c30efc1ced",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27322,
+          "rules": 26857,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27580,
+          "previous_source_rules": 27118,
           "considered_lines": 27130,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1071,13 +1071,13 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 47527,
+          "previous_source_rules": 47528,
           "considered_lines": 47528,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363539,
-          "sha256": "45e15cf56095954a70431602895645bd06143ad44850985eaa21f265bb8fbfa3",
+          "sha256": "e1abab26ddae062858a582a9b355ebd69fb26add6e362ef32660be2ed9639343",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47528,
@@ -1133,8 +1133,8 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 170637,
-      "previous_count": 170281,
+      "rule_count": 170636,
+      "previous_count": 170637,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1161,15 +1161,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 215720,
-          "considered_lines": 215720,
+          "considered_lines": 216115,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7552681,
-          "sha256": "ba911519b144b9a0b2059e6b2c152cd11d2c413a406af642dcb028a0223f56a3",
+          "bytes": 7565875,
+          "sha256": "7498b6acdccc58fb4169dc73b81f51801269d6278f0dec27c8755a82e8178866",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 215720,
+          "rules": 216115,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 215725,
+          "previous_source_rules": 216120,
           "considered_lines": 216120,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1268,16 +1268,16 @@
     }
   },
   "compiled_counts": {
-    "ai": 86,
-    "streaming": 1808,
-    "social": 769,
-    "developer": 165,
+    "ai": 84,
+    "streaming": 1799,
+    "social": 759,
+    "developer": 149,
     "gaming": 723,
     "shopping": 453,
-    "service": 2102,
-    "global": 50119,
+    "service": 1950,
+    "global": 49698,
     "china": 120216,
-    "reject": 170826
+    "reject": 170825
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -2455,10 +2455,6 @@
     "DOMAIN-SUFFIX,yoshisnewisland.com": [
       "gaming",
       "global"
-    ],
-    "DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net": [
-      "gaming",
-      "service"
     ],
     "DOMAIN-SUFFIX,battle.net": [
       "gaming",
@@ -12356,13 +12352,6 @@
       "categories": [
         "gaming",
         "global"
-      ]
-    },
-    "DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net": {
-      "winner": "gaming",
-      "categories": [
-        "gaming",
-        "service"
       ]
     },
     "DOMAIN-SUFFIX,battle.net": {
@@ -23628,7 +23617,7 @@
     },
     "ai/copilot": {
       "type_counts": {
-        "DOMAIN": 27,
+        "DOMAIN": 25,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 31,
         "IP-CIDR": 2
@@ -23658,7 +23647,7 @@
     },
     "streaming/netflix": {
       "type_counts": {
-        "DOMAIN": 4,
+        "DOMAIN": 3,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-SUFFIX": 32,
         "IP-CIDR": 1119,
@@ -23670,7 +23659,6 @@
     },
     "streaming/disney": {
       "type_counts": {
-        "DOMAIN": 5,
         "DOMAIN-SUFFIX": 172,
         "USER-AGENT": 1
       },
@@ -23680,7 +23668,6 @@
     },
     "streaming/max": {
       "type_counts": {
-        "DOMAIN": 1,
         "DOMAIN-SUFFIX": 51,
         "USER-AGENT": 2
       },
@@ -23690,7 +23677,7 @@
     },
     "streaming/spotify": {
       "type_counts": {
-        "DOMAIN": 11,
+        "DOMAIN": 9,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 21,
         "IP-CIDR": 2,
@@ -23723,7 +23710,6 @@
     },
     "social/facebook": {
       "type_counts": {
-        "DOMAIN": 8,
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 557,
         "IP-CIDR": 23
@@ -23762,7 +23748,6 @@
     },
     "social/discord": {
       "type_counts": {
-        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 34
       },
       "invalid_domains": [],
@@ -23771,7 +23756,7 @@
     },
     "developer/github": {
       "type_counts": {
-        "DOMAIN": 12,
+        "DOMAIN": 2,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 34
       },
@@ -23790,7 +23775,6 @@
     },
     "developer/developer": {
       "type_counts": {
-        "DOMAIN": 4,
         "DOMAIN-SUFFIX": 95
       },
       "invalid_domains": [],
@@ -23799,7 +23783,6 @@
     },
     "developer/dropbox": {
       "type_counts": {
-        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 19
       },
       "invalid_domains": [],
@@ -23886,7 +23869,7 @@
     },
     "service/google": {
       "type_counts": {
-        "DOMAIN": 134,
+        "DOMAIN": 12,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 849,
         "IP-CIDR": 2,
@@ -23898,7 +23881,7 @@
     },
     "service/apple": {
       "type_counts": {
-        "DOMAIN": 13,
+        "DOMAIN": 8,
         "DOMAIN-KEYWORD": 7,
         "DOMAIN-SUFFIX": 142,
         "IP-CIDR": 13,
@@ -23918,7 +23901,7 @@
     },
     "service/microsoft": {
       "type_counts": {
-        "DOMAIN": 96,
+        "DOMAIN": 70,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 762,
         "USER-AGENT": 3
@@ -23974,7 +23957,7 @@
     },
     "global/proxy": {
       "type_counts": {
-        "DOMAIN": 2405,
+        "DOMAIN": 1984,
         "DOMAIN-KEYWORD": 39,
         "DOMAIN-SUFFIX": 48648,
         "IP-CIDR": 13,
@@ -24005,7 +23988,7 @@
       "type_counts": {
         "DOMAIN": 776,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 169076,
+        "DOMAIN-SUFFIX": 169075,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24033,7 +24016,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6840,
+    "count": 6123,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -24623,84 +24606,6 @@
       {
         "type": "exact_domain_covered",
         "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns-1.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns-2.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns-3.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns-4.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns-5.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,3dns.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
           "category": "service",
           "item": "bilibili",
           "rule": "DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com"
@@ -24792,19 +24697,6 @@
       {
         "type": "exact_domain_covered",
         "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,a.ppy.sh"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,ppy.sh"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,a0.app.xiaomi.com"
@@ -24826,123 +24718,6 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,umeng.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,abematv.akamaized.net"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,abematv.akamaized.net"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,acd89244c803f7181.awsglobalaccelerator.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,awsglobalaccelerator.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate-sea.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate-sjc0.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate.wip1.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate.wip2.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate.wip3.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,activate.wip4.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
         }
       },
       {
@@ -25632,71 +25407,6 @@
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN-SUFFIX,adm.zhangyuyidong.cn"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adobe-dns-1.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adobe-dns-2.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adobe-dns-3.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adobe-dns-4.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adobe-dns.adobe.com"
-        },
-        "covering": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN-SUFFIX,adobe.com"
         }
       },
       {
@@ -26633,6 +26343,279 @@
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN-SUFFIX,adv.sec.miui.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,adv.vk.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-api-sandbox.wb.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wb.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-api-sandbox.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-api.wb.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wb.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-api.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-media-api.wb.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wb.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advert-media-api.wildberries.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,wildberries.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,advk.vk.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,vk.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-bj-req.anythinktech.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,anythinktech.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-bj.anythinktech.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,anythinktech.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-cn.anythinktech.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,anythinktech.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-open-service.youku.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,adx-open-service.youku.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-os.anythinktech.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,anythinktech.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-os.bridgeoos.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,adx-os.bridgeoos.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-saas.advlion.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,advlion.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx-strategy-api-cn.statisticslinks.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,statisticslinks.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx.ads.heytapmobi.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,ads.heytapmobi.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx.ads.oppomobile.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,ads.oppomobile.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adx.tuia.cn"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "hijacking",
+          "rule": "DOMAIN-SUFFIX,tuia.cn"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,adxlog-adnet.vivo.com.cn"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,adxlog-adnet.vivo.com.cn"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,aegis.qq.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,aegis.qq.com"
         }
       }
     ],
@@ -28662,8 +28645,8 @@
     "removed_count": 47452,
     "per_item": {
       "advertising": {
-        "before": 218088,
-        "after": 170637,
+        "before": 218087,
+        "after": 170636,
         "removed": 47451
       },
       "privacy": {
@@ -29685,7 +29668,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 878,
+    "moved_count": 687,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -30120,64 +30103,28 @@
         "parent_rule": "DOMAIN-SUFFIX,apple.com.akadns.net"
       },
       {
-        "rule": "DOMAIN,aicode.clients.google.com",
+        "rule": "DOMAIN,adeventtracker.spotify.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "service",
-          "item": "google"
+          "category": "streaming",
+          "item": "spotify"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
+        "parent_rule": "DOMAIN-SUFFIX,spotify.com"
       },
       {
-        "rule": "DOMAIN,aicode.clients6.google.com",
+        "rule": "DOMAIN,adstudio-assets.scdn.co",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "service",
-          "item": "google"
+          "category": "streaming",
+          "item": "spotify"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,alkalicore-pa.clients.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,alkalicore-pa.clients6.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,alkalimakersuite-pa.clients.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
+        "parent_rule": "DOMAIN-SUFFIX,scdn.co"
       },
       {
         "rule": "DOMAIN,alt1-mtalk.google.com",
@@ -30252,7 +30199,7 @@
         "parent_rule": "DOMAIN-SUFFIX,google.com"
       },
       {
-        "rule": "DOMAIN,alt7-mtalk.google.com",
+        "rule": "DOMAIN,analytics.google.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30264,127 +30211,7 @@
         "parent_rule": "DOMAIN-SUFFIX,google.com"
       },
       {
-        "rule": "DOMAIN,alt8-mtalk.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,android.googlesource.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googlesource.com"
-      },
-      {
-        "rule": "DOMAIN,antigravity-pa.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,antigravity.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,api.viu.now.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "max"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,now.com"
-      },
-      {
-        "rule": "DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "developer"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net"
-      },
-      {
-        "rule": "DOMAIN,appleworldwidedeveloper.sc.omtrdc.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "developer"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net"
-      },
-      {
-        "rule": "DOMAIN,appsgenaiserver-pa.clients.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,appsgenaiserver-pa.clients6.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,appsgenaiserver-pa.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,audio-ak-spotify-com.akamaized.net",
+        "rule": "DOMAIN,bloodhound.spotify.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30393,7 +30220,511 @@
           "category": "streaming",
           "item": "spotify"
         },
-        "parent_rule": "DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net"
+        "parent_rule": "DOMAIN-SUFFIX,spotify.com"
+      },
+      {
+        "rule": "DOMAIN,copilot-telemetry-service.githubusercontent.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "github"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
+      },
+      {
+        "rule": "DOMAIN,copilot-telemetry.githubusercontent.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "github"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
+      },
+      {
+        "rule": "DOMAIN,dc.applicationinsights.azure.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azure.com"
+      },
+      {
+        "rule": "DOMAIN,dc.services.visualstudio.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,visualstudio.com"
+      },
+      {
+        "rule": "DOMAIN,disney.my.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "disney"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,disney.my.sentry.io"
+      },
+      {
+        "rule": "DOMAIN,firebaselogging.googleapis.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "rule": "DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "gitlab"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com"
+      },
+      {
+        "rule": "DOMAIN,live.applicationinsights.azure.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azure.com"
+      },
+      {
+        "rule": "DOMAIN,mtalk.google.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
+      },
+      {
+        "rule": "DOMAIN,o1158394.ingest.us.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,o207216.ingest.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,o207216.ingest.us.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,o33249.ingest.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,o33249.ingest.us.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,o4504926511693824.ingest.sentry.io",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+      },
+      {
+        "rule": "DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "tiktok"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,ibyteimg.com"
+      },
+      {
+        "rule": "DOMAIN,rink.hockeyapp.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,hockeyapp.net"
+      },
+      {
+        "rule": "DOMAIN,rt.services.visualstudio.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,visualstudio.com"
+      },
+      {
+        "rule": "DOMAIN,supercell.helpshift.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,helpshift.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,browser.events.data.msn.cn",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,msn.cn"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,gtm.oasisfeng.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,oasisfeng.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "max"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,warnermediacdn.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,services.googleapis.cn",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.cn"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,wego.here.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,here.com"
+      },
+      {
+        "rule": "DOMAIN,swallow.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,swallow.apple.com"
+      },
+      {
+        "rule": "DOMAIN,seed-swallow.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,seed-swallow.siri.apple.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,mask.icloud.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "icloud"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,mask-api.icloud.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "icloud"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
+      },
+      {
+        "rule": "DOMAIN,probe.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,probe.siri.apple.com"
+      },
+      {
+        "rule": "DOMAIN,seed-sequoia.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,seed-sequoia.siri.apple.com"
+      },
+      {
+        "rule": "DOMAIN,swallow-apple-com.v.aaplimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,mask-h2.icloud.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "icloud"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
+      },
+      {
+        "rule": "DOMAIN,guzzoni.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,guzzoni.apple.com"
+      },
+      {
+        "rule": "DOMAIN,seed.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,seed.siri.apple.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,gateway.icloud.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "icloud"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
+      },
+      {
+        "rule": "DOMAIN,guzzoni-apple-com.v.aaplimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com"
+      },
+      {
+        "rule": "DOMAIN,ajax.microsoft.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "rule": "DOMAIN,alcdn.msauth.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,msauth.net"
+      },
+      {
+        "rule": "DOMAIN,assets-www.xbox.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,xbox.com"
+      },
+      {
+        "rule": "DOMAIN,assets.play.xbox.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,xbox.com"
+      },
+      {
+        "rule": "DOMAIN,attachments.office.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
+      },
+      {
+        "rule": "DOMAIN,az700632.vo.msecnd.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,msecnd.net"
       },
       {
         "rule": "DOMAIN,az764295.vo.msecnd.net",
@@ -30432,16 +30763,16 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,bingsettingssearch.trafficmanager.net",
+        "rule": "DOMAIN,badges.gitter.im",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "service",
-          "item": "microsoft"
+          "category": "developer",
+          "item": "gitlab"
         },
-        "parent_rule": "DOMAIN-SUFFIX,trafficmanager.net"
+        "parent_rule": "DOMAIN-SUFFIX,gitter.im"
       },
       {
         "rule": "DOMAIN,builds.dotnet.microsoft.com",
@@ -30456,19 +30787,7 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,bybit-exchange.github.io",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,github.io"
-      },
-      {
-        "rule": "DOMAIN,client-teamviewer-com.trafficmanager.net",
+        "rule": "DOMAIN,cdn-dynmedia-1.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30477,91 +30796,67 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,trafficmanager.net"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,clients1.google.com",
+        "rule": "DOMAIN,cdn.create.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
           "category": "service",
-          "item": "google"
+          "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,cloudaicompanion.googleapis.com",
+        "rule": "DOMAIN,cdn.designerapp.osi.office.net",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
           "category": "service",
-          "item": "google"
+          "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
       },
       {
-        "rule": "DOMAIN,cloudcode-pa.googleapis.com",
+        "rule": "DOMAIN,cdn.forms.office.net",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
           "category": "service",
-          "item": "google"
+          "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
       },
       {
-        "rule": "DOMAIN,copilot-proxy.githubusercontent.com",
+        "rule": "DOMAIN,cdn.techcommunity.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "developer",
-          "item": "github"
+          "category": "service",
+          "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,copilot-telemetry-service.githubusercontent.com",
+        "rule": "DOMAIN,cmtycdn.powerpages.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "developer",
-          "item": "github"
+          "category": "service",
+          "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
-      },
-      {
-        "rule": "DOMAIN,copilot-telemetry.githubusercontent.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
-      },
-      {
-        "rule": "DOMAIN,copilot-workspace.githubnext.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,githubnext.com"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
         "rule": "DOMAIN,copilotprodattachments.blob.core.windows.net",
@@ -30588,19 +30883,7 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,daily-cloudcode-pa.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,dc.applicationinsights.azure.com",
+        "rule": "DOMAIN,csp.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30609,31 +30892,7 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,azure.com"
-      },
-      {
-        "rule": "DOMAIN,dc.services.visualstudio.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,visualstudio.com"
-      },
-      {
-        "rule": "DOMAIN,default.exp-tas.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,exp-tas.com"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
         "rule": "DOMAIN,developer.microsoft.com",
@@ -30648,43 +30907,7 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,developers.facebook.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "social",
-          "item": "facebook"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,facebook.com"
-      },
-      {
-        "rule": "DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "social",
-          "item": "discord"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,discord-attachments-uploads-prd.storage.googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,disneyplus.com.ssl.sc.omtrdc.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "disney"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net"
-      },
-      {
-        "rule": "DOMAIN,dotnetcli.trafficmanager.net",
+        "rule": "DOMAIN,dlassets-ssl.xboxlive.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30693,22 +30916,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,trafficmanager.net"
+        "parent_rule": "DOMAIN-SUFFIX,xboxlive.com"
       },
       {
-        "rule": "DOMAIN,dropbox.zendesk.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "dropbox"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,dropbox.zendesk.com"
-      },
-      {
-        "rule": "DOMAIN,dtlgalleryint.cloudapp.net",
+        "rule": "DOMAIN,image.email.microsoftemail.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30717,10 +30928,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,cloudapp.net"
+        "parent_rule": "DOMAIN-SUFFIX,microsoftemail.com"
       },
       {
-        "rule": "DOMAIN,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com",
+        "rule": "DOMAIN,images-eds-ssl.xboxlive.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30729,202 +30940,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,azure.com"
+        "parent_rule": "DOMAIN-SUFFIX,xboxlive.com"
       },
       {
-        "rule": "DOMAIN,espn.api.edge.bamgrid.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "disney"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,bamgrid.com"
-      },
-      {
-        "rule": "DOMAIN,espn.hb.omtrdc.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "disney"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,espn.hb.omtrdc.net"
-      },
-      {
-        "rule": "DOMAIN,espndotcom.tt.omtrdc.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "disney"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net"
-      },
-      {
-        "rule": "DOMAIN,fbcdn-a.akamaihd.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "social",
-          "item": "facebook"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,fbcdn-a.akamaihd.net"
-      },
-      {
-        "rule": "DOMAIN,firebase.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseappcheck.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseappdistribution.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseapptesters.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebasedynamiclinks-ipv4.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebasedynamiclinks-ipv6.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseinappmessaging.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseinstallations.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaselogging.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,firebaseperusertopics-pa.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,geminiweb-pa.clients.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,geminiweb-pa.clients6.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,gigabyte2.azureedge.net",
+        "rule": "DOMAIN,images.ecomm.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -30933,94 +30952,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,azureedge.net"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,github-cloud.s3.amazonaws.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com"
-      },
-      {
-        "rule": "DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "gitlab"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com"
-      },
-      {
-        "rule": "DOMAIN,hammerandchisel.ssl.zendesk.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "social",
-          "item": "discord"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com"
-      },
-      {
-        "rule": "DOMAIN,heads4-ak-spotify-com.akamaized.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "spotify"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net"
-      },
-      {
-        "rule": "DOMAIN,hls-amt.itunes.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,itunes.apple.com"
-      },
-      {
-        "rule": "DOMAIN,hls.itunes.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,itunes.apple.com"
-      },
-      {
-        "rule": "DOMAIN,hulu.playback.edge.bamgrid.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "streaming",
-          "item": "disney"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,bamgrid.com"
-      },
-      {
-        "rule": "DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net",
+        "rule": "DOMAIN,learn-attachment.microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31029,10 +30964,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,img-s-msn-com.akamaized.net",
+        "rule": "DOMAIN,microsoft.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31041,43 +30976,7 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,img-s-msn-com.akamaized.net"
-      },
-      {
-        "rule": "DOMAIN,live.applicationinsights.azure.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,azure.com"
-      },
-      {
-        "rule": "DOMAIN,matsuridayo.github.io",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,github.io"
-      },
-      {
-        "rule": "DOMAIN,metacubex.github.io",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,github.io"
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
         "rule": "DOMAIN,mscrl.microsoft.com",
@@ -31092,55 +30991,7 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,mtalk-dev.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,mtalk-staging.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,mtalk.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,mtalk4.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,mwf-service.akamaized.net",
+        "rule": "DOMAIN,ntp.msn.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31149,91 +31000,7 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,mwf-service.akamaized.net"
-      },
-      {
-        "rule": "DOMAIN,nix-community.github.io",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "github"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,github.io"
-      },
-      {
-        "rule": "DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "developer"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com"
-      },
-      {
-        "rule": "DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "developer"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com"
-      },
-      {
-        "rule": "DOMAIN,notebooklm-pa.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,notebooklm.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,np-edge.itunes.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,itunes.apple.com"
-      },
-      {
-        "rule": "DOMAIN,o1158394.ingest.us.sentry.io",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "ai",
-          "item": "copilot"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,sentry.io"
+        "parent_rule": "DOMAIN-SUFFIX,msn.com"
       },
       {
         "rule": "DOMAIN,ocsp.microsoft.com",
@@ -31248,18 +31015,6 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,officecdn-microsoft-com.akamaized.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,officecdn-microsoft-com.akamaized.net"
-      },
-      {
         "rule": "DOMAIN,oneocsp.microsoft.com",
         "from": {
           "category": "global",
@@ -31270,66 +31025,6 @@
           "item": "microsoft"
         },
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
-      },
-      {
-        "rule": "DOMAIN,openaiapi-site.azureedge.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "ai",
-          "item": "copilot"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,openaiapi-site.azureedge.net"
-      },
-      {
-        "rule": "DOMAIN,openaiassets.blob.core.windows.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,windows.net"
-      },
-      {
-        "rule": "DOMAIN,openaicom.imgix.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "ai",
-          "item": "copilot"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,openaicom.imgix.net"
-      },
-      {
-        "rule": "DOMAIN,p-events-delivery.akamaized.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "developer"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,p-events-delivery.akamaized.net"
-      },
-      {
-        "rule": "DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "social",
-          "item": "tiktok"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,ibyteimg.com"
       },
       {
         "rule": "DOMAIN,packages.microsoft.com",
@@ -31344,66 +31039,6 @@
         "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
       },
       {
-        "rule": "DOMAIN,paper-attachments.s3.amazonaws.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "developer",
-          "item": "dropbox"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,paper-attachments.s3.amazonaws.com"
-      },
-      {
-        "rule": "DOMAIN,pki.google.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.com"
-      },
-      {
-        "rule": "DOMAIN,play-edge.itunes.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,itunes.apple.com"
-      },
-      {
-        "rule": "DOMAIN,poshtestgallery.cloudapp.net",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,cloudapp.net"
-      },
-      {
-        "rule": "DOMAIN,preprod-publicca.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
         "rule": "DOMAIN,prodforza.blob.core.windows.net",
         "from": {
           "category": "global",
@@ -31414,18 +31049,6 @@
           "item": "microsoft"
         },
         "parent_rule": "DOMAIN-SUFFIX,windows.net"
-      },
-      {
-        "rule": "DOMAIN,production-copilot-host-westus.webpubsub.azure.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "microsoft"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,azure.com"
       },
       {
         "rule": "DOMAIN,productionresultssa0.blob.core.windows.net",
@@ -31668,7 +31291,7 @@
         "parent_rule": "DOMAIN-SUFFIX,windows.net"
       },
       {
-        "rule": "DOMAIN,psg-int-centralus.cloudapp.net",
+        "rule": "DOMAIN,res-3.cdn.office.net",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31677,10 +31300,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,cloudapp.net"
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
       },
       {
-        "rule": "DOMAIN,psg-int-eastus.cloudapp.net",
+        "rule": "DOMAIN,res-geo.cdn.office.net",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31689,22 +31312,10 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,cloudapp.net"
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
       },
       {
-        "rule": "DOMAIN,publicca.googleapis.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
-      },
-      {
-        "rule": "DOMAIN,rink.hockeyapp.net",
+        "rule": "DOMAIN,shell.cdn.office.net",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31713,10 +31324,22 @@
           "category": "service",
           "item": "microsoft"
         },
-        "parent_rule": "DOMAIN-SUFFIX,hockeyapp.net"
+        "parent_rule": "DOMAIN-SUFFIX,office.net"
       },
       {
-        "rule": "DOMAIN,rt.services.visualstudio.com",
+        "rule": "DOMAIN,store-images.microsoft.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "rule": "DOMAIN,sts.online.visualstudio.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31728,7 +31351,103 @@
         "parent_rule": "DOMAIN-SUFFIX,visualstudio.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.ae",
+        "rule": "DOMAIN,time.windows.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,windows.com"
+      },
+      {
+        "rule": "DOMAIN,typescript.visualstudio.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,visualstudio.com"
+      },
+      {
+        "rule": "DOMAIN,uhf.microsoft.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "rule": "DOMAIN,upos-sz-mirroralibstar1.bilivideo.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "bilibili"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,bilivideo.com"
+      },
+      {
+        "rule": "DOMAIN,upos-sz-mirrorcosbstar1.bilivideo.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "bilibili"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,bilivideo.com"
+      },
+      {
+        "rule": "DOMAIN,vscode.blob.core.windows.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,windows.net"
+      },
+      {
+        "rule": "DOMAIN,vscode.search.windows.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,windows.net"
+      },
+      {
+        "rule": "DOMAIN,wcpstatic.microsoft.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,microsoft.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,1-ps.googleusercontent.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31737,10 +31456,46 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.ae"
+        "parent_rule": "DOMAIN-SUFFIX,googleusercontent.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.at",
+        "rule": "DOMAIN-SUFFIX,1224.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,1ff2d.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,21ffd1.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,2newcenturynet.blogspot.ae",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31749,10 +31504,34 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.at"
+        "parent_rule": "DOMAIN-SUFFIX,blogspot.ae"
       },
       {
-        "rule": "DOMAIN,scholar.google.be",
+        "rule": "DOMAIN-SUFFIX,39bf.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,4cbd1.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,5-gu.blogspot.com.ar",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31761,10 +31540,22 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.be"
+        "parent_rule": "DOMAIN-SUFFIX,blogspot.com.ar"
       },
       {
-        "rule": "DOMAIN,scholar.google.bg",
+        "rule": "DOMAIN-SUFFIX,770b3.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,8-ps.googleusercontent.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31773,10 +31564,82 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.bg"
+        "parent_rule": "DOMAIN-SUFFIX,googleusercontent.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.ca",
+        "rule": "DOMAIN-SUFFIX,865ba.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,a-0014.a-msedge.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,a-msedge.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,a0.twimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "twitter"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,twimg.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,about.gitlab.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "developer"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,gitlab.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,abs-0.twimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "twitter"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,twimg.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,abs-zero.twimg.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "twitter"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,twimg.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,admin.recaptcha.net",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31785,178 +31648,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.ca"
+        "parent_rule": "DOMAIN-SUFFIX,recaptcha.net"
       },
       {
-        "rule": "DOMAIN,scholar.google.cat",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.cat"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.ch",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.ch"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.cl",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.cl"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.cn",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.cn"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.cr",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.cr"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.id",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.id"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.il",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.il"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.in",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.in"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.jp",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.jp"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.kr",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.kr"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.nz",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.nz"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.th",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.th"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.ve",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.ve"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.co.za",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "google"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,google.co.za"
-      },
-      {
-        "rule": "DOMAIN,scholar.google.com",
+        "rule": "DOMAIN-SUFFIX,ads.google.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31968,7 +31663,7 @@
         "parent_rule": "DOMAIN-SUFFIX,google.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.ar",
+        "rule": "DOMAIN-SUFFIX,adsense.google.cn",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31977,10 +31672,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.ar"
+        "parent_rule": "DOMAIN-SUFFIX,google.cn"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.au",
+        "rule": "DOMAIN-SUFFIX,adsense.googleapis.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -31989,10 +31684,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.au"
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.bo",
+        "rule": "DOMAIN-SUFFIX,adwords-displayads.googleusercontent.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32001,10 +31696,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.bo"
+        "parent_rule": "DOMAIN-SUFFIX,googleusercontent.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.br",
+        "rule": "DOMAIN-SUFFIX,afd.l.google.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32013,10 +31708,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.br"
+        "parent_rule": "DOMAIN-SUFFIX,google.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.co",
+        "rule": "DOMAIN-SUFFIX,ai.googleblog.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32025,34 +31720,34 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.co"
+        "parent_rule": "DOMAIN-SUFFIX,googleblog.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.cu",
+        "rule": "DOMAIN-SUFFIX,ai.meta.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "service",
-          "item": "google"
+          "category": "social",
+          "item": "facebook"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.cu"
+        "parent_rule": "DOMAIN-SUFFIX,meta.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.do",
+        "rule": "DOMAIN-SUFFIX,amp.twimg.com",
         "from": {
           "category": "global",
           "item": "proxy"
         },
         "to": {
-          "category": "service",
-          "item": "google"
+          "category": "social",
+          "item": "twitter"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.do"
+        "parent_rule": "DOMAIN-SUFFIX,twimg.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.ec",
+        "rule": "DOMAIN-SUFFIX,analyticsreporting.googleapis.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32061,10 +31756,10 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.ec"
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.eg",
+        "rule": "DOMAIN-SUFFIX,android.googleapis.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32073,10 +31768,22 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.eg"
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
       },
       {
-        "rule": "DOMAIN,scholar.google.com.gt",
+        "rule": "DOMAIN-SUFFIX,anthropic.auth0.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,auth0.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,api-secure.recaptcha.net",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -32085,7 +31792,283 @@
           "category": "service",
           "item": "google"
         },
-        "parent_rule": "DOMAIN-SUFFIX,google.com.gt"
+        "parent_rule": "DOMAIN-SUFFIX,recaptcha.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,api-verify.recaptcha.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,recaptcha.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,api.onedrive.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "onedrive"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,onedrive.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,api.openai.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,openai.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,api.recaptcha.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,recaptcha.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,applicationinsights.azure.cn",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azure.cn"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,apps.fbsbx.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "facebook"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,fbsbx.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,arielefraimashbel.blogspot.com.au",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,blogspot.com.au"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,asia-east2-pubsub.googleapis.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googleapis.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,asia-east2-trans-filament-233005.cloudfunctions.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,cloudfunctions.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,asia-northeast1-saluton.cloudfunctions.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,cloudfunctions.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,asxhulcw.azureedge.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azureedge.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,attachment.fbsbx.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "social",
+          "item": "facebook"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,fbsbx.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,auth0.openai.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "ai",
+          "item": "copilot"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,openai.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,autoproxy-gfwlist.googlecode.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googlecode.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,avatars2.githubusercontent.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "developer",
+          "item": "github"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,githubusercontent.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,az668014.vo.msecnd.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,msecnd.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bag.itunes.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,itunes.apple.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bbc1.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bbc2.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bbc4.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bbc6.azurewebsites.net",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "microsoft"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,azurewebsites.net"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,beacons4.gvt2.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "youtube"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,gvt2.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,bitacoracatolica.blogspot.com.es",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "google"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,blogspot.com.es"
       }
     ],
     "passes": 2
@@ -32108,16 +32091,16 @@
     "problem_count": 0,
     "problems": [],
     "counts": {
-      "ai": 86,
-      "streaming": 1808,
-      "social": 769,
-      "developer": 165,
+      "ai": 84,
+      "streaming": 1799,
+      "social": 759,
+      "developer": 149,
       "gaming": 723,
       "shopping": 453,
-      "service": 2102,
-      "global": 50119,
+      "service": 1950,
+      "global": 49698,
       "china": 120216,
-      "reject": 170826
+      "reject": 170825
     }
   },
   "config_audit": [],
@@ -32142,7 +32125,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6840
+        "count": 6123
       },
       {
         "severity": "INFO",
@@ -32157,15 +32140,15 @@
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 878
+        "count": 687
       }
     ]
   },
   "global_quality": {
-    "exact_duplicate_occurrences": 2198,
+    "exact_duplicate_occurrences": 2197,
     "same_category_duplicate_rule_count": 144,
-    "cross_category_conflict_count": 1894,
-    "semantic_domain_redundancy_count": 6840,
+    "cross_category_conflict_count": 1893,
+    "semantic_domain_redundancy_count": 6123,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
@@ -32173,7 +32156,7 @@
     "compiled_output_problem_count": 0,
     "reject_proxy_overlap_removed": 47452,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 878
+    "child_collapsed_count": 687
   },
   "direct_sanitization": {
     "input_rules": 120528,
@@ -32186,7 +32169,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 53531,
+    "proxy_domain_evidence_rules": 52921,
     "foreign_tld_count": 817
   }
 }
