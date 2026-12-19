@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:16:09+00:00",
+  "generated_at": "2026-12-19T17:45:00+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -1077,7 +1077,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363049,
-          "sha256": "ee63e3fe7eb34569798e67b55725a9fca21ae1453d6ae478f037ba3dfb867840",
+          "sha256": "14ad2da43a471db50a8ffcdb028b966b78f1377f06afa2ae219105115513871f",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47526,
