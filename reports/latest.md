@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-18T18:59:50+00:00`
+生成时间：`2026-12-19T01:47:08+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -15,14 +15,14 @@
 - 精确重复出现次数：`2197`
 - 同分类重复规则：`144`
 - 跨分类重复规则：`1893`
-- DOMAIN 语义冗余：`6123`
+- DOMAIN 语义冗余：`6089`
 - CIDR 语义冗余：`457`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`47452`
+- reject 与代理域重叠已剔除：`47463`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`687`
+- 子域并入父分类：`653`
 
 ## 分类统计
 
@@ -32,10 +32,10 @@
 - `developer`：149 条
 - `gaming`：723 条
 - `shopping`：453 条
-- `service`：1950 条
-- `global`：49698 条
+- `service`：1916 条
+- `global`：49697 条
 - `china`：120216 条
-- `reject`：170825 条
+- `reject`：171204 条
 
 ## 闸门结果
 
@@ -53,7 +53,7 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6123`（排除裸 TLD）
+DOMAIN 父子覆盖：`6089`（排除裸 TLD）
 CIDR 父网覆盖子网：`457`
 
 ### DOMAIN 示例
@@ -164,7 +164,7 @@ CIDR 父网覆盖子网：`457`
 
 ## reject 代理域重叠清理
 
-剔除条数：`47452`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`47463`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -219,7 +219,7 @@ CIDR 父网覆盖子网：`457`
 
 ## 子域并入父分类
 
-移动条数：`687`
+移动条数：`653`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
