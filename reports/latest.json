@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:47:08+00:00",
+  "generated_at": "2026-12-19T05:38:41+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -871,7 +871,7 @@
     "service/microsoft": {
       "state": "updated",
       "rule_count": 802,
-      "previous_count": 836,
+      "previous_count": 802,
       "healthy_sources": 1,
       "sources": [
         {
@@ -1027,7 +1027,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 50830,
-      "previous_count": 50831,
+      "previous_count": 50830,
       "healthy_sources": 3,
       "sources": [
         {
@@ -1036,15 +1036,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 26857,
-          "considered_lines": 26857,
+          "considered_lines": 26858,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 765074,
-          "sha256": "3220b6e97b6e94cdde440fb583b8ee445b1f3a90ae137765b15085c30efc1ced",
+          "bytes": 765099,
+          "sha256": "d8c5f7ec71da5bb996663ad8901bd3f09480e6d2de3964ba5d763ea8b3915511",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 26857,
+          "rules": 26858,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1053,7 +1053,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27118,
+          "previous_source_rules": 27119,
           "considered_lines": 27131,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1071,13 +1071,13 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 47528,
+          "previous_source_rules": 47526,
           "considered_lines": 47526,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363049,
-          "sha256": "cb157ca599c85a0598b663f15e330a1ccc8f77f8d5f3b650322a57c2aac793fa",
+          "sha256": "dba1e7403ccd021a87341f7ef5a965a2195f1fc690e6adc0e4cf5bc8d84bb434",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47526,
@@ -1133,8 +1133,8 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 171015,
-      "previous_count": 170636,
+      "rule_count": 171011,
+      "previous_count": 171015,
       "healthy_sources": 4,
       "sources": [
         {
@@ -1161,15 +1161,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 216115,
-          "considered_lines": 216115,
+          "considered_lines": 216499,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 7565875,
-          "sha256": "7498b6acdccc58fb4169dc73b81f51801269d6278f0dec27c8755a82e8178866",
+          "bytes": 7578696,
+          "sha256": "35d9ad1a972ed5368dfc8826c1fd80900ed7bd81034cc45d2a8e5b141d3402da",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 216115,
+          "rules": 216499,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -1178,7 +1178,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "REJECT",
           "min_rules": 1,
-          "previous_source_rules": 216120,
+          "previous_source_rules": 216504,
           "considered_lines": 216504,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -1210,7 +1210,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 47462
+      "reject_proxy_overlap_removed": 47460
     },
     "reject/privacy": {
       "state": "updated",
@@ -1277,7 +1277,7 @@
     "service": 1916,
     "global": 49697,
     "china": 120216,
-    "reject": 171204
+    "reject": 171200
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -23988,7 +23988,7 @@
       "type_counts": {
         "DOMAIN": 776,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 169454,
+        "DOMAIN-SUFFIX": 169450,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -24016,7 +24016,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6089,
+    "count": 6088,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -28642,12 +28642,12 @@
     "cidr_rule_count": 9879
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 47463,
+    "removed_count": 47461,
     "per_item": {
       "advertising": {
-        "before": 218477,
-        "after": 171015,
-        "removed": 47462
+        "before": 218471,
+        "after": 171011,
+        "removed": 47460
       },
       "privacy": {
         "before": 20,
@@ -32100,7 +32100,7 @@
       "service": 1916,
       "global": 49697,
       "china": 120216,
-      "reject": 171204
+      "reject": 171200
     }
   },
   "config_audit": [],
@@ -32125,7 +32125,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6089
+        "count": 6088
       },
       {
         "severity": "INFO",
@@ -32135,7 +32135,7 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 47463
+        "count": 47461
       },
       {
         "severity": "INFO",
@@ -32148,13 +32148,13 @@
     "exact_duplicate_occurrences": 2197,
     "same_category_duplicate_rule_count": 144,
     "cross_category_conflict_count": 1893,
-    "semantic_domain_redundancy_count": 6089,
+    "semantic_domain_redundancy_count": 6088,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 47463,
+    "reject_proxy_overlap_removed": 47461,
     "child_policy_split_count": 0,
     "child_collapsed_count": 653
   },
