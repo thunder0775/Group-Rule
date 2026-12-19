@@ -2,7 +2,7 @@
   "format": "Xray GeoSiteList / GeoIPList protobuf",
   "base_geosite": "geosite.dat",
   "base_geoip": "geoip-lite.dat",
-  "base_geosite_categories": 1576,
+  "base_geosite_categories": 1577,
   "base_geoip_categories": 22,
   "added_geosite_categories": [
     "gr-reject",
@@ -39,10 +39,10 @@
     "URL-REGEX": 160,
     "USER-AGENT": 51
   },
-  "geosite_size_bytes": 15207570,
-  "geoip_size_bytes": 2265628,
-  "geosite_sha256": "c35d62294ea05373ab99541717f30f24a39a0eadd39ffb87c909eb96b526b311",
-  "geoip_sha256": "6bc27417949f285f2879d04fe27e29050fc9a03b68e0e30d6b07ad48a9f8f732",
+  "geosite_size_bytes": 15220537,
+  "geoip_size_bytes": 2264662,
+  "geosite_sha256": "a4e28f2444aff63029dc70c4028ec1b9eb60891c06d72175ecfd19b65db48a21",
+  "geoip_sha256": "3ee7001b445f6ad4ff71ca7259a59433059682bdc3c5de01c5d0a605ee1a6877",
   "categories": {
     "gr-reject": {
       "source": "rules/compiled/reject.list",
