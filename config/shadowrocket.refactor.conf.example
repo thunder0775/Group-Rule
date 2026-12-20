@@ -1,0 +1,126 @@
+#!name: Group-Rule 分流配置
+#!desc: 国内移动/电信 + edgetunnel。仅 IPv4，代理目标把域名交给节点，由节点只拨 A。
+
+[General]
+# 旁路系统开关
+bypass-system = true
+# 跳过代理
+skip-proxy = 127.0.0.1, 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, captive.apple.com, *.ccb.com, *.abchina.com.cn, *.psbc.com, www.baidu.com
+tun-excluded-routes = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 239.255.255.250/32, 255.255.255.255/32, fe80::/10, fc00::/7, ff00::/8, ::1/128
+exclude-simple-hostnames = true
+
+# 代理域名：隧道里解析，本机查询用。真正拨号由节点只查 A。这里不要改成直连 DNS
+dns-server = https://8.8.8.8/dns-query#proxy&no-h3
+# 直连：阿里 + DNSPod，两家运营商都能通。不要用 853，也不要 h3
+direct-dns-server = 223.5.5.5,119.29.29.29
+# 备用只留代理 DoH，失败也不要落到阿里或系统 DNS
+fallback-dns-server = https://1.1.1.1/dns-query#proxy&no-h3
+# 节点域名在隧道建立前解析，只能用国内 DNS，不能走 #proxy
+proxy-dns-server = 119.29.29.29,223.5.5.5
+
+# 关闭 IPv6。目标域名的 AAAA 由节点丢掉，不要在 [Host] 把目标钉成 IP
+ipv6 = false
+prefer-ipv6 = false
+ipv6-only-if-no-ipv4-dns = false
+allow-dns-svcb = false
+# 只切断走代理的 QUIC，直连国内应用不受影响
+block-quic = all-proxy
+
+# 直连域名不用系统 DNS
+dns-direct-system = false
+# 不回退系统 DNS
+dns-fallback-system = false
+# 直连解析失败不要改走代理，否则国内 CDN 会被解析到国外
+dns-direct-fallback-proxy = false
+# 私有地址应答视为污染
+private-ip-answer = true
+icmp-auto-reply = true
+always-reject-url-rewrite = false
+# 节点不支持 UDP 时拒绝，不要直连漏出去
+udp-policy-not-supported-behaviour = REJECT
+# 节点已是 IPv4 时保持 false。设为 true 会把 [Host] 的 IP 交给节点，节点就不再查 A
+use-local-host-item-for-proxy = false
+# 劫持全部明文 DNS，包含硬编码和 IPv6 DNS
+hijack-dns = 8.8.8.8:53,8.8.4.4:53,1.1.1.1:53,1.0.0.1:53,223.5.5.5:53,223.6.6.6:53,119.29.29.29:53,114.114.114.114:53
+tcp-keepalive = 30
+
+# 更新地址
+update-url = https://gist.githubusercontent.com/thunder0775/97e6e77af9d3253d4a215114280faa99/raw/%E5%88%86%E6%B5%81-%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1.conf
+
+[Proxy Group]
+# 普通代理分类全部使用 🚀 策略选择；⚡ 多网 作为其内部自动节点池。
+🚀 策略选择 = select,PROXY,⚡ 多网,📱 移动,📡  电信,🧠 AI,policy-select-name=⚡ 多网
+⚡ 多网 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=100,interval=600
+📡  电信 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=电信,policy-select-name=JP-电信-稳60.07MB/S-2096,timeout=5,tolerance=100,interval=600
+📱 移动 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=移动,timeout=5,tolerance=100,interval=600
+🧠 AI = url-test,优选,use=true,interval=600,timeout=5,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=Grok专用|住宅
+
+[Rule]
+# 规则顺序：reject > china > ai > tiktok > proxy > GEOIP CN > FINAL（refactor 五组）。
+# 编译阶段保证单域名单分类，运行时无需依赖规则文件重叠。
+
+# 局域网 IPv6 放行，公网 IPv6 丢弃。no-resolve 必须留着
+IP-CIDR6,fc00::/7,DIRECT,no-resolve
+IP-CIDR6,fe80::/10,DIRECT,no-resolve
+IP-CIDR6,ff00::/8,DIRECT,no-resolve
+IP-CIDR6,::1/128,DIRECT,no-resolve
+IP-CIDR6,::/0,REJECT,no-resolve
+
+# 00. WebRTC STUN/TURN。UDP 用丢包，不要用会回 HTTP 404 的 REJECT
+DST-PORT,3478,REJECT-DROP
+DST-PORT,3479,REJECT-DROP
+DST-PORT,5349,REJECT-DROP
+DST-PORT,19302,REJECT-DROP
+DOMAIN-SUFFIX,stun.l.google.com,REJECT
+DOMAIN-SUFFIX,stun1.l.google.com,REJECT
+DOMAIN-SUFFIX,stun2.l.google.com,REJECT
+DOMAIN-SUFFIX,stun3.l.google.com,REJECT
+DOMAIN-SUFFIX,stun4.l.google.com,REJECT
+DOMAIN-SUFFIX,stun.cloudflare.com,REJECT
+DOMAIN-SUFFIX,stun.services.mozilla.com,REJECT
+
+# 01. 拦截最高优先级（refactor 五组，main 分支路径）
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject.list,REJECT,update-interval=86400
+
+# 02. 自定义例外（保留 gist 个人例外）
+DOMAIN-SUFFIX,ccwu.cc,🚀 策略选择,force-remote-dns
+DOMAIN-SUFFIX,dpdns.org,DIRECT
+DOMAIN-SUFFIX,dnshe.com,DIRECT
+
+# 03. 中国大陆域名直连
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china.list,DIRECT,update-interval=86400
+
+# 04. AI + 干净例外：住宅，含 muse.ai/perplexity（五组合并后单文件，不再逐厂商 RULE-SET）
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/ai.list,🧠 AI,force-remote-dns,update-interval=86400
+
+# 05. TikTok 住宅
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/tiktok.list,🧠 AI,force-remote-dns,update-interval=86400
+
+# 06. 通用优选（原 streaming/gaming/developer/social/shopping/service/global 合并）
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/proxy.list,🚀 策略选择,force-remote-dns,update-interval=86400
+
+# 07. 显式 IP 的中国大陆兜底；no-resolve 防止 DNS 解析导致海外域名误判。
+GEOIP,CN,DIRECT,no-resolve
+
+# 08. 未分类流量统一交给 🚀 策略选择，强制把域名交给节点
+FINAL,🚀 策略选择,force-remote-dns
+
+[Host]
+# 只保留本机回环，不要给代理目标写 IP，否则节点收不到域名
+localhost = 127.0.0.1
+
+[URL Rewrite]
+# YouTube 去广告 / 清晰度参数
+(^https?:\/\/[\w-]+\.googlevideo\.com\/(?!dclk_video_ads).+?)&ctier=L(&.+?),ctier,(.+) $1$2$3 302
+^https?:\/\/[\w-]+\.googlevideo\.com\/(?!(dclk_video_ads|videoplayback\?)).+&oad - reject
+^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v\d\/player\/ad_break - reject
+^https?:\/\/(www|s)\.youtube\.com\/api\/stats\/ads - reject
+^https?:\/\/(www|s)\.youtube\.com\/(pagead|ptracking) - reject
+^https?:\/\/s\.youtube\.com\/api\/stats\/qoe\?adcontext - reject
+
+# 谷歌国内跳转
+^https?:\/\/(www\.)?(g|google)\.cn 'https://www.google.com' 302
+^https?:\/\/(ditu|maps)\.google\.cn 'https://maps.google.com' 302
+
+# B站国际版去掉 sim_code
+(^https?:\/\/app\.biliintl\.com\/intl\/.+)(&sim_code=\d+)(.*) $1$3 302

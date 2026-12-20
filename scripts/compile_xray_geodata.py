@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Merge Group-Rule lists into Xray-compatible geosite.dat and geoip.dat."""
+"""Merge Group-Rule five-group refactor lists into Xray geosite.dat/geoip.dat.
+
+Tags gr-reject/gr-china/gr-ai/gr-tiktok/gr-proxy map 1:1 to the
+Shadowrocket groups in rules/refactor/. china/tiktok have no IP-CIDR,
+so no geoip:gr-china / geoip:gr-tiktok category is emitted.
+"""
 from __future__ import annotations
 import argparse, hashlib, ipaddress, json, sys
 from collections import Counter
@@ -16,23 +21,11 @@ class Source:
     path: str
 
 SOURCES = (
-    Source("gr-reject", "rules/compiled/reject.list"),
-    Source("gr-china", "rules/compiled/china.list"),
-    Source("gr-ai-openai", "rules/atomic/ai/openai.list"),
-    Source("gr-ai-anthropic", "rules/atomic/ai/anthropic.list"),
-    Source("gr-ai-gemini", "rules/atomic/ai/gemini.list"),
-    Source("gr-ai-copilot", "rules/atomic/ai/copilot.list"),
-    Source("gr-ai-xai", "rules/atomic/ai/xai.list"),
-    Source("gr-ai-meta", "rules/atomic/ai/meta.list"),
-    Source("gr-ai-perplexity", "rules/atomic/ai/perplexity.list"),
-    Source("gr-tiktok", "rules/compiled/tiktok.list"),
-    Source("gr-streaming", "rules/compiled/streaming.list"),
-    Source("gr-gaming", "rules/compiled/gaming.list"),
-    Source("gr-developer", "rules/compiled/developer.list"),
-    Source("gr-social", "rules/compiled/social.list"),
-    Source("gr-shopping", "rules/compiled/shopping.list"),
-    Source("gr-service", "rules/compiled/service.list"),
-    Source("gr-global", "rules/compiled/global.list"),
+    Source("gr-reject", "rules/refactor/reject.list"),
+    Source("gr-china", "rules/refactor/china.list"),
+    Source("gr-ai", "rules/refactor/ai.list"),
+    Source("gr-tiktok", "rules/refactor/tiktok.list"),
+    Source("gr-proxy", "rules/refactor/proxy.list"),
 )
 
 DOMAIN_SUBSTR, DOMAIN_REGEX, DOMAIN_DOMAIN, DOMAIN_FULL = 0, 1, 2, 3

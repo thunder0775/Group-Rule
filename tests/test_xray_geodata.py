@@ -53,6 +53,19 @@ class ParseTests(unittest.TestCase):
             path.write_text("NEW-RULE,value\n",encoding="utf-8")
             with self.assertRaises(compiler.CompileError): compiler.parse_list(path,"sample.list")
 
+class SourcesTests(unittest.TestCase):
+    def test_sources_are_the_five_refactor_groups(self):
+        self.assertEqual(
+            [(source.code, source.path) for source in compiler.SOURCES],
+            [
+                ("gr-reject", "rules/refactor/reject.list"),
+                ("gr-china", "rules/refactor/china.list"),
+                ("gr-ai", "rules/refactor/ai.list"),
+                ("gr-tiktok", "rules/refactor/tiktok.list"),
+                ("gr-proxy", "rules/refactor/proxy.list"),
+            ],
+        )
+
 class MergeTests(unittest.TestCase):
     def test_merge_preserves_base_and_adds_categories(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -67,8 +80,12 @@ class MergeTests(unittest.TestCase):
             self.assertEqual(len(report["added_geoip_categories"]),len(compiler.SOURCES))
             self.assertIn("CN",compiler.extract_codes((output/"geosite.dat").read_bytes()))
             self.assertIn("CATEGORY-ADS-ALL",compiler.extract_codes((output/"geosite.dat").read_bytes()))
-            self.assertIn("GR-REJECT",compiler.extract_codes((output/"geosite.dat").read_bytes()))
-            self.assertIn("GR-REJECT",compiler.extract_codes((output/"geoip.dat").read_bytes()))
+            geosite_codes=compiler.extract_codes((output/"geosite.dat").read_bytes())
+            geoip_codes=compiler.extract_codes((output/"geoip.dat").read_bytes())
+            for code in ("GR-REJECT","GR-CHINA","GR-AI","GR-TIKTOK","GR-PROXY"):
+                self.assertIn(code,geosite_codes)
+                self.assertIn(code,geoip_codes)
+            self.assertNotIn("GR-AI-OPENAI",geosite_codes)
             self.assertTrue((output/"route-tags.json").is_file())
             self.assertTrue((output/"SHA256SUMS").is_file())
     def test_duplicate_base_category_is_rejected(self):
