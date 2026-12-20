@@ -1,6 +1,6 @@
 # Group-Rule 审计报告
 
-生成时间：`2026-12-20T18:52:37+00:00`
+生成时间：`2026-12-20T19:08:13+00:00`
 发布闸门：**PASS**
 
 ## 审计等级
@@ -12,39 +12,38 @@
 
 ## 总体质量
 
-- 精确重复出现次数：`2196`
-- 同分类重复规则：`143`
-- 跨分类重复规则：`1893`
-- DOMAIN 语义冗余：`6086`
-- CIDR 语义冗余：`457`
+- 精确重复出现次数：`1664`
+- 同分类重复规则：`87`
+- 跨分类重复规则：`1563`
+- DOMAIN 语义冗余：`6191`
+- CIDR 语义冗余：`429`
 - 无效 DOMAIN：`0`
 - 无效 CIDR：`0`
 - 高风险 DOMAIN-KEYWORD：`4`
-- reject 与代理域重叠已剔除：`47470`
+- reject 与代理域重叠已剔除：`47285`
 - 父子策略分裂（跨代理分类）：`0`
-- 子域并入父分类：`653`
+- 子域并入父分类：`396`
 
 ## 分类统计
 
 - `ai`：85 条
-- `streaming`：1799 条
-- `social`：759 条
+- `streaming`：1791 条
+- `social`：195 条
 - `developer`：149 条
-- `gaming`：723 条
-- `shopping`：453 条
-- `service`：1919 条
-- `global`：49705 条
-- `china`：120216 条
-- `reject`：171487 条
+- `gaming`：596 条
+- `shopping`：452 条
+- `service`：237 条
+- `global`：51634 条
+- `china`：120359 条
+- `reject`：171664 条
 
 ## 闸门结果
 
 - `INFO`：`4`
-- `WARNING`：`2`
+- `WARNING`：`1`
 
 ### Findings
 
-- **WARNING** `too_few_rules` — `china/domains`
 - **WARNING** `risky_domain_keyword`
 - **INFO** `semantic_domain_redundancy`
 - **INFO** `semantic_cidr_redundancy`
@@ -53,65 +52,66 @@
 
 ## 语义冗余
 
-DOMAIN 父子覆盖：`6086`（排除裸 TLD）
-CIDR 父网覆盖子网：`457`
+DOMAIN 父子覆盖：`6191`（排除裸 TLD）
+CIDR 父网覆盖子网：`429`
 
 ### DOMAIN 示例
 
-- `DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjsgrzdrctt.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjsgrzdrctu.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjz8yzdnc31.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjz8yzdnc3t.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjzgazdrpba.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr4uqmtt8y41hcjzgazdrpjt.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,112-81-125-43.dhost.00cdn.com` ← `DOMAIN-SUFFIX,00cdn.com`
-- `DOMAIN,113-219-145-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,114-236-92-129.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,180-101-74-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,1geadrmttge3nhcjwgazdope.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1geadrmttge3nhcjwgwzdqqe.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr3uomttgr31hcjo8yzdnco.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr3uomttgr31hcjo8yzdnpy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr3uomttgr31hcjtgezdkcy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr4uqmtt8y41hcjigazdqca.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr4uqmtt8y41hcjigazdqce.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr4uqmtt8y41hcjigazdqco.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr4uqmtt8y41hcjigazdqpo.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr4uqmtt8y41hcjzgwzdkqe.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdcca.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdcco.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdkca.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdkco.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdkpe.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdkpy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj38yzdkqy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj3gczdcpa.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj3gczdcpe.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj3gczdcpo.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1gr5dgmttgha1hcttgrzdnpo.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,1graukmttga4nhcjtgozdgce.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
 - `DOMAIN,1l-hit.mail.ru` ← `DOMAIN-SUFFIX,mail.ru`
 - `DOMAIN,1l-hit.vkplay.ru` ← `DOMAIN-SUFFIX,vkplay.ru`
-- `DOMAIN,218-91-225-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,219-155-150-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,222-188-6-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,36-104-134-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,36-25-252-1.ksyungslb.com` ← `DOMAIN-SUFFIX,ksyungslb.com`
-- `DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,3geauymtsgrzdnqbofa5do.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
-- `DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com` ← `DOMAIN-SUFFIX,ourdvsss.com`
+- `DOMAIN,8le8le.com` ← `DOMAIN-SUFFIX,8le8le.com`
+- `DOMAIN,a0.app.xiaomi.com` ← `DOMAIN-SUFFIX,xiaomi.com`
+- `DOMAIN,aaid.umeng.com` ← `DOMAIN-SUFFIX,umeng.com`
+- `DOMAIN,ad-api.4pyun.com` ← `DOMAIN-SUFFIX,4pyun.com`
+- `DOMAIN,ad-channel.diwodiwo.xyz` ← `DOMAIN-SUFFIX,diwodiwo.xyz`
+- `DOMAIN,ad-display.diwodiwo.xyz` ← `DOMAIN-SUFFIX,diwodiwo.xyz`
+- `DOMAIN,ad-files.4pyun.com` ← `DOMAIN-SUFFIX,4pyun.com`
+- `DOMAIN,ad-sdk-config.youdao.com` ← `DOMAIN-SUFFIX,youdao.com`
+- `DOMAIN,ad-splash-tracking.hktvmall.com` ← `DOMAIN-SUFFIX,ad-splash-tracking.hktvmall.com`
+- `DOMAIN,ad-splash.hktvmall.com` ← `DOMAIN-SUFFIX,ad-splash.hktvmall.com`
+- `DOMAIN,ad.51wnl.com` ← `DOMAIN-SUFFIX,51wnl.com`
+- `DOMAIN,ad.api.3g.youku.com` ← `DOMAIN-SUFFIX,youku.com`
+- `DOMAIN,ad.bn.netease.com` ← `DOMAIN-SUFFIX,netease.com`
+- `DOMAIN,ad.bwton.com` ← `DOMAIN-SUFFIX,bwton.com`
+- `DOMAIN,ad.cctv.com` ← `DOMAIN-SUFFIX,ad.cctv.com`
+- `DOMAIN,ad.duoduo.link` ← `DOMAIN-SUFFIX,duoduo.link`
+- `DOMAIN,ad.gameley.com` ← `DOMAIN-SUFFIX,ad.gameley.com`
+- `DOMAIN,ad.maoyan.com` ← `DOMAIN-SUFFIX,maoyan.com`
+- `DOMAIN,ad.ozone.ru` ← `DOMAIN-SUFFIX,ozone.ru`
+- `DOMAIN,ad.partner.gifshow.com` ← `DOMAIN-SUFFIX,gifshow.com`
+- `DOMAIN,ad.player.baidu.com` ← `DOMAIN-SUFFIX,baidu.com`
+- `DOMAIN,ad.qq.com` ← `DOMAIN-SUFFIX,ad.qq.com`
+- `DOMAIN,ad.shenshiads.com` ← `DOMAIN-SUFFIX,shenshiads.com`
+- `DOMAIN,ad.shunchangzhixing.com` ← `DOMAIN-SUFFIX,ad.shunchangzhixing.com`
+- `DOMAIN,ad.tencentmusic.com` ← `DOMAIN-SUFFIX,ad.tencentmusic.com`
+- `DOMAIN,ad.toutiao.com` ← `DOMAIN-SUFFIX,toutiao.com`
+- `DOMAIN,ad.v3mh.com` ← `DOMAIN-SUFFIX,v3mh.com`
+- `DOMAIN,ad.ximalaya.com` ← `DOMAIN-SUFFIX,ximalaya.com`
+- `DOMAIN,ad.xunkids.com` ← `DOMAIN-SUFFIX,xunkids.com`
+- `DOMAIN,ad.zijieapi.com` ← `DOMAIN-SUFFIX,ad.zijieapi.com`
+- `DOMAIN,ad4.mail.ru` ← `DOMAIN-SUFFIX,mail.ru`
+- `DOMAIN,ad4.sina.com.cn` ← `DOMAIN-SUFFIX,sina.com.cn`
+- `DOMAIN,adapi.izuiyou.com` ← `DOMAIN-SUFFIX,izuiyou.com`
+- `DOMAIN,adapi.yynetwk.com` ← `DOMAIN-SUFFIX,yynetwk.com`
+- `DOMAIN,adash-emas.cn-hangzhou.aliyuncs.com` ← `DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com`
+- `DOMAIN,adashbc.ut.taobao.com` ← `DOMAIN-SUFFIX,taobao.com`
+- `DOMAIN,adashx.m.taobao.com` ← `DOMAIN-SUFFIX,adashx.m.taobao.com`
+- `DOMAIN,adashxgc.ut.taobao.com` ← `DOMAIN-SUFFIX,taobao.com`
+- `DOMAIN,adblogger.vk.com` ← `DOMAIN-SUFFIX,vk.com`
+- `DOMAIN,adblogger.vk.ru` ← `DOMAIN-SUFFIX,vk.ru`
+- `DOMAIN,adbox.sina.com.cn` ← `DOMAIN-SUFFIX,sina.com.cn`
+- `DOMAIN,adcanvas.com` ← `DOMAIN-SUFFIX,adcanvas.com`
+- `DOMAIN,adcdn.tencentmusic.com` ← `DOMAIN-SUFFIX,tencentmusic.com`
+- `DOMAIN,adclick.tencentmusic.com` ← `DOMAIN-SUFFIX,tencentmusic.com`
+- `DOMAIN,adcolony.com` ← `DOMAIN-SUFFIX,adcolony.com`
+- `DOMAIN,addata.jd.com` ← `DOMAIN-SUFFIX,jd.com`
+- `DOMAIN,adeventtracker.spotify.com` ← `DOMAIN-SUFFIX,spotify.com`
+- `DOMAIN,adexpo.tencentmusic.com` ← `DOMAIN-SUFFIX,tencentmusic.com`
 
 ### CIDR 示例
 
 - `IP-CIDR,0.0.0.1/32` ← `reject/advertising`
+- `IP-CIDR,1.12.12.12/32` ← `china/domains`
 - `IP-CIDR,1.3.0.10/32` ← `china/domains`
 - `IP-CIDR,101.124.19.122/32` ← `china/domains`
 - `IP-CIDR,101.201.29.182/32` ← `china/domains`
@@ -121,14 +121,9 @@ CIDR 父网覆盖子网：`457`
 - `IP-CIDR,101.251.211.235/32` ← `china/domains`
 - `IP-CIDR,101.35.204.35/32` ← `china/domains`
 - `IP-CIDR,101.36.166.16/32` ← `china/domains`
-- `IP-CIDR,103.10.124.0/23` ← `gaming/game`
 - `IP-CIDR,103.224.222.208/32` ← `china/domains`
 - `IP-CIDR,103.249.254.113/32` ← `china/domains`
-- `IP-CIDR,103.28.54.0/24` ← `gaming/game`
 - `IP-CIDR,103.37.152.97/32` ← `china/domains`
-- `IP-CIDR,103.41.167.226/32` ← `china/domains`
-- `IP-CIDR,103.41.167.234/31` ← `china/domains`
-- `IP-CIDR,103.41.167.236/32` ← `china/domains`
 - `IP-CIDR,103.49.209.27/32` ← `reject/advertising`
 - `IP-CIDR,103.75.152.210/32` ← `china/domains`
 - `IP-CIDR,103.75.153.3/32` ← `china/domains`
@@ -138,7 +133,6 @@ CIDR 父网覆盖子网：`457`
 - `IP-CIDR,106.75.231.48/32` ← `reject/advertising`
 - `IP-CIDR,106.75.65.90/32` ← `china/domains`
 - `IP-CIDR,106.75.65.92/32` ← `china/domains`
-- `IP-CIDR,106.75.74.76/32` ← `china/domains`
 - `IP-CIDR,109.123.233.251/32` ← `reject/advertising`
 - `IP-CIDR,111.11.208.2/32` ← `china/domains`
 - `IP-CIDR,111.175.220.160/29` ← `china/domains`
@@ -148,7 +142,6 @@ CIDR 父网覆盖子网：`457`
 - `IP-CIDR,111.175.220.164/32` ← `reject/advertising`
 - `IP-CIDR,111.175.221.58/32` ← `china/domains`
 - `IP-CIDR,111.206.22.0/24` ← `china/domains`
-- `IP-CIDR,111.206.25.147/32` ← `china/domains`
 - `IP-CIDR,111.30.135.167/32` ← `china/domains`
 - `IP-CIDR,111.30.159.168/32` ← `china/domains`
 - `IP-CIDR,111.30.176.111/32` ← `china/domains`
@@ -161,10 +154,16 @@ CIDR 父网覆盖子网：`457`
 - `IP-CIDR,113.12.83.4/31` ← `china/domains`
 - `IP-CIDR,113.207.57.24/32` ← `china/domains`
 - `IP-CIDR,113.57.230.88/32` ← `china/domains`
+- `IP-CIDR,114.110.97.97/32` ← `china/domains`
+- `IP-CIDR,114.112.163.232/32` ← `china/domains`
+- `IP-CIDR,114.112.163.254/32` ← `china/domains`
+- `IP-CIDR,114.119.160.0/21` ← `reject/advertising`
+- `IP-CIDR,114.247.28.96/32` ← `china/domains`
+- `IP-CIDR,114.247.28.96/32` ← `china/domains`
 
 ## reject 代理域重叠清理
 
-剔除条数：`47470`（父域已在代理分类中的子域不再 REJECT）
+剔除条数：`47285`（父域已在代理分类中的子域不再 REJECT）
 
 - `DOMAIN-SUFFIX,0.avmarket.rs` ← covered by `None`
 - `DOMAIN-SUFFIX,0186141170.apps.iocnt.de` ← covered by `None`
@@ -176,7 +175,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,0emm.com` ← covered by `None`
 - `DOMAIN-SUFFIX,0pn.ru` ← covered by `None`
 - `DOMAIN-SUFFIX,0srhzn032t.kempfkuechen.de` ← covered by `None`
-- `DOMAIN-SUFFIX,1.hao123.com` ← covered by `None`
 - `DOMAIN-SUFFIX,10.im.cz` ← covered by `None`
 - `DOMAIN-SUFFIX,1001paixnidia.fr` ← covered by `None`
 - `DOMAIN-SUFFIX,104231.dtiblog.com` ← covered by `None`
@@ -216,22 +214,15 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,19515bia.de` ← covered by `None`
 - `DOMAIN-SUFFIX,1991482557.rsc.cdn77.org` ← covered by `None`
 - `DOMAIN-SUFFIX,1a8f9rq9c.de` ← covered by `None`
+- `DOMAIN-SUFFIX,1aqi93ml4.de` ← covered by `None`
 
 ## 子域并入父分类
 
-移动条数：`653`
+移动条数：`396`
 
 - `DOMAIN-SUFFIX,disney.my.sentry.io`：`streaming/disney` → `ai/copilot`
 - `DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com`：`social/reddit` → `developer/dropbox`
 - `DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com`：`developer/developer` → `streaming/netflix`
-- `DOMAIN-SUFFIX,beacons.gvt2.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,beacons2.gvt2.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,beacons3.gvt2.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,gcp.gvt2.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,redirector.gvt1.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com`：`service/google` → `streaming/youtube`
-- `DOMAIN-SUFFIX,redirector.snap.gvt1.com`：`service/google` → `streaming/youtube`
 - `DOMAIN-SUFFIX,adcdownload.apple.com.akadns.net`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com`：`service/apple` → `developer/developer`
 - `DOMAIN-SUFFIX,cdn-cn2.apple-mapkit.com`：`service/apple` → `developer/developer`
@@ -270,23 +261,29 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN,copilot-telemetry-service.githubusercontent.com`：`global/proxy` → `developer/github`
 - `DOMAIN,copilot-telemetry.githubusercontent.com`：`global/proxy` → `developer/github`
 - `DOMAIN,dc.applicationinsights.azure.com`：`global/proxy` → `service/microsoft`
-- `DOMAIN,dc.services.visualstudio.com`：`global/proxy` → `service/microsoft`
+- `DOMAIN,disney.my.sentry.io`：`global/proxy` → `streaming/disney`
+- `DOMAIN,firebaselogging.googleapis.com`：`global/proxy` → `service/google`
+- `DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com`：`global/proxy` → `developer/gitlab`
+- `DOMAIN,live.applicationinsights.azure.com`：`global/proxy` → `service/microsoft`
+- `DOMAIN,mtalk.google.com`：`global/proxy` → `service/google`
+- `DOMAIN,o1158394.ingest.us.sentry.io`：`global/proxy` → `ai/copilot`
+- `DOMAIN,o207216.ingest.sentry.io`：`global/proxy` → `ai/copilot`
+- `DOMAIN,o207216.ingest.us.sentry.io`：`global/proxy` → `ai/copilot`
+- `DOMAIN,o33249.ingest.sentry.io`：`global/proxy` → `ai/copilot`
 
 ## 跨分类冲突（最多 100 条）
 
+- `DOMAIN,log1.cmpassport.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN,xz.pphimalayanrt.com` → 胜出 `china`；涉及 china, gaming
 - `DOMAIN-SUFFIX,003store.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,100classicbooks.com` → 胜出 `gaming`；涉及 gaming, global
 - `DOMAIN-SUFFIX,11222.com` → 胜出 `china`；涉及 china, global
 - `DOMAIN-SUFFIX,165tchuang.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,17gouwuba.com` → 胜出 `reject`；涉及 china, reject
-- `DOMAIN-SUFFIX,17swan.com` → 胜出 `china`；涉及 china, service
 - `DOMAIN-SUFFIX,198game.com` → 胜出 `china`；涉及 china, global
 - `DOMAIN-SUFFIX,1l1.cc` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,1rtb.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,1sapp.com` → 胜出 `reject`；涉及 china, reject
-- `DOMAIN-SUFFIX,21vbc.com` → 胜出 `china`；涉及 china, service
-- `DOMAIN-SUFFIX,21vbluecloud.com` → 胜出 `china`；涉及 china, service
-- `DOMAIN-SUFFIX,21vbluecloud.net` → 胜出 `china`；涉及 china, service
 - `DOMAIN-SUFFIX,25662zubo23739.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,2girls1finger.org` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,2hua.com` → 胜出 `china`；涉及 china, global
@@ -295,7 +292,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,360ads.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,365dmp.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,3721zh.com` → 胜出 `reject`；涉及 china, reject
-- `DOMAIN-SUFFIX,37swan.com` → 胜出 `china`；涉及 china, service
 - `DOMAIN-SUFFIX,39jz.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,3p8801.co` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,4009997658.com` → 胜出 `reject`；涉及 china, reject
@@ -322,7 +318,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,880.net` → 胜出 `china`；涉及 china, global
 - `DOMAIN-SUFFIX,88362zubo95838.com` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,8k69vb6421.com` → 胜出 `reject`；涉及 china, reject
-- `DOMAIN-SUFFIX,91.com` → 胜出 `china`；涉及 china, service
 - `DOMAIN-SUFFIX,91cy.app` → 胜出 `china`；涉及 china, global
 - `DOMAIN-SUFFIX,91short.com` → 胜出 `china`；涉及 china, global
 - `DOMAIN-SUFFIX,93692zubo66936.com` → 胜出 `reject`；涉及 china, reject
@@ -358,8 +353,6 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,accountpaypal.com` → 胜出 `shopping`；涉及 global, shopping
 - `DOMAIN-SUFFIX,accountpaypal.net` → 胜出 `shopping`；涉及 global, shopping
 - `DOMAIN-SUFFIX,accountpaypal.org` → 胜出 `shopping`；涉及 global, shopping
-- `DOMAIN-SUFFIX,acg.tv` → 胜出 `china`；涉及 china, service
-- `DOMAIN-SUFFIX,acgvideo.com` → 胜出 `china`；涉及 china, service
 - `DOMAIN-SUFFIX,acmvalidations.com` → 胜出 `shopping`；涉及 global, shopping
 - `DOMAIN-SUFFIX,acmvalidationsaws.com` → 胜出 `shopping`；涉及 global, shopping
 - `DOMAIN-SUFFIX,acobt.tech` → 胜出 `reject`；涉及 china, reject
@@ -374,6 +367,12 @@ CIDR 父网覆盖子网：`457`
 - `DOMAIN-SUFFIX,adsmogo.mobi` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adsmogo.net` → 胜出 `reject`；涉及 china, reject
 - `DOMAIN-SUFFIX,adukwai.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,adview.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,adwangmai.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,adxvip.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,aeqfuyc.com` → 胜出 `reject`；涉及 china, reject
+- `DOMAIN-SUFFIX,aesworkshops.com` → 胜出 `shopping`；涉及 global, shopping
+- `DOMAIN-SUFFIX,age.tv` → 胜出 `china`；涉及 china, global
 
 ## 编译输出校验
 
@@ -382,9 +381,9 @@ CIDR 父网覆盖子网：`457`
 
 ## 中国直连安全过滤
 
-- 原始中国规则：`120528`
-- 发布中国域名规则：`111257`
-- 移除非域名/关键词/IP规则：`8065`
-- 移除非 CN TLD：`841`
+- 原始中国规则：`120673`
+- 发布中国域名规则：`111372`
+- 移除非域名/关键词/IP规则：`8086`
+- 移除非 CN TLD：`848`
 - 移除显式海外回归域名：`2`
 - 移除与海外高优先级分类重叠：`321`
