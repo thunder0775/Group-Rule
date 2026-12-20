@@ -13,7 +13,7 @@ dns-server = 1.1.1.1, 8.8.8.8, https://cloudflare-dns.com/dns-query, https://dns
 #直连DNS
 direct-dns-server = 223.5.5.5, https://dns.alidns.com/dns-query
 # 备用 DNS 服务器
-fallback-dns-server = 233.5.5.5, 1.1.1.1,  8.8.8.8, https://dns.alidns.com/dns-query, https://cloudflare-dns.com/dns-query, https://dns.google/dns-query
+fallback-dns-server = 223.5.5.5, 1.1.1.1,  8.8.8.8, https://dns.alidns.com/dns-query, https://cloudflare-dns.com/dns-query, https://dns.google/dns-query
 # 启用完整的 IPv6 支持
 ipv6 = false
 prefer-ipv6 = false
@@ -71,6 +71,7 @@ RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/gemini.list,🧠 AI,force-remote-dns
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/copilot.list,🧠 AI,force-remote-dns
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/xai.list,🧠 AI,force-remote-dns
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/meta.list,🧠 AI,force-remote-dns
 
 # 05. TikTok：独立专用网络，必须先于 social.list 命中。
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/compiled/tiktok.list,🧠 AI,force-remote-dns
