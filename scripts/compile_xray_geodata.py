@@ -23,6 +23,7 @@ SOURCES = (
     Source("gr-ai-gemini", "rules/atomic/ai/gemini.list"),
     Source("gr-ai-copilot", "rules/atomic/ai/copilot.list"),
     Source("gr-ai-xai", "rules/atomic/ai/xai.list"),
+    Source("gr-ai-meta", "rules/atomic/ai/meta.list"),
     Source("gr-tiktok", "rules/compiled/tiktok.list"),
     Source("gr-streaming", "rules/compiled/streaming.list"),
     Source("gr-gaming", "rules/compiled/gaming.list"),
