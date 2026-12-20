@@ -71,7 +71,7 @@ GitHub Actions 下载并校验 XTLS/Xray-rules-dat 提供的标准基础数据�
 新增域名分类：
 - geosite:gr-reject
 - geosite:gr-china
-- geosite:gr-ai-openai、geosite:gr-ai-anthropic、geosite:gr-ai-gemini、geosite:gr-ai-copilot、geosite:gr-ai-xai
+- geosite:gr-ai-openai、geosite:gr-ai-anthropic、geosite:gr-ai-gemini、geosite:gr-ai-copilot、geosite:gr-ai-xai、geosite:gr-ai-meta
 - geosite:gr-tiktok
 - geosite:gr-streaming、geosite:gr-gaming、geosite:gr-developer、geosite:gr-social、geosite:gr-shopping、geosite:gr-service、geosite:gr-global
 
