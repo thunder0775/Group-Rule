@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:23:01+00:00",
+  "generated_at": "2026-12-20T19:50:46+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -82,7 +82,7 @@
     "ai/copilot": {
       "state": "updated",
       "rule_count": 59,
-      "previous_count": 38,
+      "previous_count": 37,
       "healthy_sources": 1,
       "sources": [
         {
