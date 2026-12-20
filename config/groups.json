@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "purpose": ["AI与干净网络走住宅", "过滤广告", "国内不可达走优选", "国内直连"],
+  "priority": ["reject", "china", "ai", "tiktok", "proxy"],
+  "groups": {
+    "reject": {"policy": "REJECT", "xray_tag": "gr-reject", "sources": ["blackmatrix7 Advertising/Privacy/Hijacking", "huijingfei", "Vincent-Loeng reject.list（大源，目的大于性能）"]},
+    "china": {"policy": "DIRECT", "xray_tag": "gr-china", "sources": ["GrandpaNiuu cn-direct", "ACL4SSR ChinaDomain"]},
+    "ai": {"policy": "住宅", "xray_tag": "gr-ai", "sources": ["blackmatrix7 OpenAI/Claude/Gemini/Copilot", "custom xai/meta/perplexity", "custom 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号"]},
+    "tiktok": {"policy": "住宅", "xray_tag": "gr-tiktok", "sources": ["blackmatrix7 TikTok"]},
+    "proxy": {"policy": "优选", "xray_tag": "gr-proxy", "sources": ["global三源", "social/gaming/shopping/developer/service/streaming 核心域名合并"]}
+  },
+  "exclude": ["auth0.com全域", "sentry.io", "segment.io", "intercom.io", "algolia.net", "launchdarkly.com"],
+  "whitelist": [],
+  "not_in_ai": ["qwen.ai", "deepseek.com", "kimi.com"]
+}
