@@ -15,3 +15,11 @@ v2rayN 路由示例（顺序）：geosite:gr-reject→block，geosite:gr-china�
 运营商对应：小火箭按备注正则分电信/移动/联通组 url-test + SSID 示例；彻底自动靠入口域名分线路解析（规则层不动）。v2rayN 无备注自动分组，靠订阅分组/手动选。
 
 切换步骤：1) 分支验证五组与 diff 2) 用户确认后合并 main 3) 5-6人手动更新小火箭配置（换 refactor 模板五组 RULE-SET）4) v2rayN 2-3人更新路由标签 5) 实测 muse.ai/perplexity 出口住宅、广告、国内直连。
+
+## 与 gist 实际配置对比的优化点
+- 规则集 13 条 RULE-SET 收敛为五组 5 条，含 meta/perplexity（gist 缺，muse.ai 原走通用）。
+- 补联通 url-test 组（gist 只有电信/移动，多人含联通用户时自动对应）。
+- RULE-SET 补 update-interval=86400，规则每日自动拉取，不依赖手动更新配置。
+- 保留 gist 骨架：DoH #proxy、block-quic、STUN REJECT-DROP、IPv6 REJECT、银行 skip-proxy、ccwu.cc/dpdns.org/dnshe.com 个人例外、URL Rewrite。
+- AI 组正则保持 Grok专用|住宅；多网组排除住宅/Grok 不变。
+- gist 需手动同步：五组 RULE-SET 行、联通组、update-interval；合并 main 前路径 main 换 refactor 验证。
