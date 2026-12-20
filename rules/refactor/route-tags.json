@@ -1,1 +1,32 @@
-{"reject":{"shadowrocket":"rules/refactor/reject.list","xray":"geosite:gr-reject","policy":"REJECT","count":218802},"china":{"shadowrocket":"rules/refactor/china.list","xray":"geosite:gr-china","policy":"DIRECT","count":111066},"ai":{"shadowrocket":"rules/refactor/ai.list","xray":"geosite:gr-ai","policy":"住宅","count":73},"tiktok":{"shadowrocket":"rules/refactor/tiktok.list","xray":"geosite:gr-tiktok","policy":"住宅","count":42},"proxy":{"shadowrocket":"rules/refactor/proxy.list","xray":"geosite:gr-proxy","policy":"优选","count":53620}}
+{
+  "reject": {
+    "shadowrocket": "rules/refactor/reject.list",
+    "xray": "geosite:gr-reject",
+    "policy": "REJECT",
+    "count": 218802
+  },
+  "china": {
+    "shadowrocket": "rules/refactor/china.list",
+    "xray": "geosite:gr-china",
+    "policy": "DIRECT",
+    "count": 111066
+  },
+  "ai": {
+    "shadowrocket": "rules/refactor/ai.list",
+    "xray": "geosite:gr-ai",
+    "policy": "住宅",
+    "count": 73
+  },
+  "tiktok": {
+    "shadowrocket": "rules/refactor/tiktok.list",
+    "xray": "geosite:gr-tiktok",
+    "policy": "住宅",
+    "count": 42
+  },
+  "proxy": {
+    "shadowrocket": "rules/refactor/proxy.list",
+    "xray": "geosite:gr-proxy",
+    "policy": "优选",
+    "count": 53620
+  }
+}

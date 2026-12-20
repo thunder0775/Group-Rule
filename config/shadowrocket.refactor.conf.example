@@ -79,7 +79,7 @@ DOMAIN-SUFFIX,stun4.l.google.com,REJECT
 DOMAIN-SUFFIX,stun.cloudflare.com,REJECT
 DOMAIN-SUFFIX,stun.services.mozilla.com,REJECT
 
-# 01. 拦截最高优先级（refactor 五组；合并 main 后路径不变，分支验证期把 main 换成 refactor）
+# 01. 拦截最高优先级（refactor 五组，main 分支路径）
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject.list,REJECT,update-interval=86400
 
 # 02. 自定义例外（保留 gist 个人例外）

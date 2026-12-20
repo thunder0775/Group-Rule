@@ -1,15 +1,104 @@
 {
-  "version": 1,
-  "purpose": ["AI与干净网络走住宅", "过滤广告", "国内不可达走优选", "国内直连"],
-  "priority": ["reject", "china", "ai", "tiktok", "proxy"],
+  "version": 2,
+  "purpose": [
+    "AI与干净网络走住宅",
+    "过滤广告",
+    "国内不可达走优选",
+    "国内直连"
+  ],
+  "priority": [
+    "reject",
+    "china",
+    "ai",
+    "tiktok",
+    "proxy"
+  ],
   "groups": {
-    "reject": {"policy": "REJECT", "xray_tag": "gr-reject", "sources": ["blackmatrix7 Advertising/Privacy/Hijacking", "huijingfei", "Vincent-Loeng reject.list（大源，目的大于性能）"]},
-    "china": {"policy": "DIRECT", "xray_tag": "gr-china", "sources": ["GrandpaNiuu cn-direct", "ACL4SSR ChinaDomain"]},
-    "ai": {"policy": "住宅", "xray_tag": "gr-ai", "sources": ["blackmatrix7 OpenAI/Claude/Gemini/Copilot", "custom xai/meta/perplexity", "custom 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号"]},
-    "tiktok": {"policy": "住宅", "xray_tag": "gr-tiktok", "sources": ["blackmatrix7 TikTok"]},
-    "proxy": {"policy": "优选", "xray_tag": "gr-proxy", "sources": ["global三源", "social/gaming/shopping/developer/service/streaming 核心域名合并"]}
+    "reject": {
+      "policy": "REJECT",
+      "xray_tag": "gr-reject",
+      "min_count": 100000,
+      "sources_note": [
+        "compiled/reject (blackmatrix7 Advertising/Privacy/Hijacking + huijingfei)",
+        "Vincent-Loeng reject.list 大源（目的大于性能）"
+      ],
+      "remote_sources": [
+        {
+          "name": "Vincent-Loeng reject",
+          "url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
+          "min_rules": 100000,
+          "timeout_seconds": 60,
+          "max_bytes": 33554432
+        }
+      ]
+    },
+    "china": {
+      "policy": "DIRECT",
+      "xray_tag": "gr-china",
+      "min_count": 100000,
+      "sources_note": [
+        "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)"
+      ]
+    },
+    "ai": {
+      "policy": "住宅",
+      "xray_tag": "gr-ai",
+      "min_count": 70,
+      "sources_note": [
+        "compiled/ai (blackmatrix7 OpenAI/Claude/Gemini/Copilot + custom xai/meta/perplexity)",
+        "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号"
+      ],
+      "extra_rules": [
+        "DOMAIN,account.microsoft.com",
+        "DOMAIN,accounts.google.com",
+        "DOMAIN,appleid.apple.com",
+        "DOMAIN,idmsa.apple.com",
+        "DOMAIN,login.live.com",
+        "DOMAIN,login.microsoftonline.com",
+        "DOMAIN,myaccount.google.com",
+        "DOMAIN-SUFFIX,braintreegateway.com",
+        "DOMAIN-SUFFIX,braintreepayments.com",
+        "DOMAIN-SUFFIX,paypal.com",
+        "DOMAIN-SUFFIX,paypalobjects.com",
+        "DOMAIN-SUFFIX,stripe.com",
+        "DOMAIN-SUFFIX,stripeassets.com",
+        "DOMAIN-SUFFIX,stripecdn.com"
+      ]
+    },
+    "tiktok": {
+      "policy": "住宅",
+      "xray_tag": "gr-tiktok",
+      "min_count": 30,
+      "sources_note": [
+        "compiled/tiktok (blackmatrix7 TikTok)"
+      ]
+    },
+    "proxy": {
+      "policy": "优选",
+      "xray_tag": "gr-proxy",
+      "min_count": 50000,
+      "sources_note": [
+        "compiled/global+social+gaming+shopping+developer+service+streaming 合并"
+      ]
+    }
   },
-  "exclude": ["auth0.com全域", "sentry.io", "segment.io", "intercom.io", "algolia.net", "launchdarkly.com"],
+  "exclude": [
+    "auth0.com",
+    "sentry.io",
+    "segment.io",
+    "intercom.io",
+    "algolia.net",
+    "launchdarkly.com"
+  ],
+  "exclude_exact_only": [
+    "auth0.com"
+  ],
+  "exclude_note": "共享基础设施域名不进 ai 住宅组：exclude/not_in_ai 默认剔除值等于该域名或其子域的 DOMAIN/DOMAIN-SUFFIX/DOMAIN-KEYWORD 规则；exclude_exact_only 中的域名只剔除值完全相同的规则，厂商子域（如 anthropic.auth0.com、auth0.openai.com）保留。被剔除规则仍可落入低优先级 proxy 组。",
   "whitelist": [],
-  "not_in_ai": ["qwen.ai", "deepseek.com", "kimi.com"]
+  "whitelist_note": "与 exclude/not_in_ai 冲突时豁免剔除的精确规则（完整规则行，如 DOMAIN-SUFFIX,example.com）。",
+  "not_in_ai": [
+    "qwen.ai",
+    "deepseek.com",
+    "kimi.com"
+  ]
 }
