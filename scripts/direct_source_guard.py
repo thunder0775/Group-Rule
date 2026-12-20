@@ -13,7 +13,7 @@ CFG = ROOT / "config" / "sources.json"
 # They are independent aggregators and are still passed through the sanitizer.
 ALLOWED_CHINA_SOURCES = {
     "https://raw.githubusercontent.com/GrandpaNiuu/cn-direct-rules/main/dist/rule-set/cn.list",
-    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list",
 }
 
 # Known risky upstreams are denied even if they are accidentally referenced.
