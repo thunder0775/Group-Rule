@@ -32,7 +32,9 @@
         }
       ],
       "xai": [],
-      "meta": []
+      "meta": [],
+      "perplexity": [],
+      "qwen": []
     },
     "streaming": {
       "youtube": [
@@ -288,6 +290,13 @@
       "DOMAIN-SUFFIX,icloud.com.cn",
       "DOMAIN-SUFFIX,icloud.net.cn",
       "DOMAIN-SUFFIX,icloudapple.cn"
+    ],
+    "ai/perplexity.list": [
+      "DOMAIN-SUFFIX,perplexity.ai"
+    ],
+    "ai/qwen.list": [
+      "DOMAIN-SUFFIX,qwen.ai",
+      "DOMAIN-SUFFIX,chat.qwen.ai"
     ]
   },
   "policy": {
