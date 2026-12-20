@@ -34,16 +34,16 @@
     "gr-service",
     "gr-global"
   ],
-  "source_rule_count": 167467,
-  "compiled_rule_count": 167266,
+  "source_rule_count": 167466,
+  "compiled_rule_count": 167265,
   "ignored_rule_count": 201,
   "ignored_by_type": {
     "URL-REGEX": 160,
     "USER-AGENT": 41
   },
-  "geosite_size_bytes": 10826121,
+  "geosite_size_bytes": 10826096,
   "geoip_size_bytes": 2253050,
-  "geosite_sha256": "8ea35801ce6b7cd1f44507b39ab1c8284a51dc3ba6741c4f0be38215c71f51c1",
+  "geosite_sha256": "fc0536a82192471e96020c112e7f0fd5d7c8eb6c2806e102cfcf106f5966c655",
   "geoip_sha256": "40cd5ad9bcaffd26921ad1964ab353426f1f62397d7b5104a86ae9d634fa77f6",
   "categories": {
     "gr-reject": {
@@ -137,15 +137,15 @@
     },
     "gr-ai-copilot": {
       "source": "rules/atomic/ai/copilot.list",
-      "source_rule_count": 38,
-      "domain_rule_count": 36,
+      "source_rule_count": 37,
+      "domain_rule_count": 35,
       "domain_by_type": {
         "0": 1,
         "2": 17,
-        "3": 18
+        "3": 17
       },
       "ip_cidr_count": 2,
-      "compiled_rule_count": 38,
+      "compiled_rule_count": 37,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
