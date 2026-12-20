@@ -33,8 +33,7 @@
       ],
       "xai": [],
       "meta": [],
-      "perplexity": [],
-      "qwen": []
+      "perplexity": []
     },
     "streaming": {
       "youtube": [
@@ -293,10 +292,6 @@
     ],
     "ai/perplexity.list": [
       "DOMAIN-SUFFIX,perplexity.ai"
-    ],
-    "ai/qwen.list": [
-      "DOMAIN-SUFFIX,qwen.ai",
-      "DOMAIN-SUFFIX,chat.qwen.ai"
     ]
   },
   "policy": {
