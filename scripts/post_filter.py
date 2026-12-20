@@ -18,6 +18,7 @@ AI_REMOVE_EXACT = {
     "DOMAIN,browser-intake-datadoghq.com",
     "DOMAIN-SUFFIX,client-api.arkoselabs.com",
     "DOMAIN,cdn.usefathom.com", "DOMAIN-SUFFIX,disney.my.sentry.io",
+    "DOMAIN,disney.my.sentry.io",
     "DOMAIN-SUFFIX,apis.google.com",
     "DOMAIN-KEYWORD,colab", "DOMAIN-KEYWORD,developerprofiles",
 }
