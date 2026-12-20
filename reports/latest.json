@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:08:13+00:00",
+  "generated_at": "2026-12-20T19:21:11+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -119,10 +119,17 @@
       "healthy_sources": 0,
       "sources": []
     },
+    "ai/perplexity": {
+      "state": "updated",
+      "rule_count": 1,
+      "previous_count": 0,
+      "healthy_sources": 0,
+      "sources": []
+    },
     "streaming/youtube": {
       "state": "updated",
       "rule_count": 373,
-      "previous_count": 381,
+      "previous_count": 373,
       "healthy_sources": 1,
       "sources": [
         {
@@ -322,14 +329,14 @@
     "social/facebook": {
       "state": "updated",
       "rule_count": 11,
-      "previous_count": 582,
+      "previous_count": 11,
       "healthy_sources": 0,
       "sources": []
     },
     "social/instagram": {
       "state": "updated",
       "rule_count": 8,
-      "previous_count": 4,
+      "previous_count": 8,
       "healthy_sources": 1,
       "sources": [
         {
@@ -641,7 +648,7 @@
     "service/google": {
       "state": "updated",
       "rule_count": 59,
-      "previous_count": 871,
+      "previous_count": 59,
       "healthy_sources": 0,
       "sources": []
     },
@@ -691,41 +698,22 @@
     },
     "service/icloud": {
       "state": "updated",
-      "rule_count": 58,
+      "rule_count": 10,
       "previous_count": 58,
-      "healthy_sources": 1,
-      "sources": [
-        {
-          "url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/icloud.list",
-          "mode": "rules",
-          "policy_filter": null,
-          "min_rules": 1,
-          "previous_source_rules": 53,
-          "considered_lines": 53,
-          "malformed_lines": 0,
-          "invalid_ratio": 0.0,
-          "status_code": 200,
-          "bytes": 1550,
-          "sha256": "187fc602218009876224c8dae97cd1f3971bfeb8dd2ae2430a19282e4cc93fe1",
-          "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/icloud.list",
-          "content_type": "text/plain; charset=utf-8",
-          "rules": 53,
-          "status": "ok",
-          "redirect_host_changed": false
-        }
-      ]
+      "healthy_sources": 0,
+      "sources": []
     },
     "service/microsoft": {
       "state": "updated",
       "rule_count": 62,
-      "previous_count": 805,
+      "previous_count": 62,
       "healthy_sources": 0,
       "sources": []
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 52712,
-      "previous_count": 50838,
+      "rule_count": 52752,
+      "previous_count": 52712,
       "healthy_sources": 3,
       "sources": [
         {
@@ -786,8 +774,8 @@
     },
     "china/domains": {
       "state": "updated",
-      "rule_count": 120673,
-      "previous_count": 111257,
+      "rule_count": 120680,
+      "previous_count": 111372,
       "healthy_sources": 2,
       "sources": [
         {
@@ -813,7 +801,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 0,
+          "previous_source_rules": 642,
           "considered_lines": 643,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -830,9 +818,9 @@
     },
     "reject/advertising": {
       "state": "updated",
-      "rule_count": 171475,
-      "previous_count": 171298,
-      "healthy_sources": 3,
+      "rule_count": 1899,
+      "previous_count": 171475,
+      "healthy_sources": 2,
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Advertising/Advertising.list",
@@ -849,24 +837,6 @@
           "final_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Advertising/Advertising.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 781,
-          "status": "ok",
-          "redirect_host_changed": false
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
-          "mode": "rules",
-          "policy_filter": null,
-          "min_rules": 1,
-          "previous_source_rules": 216795,
-          "considered_lines": 216795,
-          "malformed_lines": 0,
-          "invalid_ratio": 0.0,
-          "status_code": 200,
-          "bytes": 7588531,
-          "sha256": "cfc5a6603c173f01efd9cf8d9586e83b7f716f7c874eeb8d69bacf9a41f93d7a",
-          "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list",
-          "content_type": "text/plain; charset=utf-8",
-          "rules": 216795,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -889,7 +859,7 @@
           "redirect_host_changed": false
         }
       ],
-      "reject_proxy_overlap_removed": 47284
+      "reject_proxy_overlap_removed": 166
     },
     "reject/privacy": {
       "state": "updated",
@@ -947,16 +917,16 @@
     }
   },
   "compiled_counts": {
-    "ai": 85,
+    "ai": 86,
     "streaming": 1791,
     "social": 195,
     "developer": 149,
     "gaming": 596,
     "shopping": 452,
-    "service": 237,
-    "global": 51634,
-    "china": 120359,
-    "reject": 171664
+    "service": 189,
+    "global": 51674,
+    "china": 120602,
+    "reject": 2089
   },
   "cross_category_conflicts": {
     "DOMAIN-SUFFIX,bytedapm.com": [
@@ -5968,19 +5938,7 @@
       "china",
       "global"
     ],
-    "DOMAIN-SUFFIX,003store.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,165tchuang.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,17gouwuba.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,1l1.cc": [
       "china",
       "reject"
     ],
@@ -5992,35 +5950,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,25662zubo23739.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,2girls1finger.org": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,3337723.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,360ads.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,365dmp.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,3721zh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,39jz.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,3p8801.co": [
       "china",
       "reject"
     ],
@@ -6028,87 +5958,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,50bang.org": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,51.la": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,518ad.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,54kefu.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,55726zubo56686.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,57573zubo36833.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,595image.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,5hffr1p22j.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,609999.xyz": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,644446.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,68287zubo85737.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,6d63d3.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,6fm4dcpj31.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,73336zubo25326.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,876920.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,88362zubo95838.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,8k69vb6421.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,93692zubo66936.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,961.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,96382zubo66756.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,a4xvv2g18l.com": [
       "china",
       "reject"
     ],
@@ -6116,43 +5966,11 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,acobt.tech": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ad7.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,adkwai.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ads8.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,adsame.com": [
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,adsmogo.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,adsmogo.mobi": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,adsmogo.net": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,adukwai.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,adview.com": [
       "china",
       "reject"
     ],
@@ -6164,39 +5982,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,aeqfuyc.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,aiclk.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ainb01010zh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ainb12251zh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,aivaylaco.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,aiwanma99.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,aizhantj.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,allyes.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,baifendian.com": [
       "china",
       "reject"
     ],
@@ -6224,55 +6010,11 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,btrbdf.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,bxtag.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,caomeixz7.xyz": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cartx.cloud": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cdn-gw-dv.vip": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ceremony79.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cgcg01010ht.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cgcg01060ht.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,chshcms.net": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,cjmakeding.com": [
       "china",
       "reject"
     ],
     "DOMAIN-SUFFIX,cjmkt.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cnzz.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cnzz.net": [
       "china",
       "reject"
     ],
@@ -6284,27 +6026,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,cp7iys8fp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cpatrk.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,cr-nielsen.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,crossoverchina.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,csaimall.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ctxcollect.com": [
       "china",
       "reject"
     ],
@@ -6312,47 +6034,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,daraz.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dazhantai.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ddgjjj.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,detailroi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dialogue32.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,do-global.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dollphoin.site": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,dongmansoft.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dutils.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dydab.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,dytuj6zs26.com": [
       "china",
       "reject"
     ],
@@ -6360,27 +6042,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,easytomessage.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,ediuschina.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,effirst.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,emarbox.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,evyy.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,eyiyoxz.xyz": [
       "china",
       "reject"
     ],
@@ -6388,27 +6050,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,fancydsp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,fastapi.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,fengyixin.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,fenxi.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,flstudiochina.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,foisonad.com": [
       "china",
       "reject"
     ],
@@ -6416,55 +6058,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,fotao9.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,fugetech.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,fxltsbl.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gainifyads.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,gdtimg.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,getui.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,getui.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ggai12180cp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,giocdn.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gkuresx.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gnla02051qp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gnla02070qp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gnla02071qp.com": [
       "china",
       "reject"
     ],
@@ -6472,27 +6066,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,gridsum.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,gridsumdissector.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,growingio.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gsk801310hh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gsk801311hh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gtags.net": [
       "china",
       "reject"
     ],
@@ -6504,39 +6078,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,gw-dv.vip": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,gw7jpuouik.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,hanlinzhijia.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,he2d.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,hlstlyy.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,hubpd.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,hungfei.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,hypersnap.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,id6.me": [
       "china",
       "reject"
     ],
@@ -6548,10 +6090,6 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,iemiq.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,imazingchina.com": [
       "china",
       "reject"
@@ -6560,63 +6098,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,immediate49.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,inmense.site": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,institution2.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,iper2.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ipinyou.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,irs01.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,istartsurf.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jab88.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jaccsz.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jddaw.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jiankongbao.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jiaopei.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,jiubuhua.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jollyspring.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,jpush.io": [
       "china",
       "reject"
     ],
@@ -6624,63 +6106,11 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,kickoffo.site": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,klingxai.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,kmqianneng66.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,kuaizip.com": [
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,kuheju.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ky595images.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,linezing.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,linkhaitao.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,lls11100ko.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,logoshejishi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,luxads.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,lxting.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,lydownload.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,m43ocq1uoj.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,madserving.com": [
       "china",
       "reject"
     ],
@@ -6700,23 +6130,11 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,meitustat.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,mgs123.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,miaozhen.com": [
       "china",
       "reject"
     ],
     "DOMAIN-SUFFIX,mindmapper.cc": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,mmstat.com": [
       "china",
       "reject"
     ],
@@ -6732,27 +6150,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,n69.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,nalook.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,nasimobi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,nb4ds7c13d.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,newapi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,news-cdn.site": [
       "china",
       "reject"
     ],
@@ -6760,19 +6158,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,niuk12020gi.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,ntfsformac.cc": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,o8u3n4q7fe.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,oadz.com": [
       "china",
       "reject"
     ],
@@ -6780,35 +6166,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,onegg.site": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,openinstall.io": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,optimix.asia": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,overturechina.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,oyz61nhz8.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,paime.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,pangolin-sdk-toutiao.com": [
       "china",
       "reject"
     ],
@@ -6816,31 +6174,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,penxiangge.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,pglstatp-toutiao.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,photozoomchina.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,pp8.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,puata.info": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,purpose36.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qhupdate.com": [
       "china",
       "reject"
     ],
@@ -6848,19 +6182,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,qifake.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,qinchugudao.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qkixeld.xyz": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qq2tdd0xx.com": [
       "china",
       "reject"
     ],
@@ -6868,99 +6190,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,qujishu.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qwuylnl.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qxwoiv.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,qzlog.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,rkcfmfm97.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,rumt-sg.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,rumt-zh.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,s0p6s02x28.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,sbird.xyz": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,sdqoi2d.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,shankejingling.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,shoppkk.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,soarpower.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,solitaire47.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,stgowan.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,synacast.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tapdb.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tapdb.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tc911.vip": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tkll12131nb.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tomonline-inc.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tongjiniao.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,tradplusad.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ts166.net": [
       "china",
       "reject"
     ],
@@ -6968,23 +6198,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,twzui6.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,ubixioe.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ultrapay.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,union-wifi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,uqz.com": [
       "china",
       "reject"
     ],
@@ -6992,107 +6206,11 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,v-vay.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,v84tz11w7.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vamaker.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vhgu5ivtew.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vi-mayman.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vid12060hl.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vivaylien.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vkoq4kyzmj.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,volceapplog.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vpath.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,vwe5pjt0jq.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,webdissector.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,wftihvn.xyz": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,wkzw.me": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,wnp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,wrating.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ws.ksmobile.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,wy213.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xbtw.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,xcultur.com": [
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,xdrig.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xianshangzixun.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xianshangzixun.net": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,xitongqingli.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xiyouence.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xjx11221ts.com": [
       "china",
       "reject"
     ],
@@ -7104,51 +6222,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,xttaff.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xulizui6.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xvhttu3c9.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,xwdsp.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yellowjm.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yeql3hzbd.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,yfanads.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yigao.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,ymmobi.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yodo1.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,youle55.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,youmi.net": [
       "china",
       "reject"
     ],
@@ -7156,31 +6230,7 @@
       "china",
       "reject"
     ],
-    "DOMAIN-SUFFIX,yunshipei.com": [
-      "china",
-      "reject"
-    ],
     "DOMAIN-SUFFIX,yunxish.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yxwg21lyyn.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,yyutfzv.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zampda.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zantainet.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zbhuafx.com": [
       "china",
       "reject"
     ],
@@ -7193,30 +6243,6 @@
       "reject"
     ],
     "DOMAIN-SUFFIX,zhzzx.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zoly.tech": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zoosnet.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zoossoft.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zsjxwj.com": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zyiis.net": [
-      "china",
-      "reject"
-    ],
-    "DOMAIN-SUFFIX,zzfxfz.com": [
       "china",
       "reject"
     ],
@@ -16854,28 +15880,7 @@
         "global"
       ]
     },
-    "DOMAIN-SUFFIX,003store.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,165tchuang.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,17gouwuba.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,1l1.cc": {
       "winner": "reject",
       "categories": [
         "china",
@@ -16896,56 +15901,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,25662zubo23739.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,2girls1finger.org": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,3337723.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,360ads.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,365dmp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,3721zh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,39jz.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,3p8801.co": {
       "winner": "reject",
       "categories": [
         "china",
@@ -16959,147 +15915,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,50bang.org": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,51.la": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,518ad.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,54kefu.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,55726zubo56686.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,57573zubo36833.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,595image.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,5hffr1p22j.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,609999.xyz": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,644446.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,68287zubo85737.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,6d63d3.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,6fm4dcpj31.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,73336zubo25326.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,876920.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,88362zubo95838.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,8k69vb6421.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,93692zubo66936.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,961.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,96382zubo66756.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,a4xvv2g18l.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17113,34 +15929,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,acobt.tech": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ad7.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,adkwai.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ads8.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,adsame.com": {
       "winner": "reject",
       "categories": [
@@ -17148,35 +15936,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,adsmogo.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,adsmogo.mobi": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,adsmogo.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,adukwai.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,adview.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17197,63 +15957,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,aeqfuyc.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,aiclk.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ainb01010zh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ainb12251zh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,aivaylaco.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,aiwanma99.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,aizhantj.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,allyes.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,baifendian.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17302,69 +16006,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,btrbdf.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,bxtag.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,caomeixz7.xyz": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cartx.cloud": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cdn-gw-dv.vip": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ceremony79.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cgcg01010ht.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cgcg01060ht.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,chshcms.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,cjmakeding.com": {
       "winner": "reject",
       "categories": [
@@ -17373,20 +16014,6 @@
       ]
     },
     "DOMAIN-SUFFIX,cjmkt.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cnzz.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cnzz.net": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17407,42 +16034,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,cp7iys8fp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cpatrk.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,cr-nielsen.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,crossoverchina.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,csaimall.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ctxcollect.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17456,77 +16048,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,daraz.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dazhantai.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ddgjjj.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,detailroi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dialogue32.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,do-global.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dollphoin.site": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,dongmansoft.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dutils.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dydab.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,dytuj6zs26.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17540,42 +16062,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,easytomessage.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,ediuschina.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,effirst.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,emarbox.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,evyy.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,eyiyoxz.xyz": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17589,42 +16076,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,fancydsp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,fastapi.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,fengyixin.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,fenxi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,flstudiochina.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,foisonad.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17638,91 +16090,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,fotao9.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,fugetech.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,fxltsbl.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gainifyads.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,gdtimg.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,getui.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,getui.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ggai12180cp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,giocdn.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gkuresx.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gnla02051qp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gnla02070qp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gnla02071qp.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17736,42 +16104,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,gridsum.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,gridsumdissector.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,growingio.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gsk801310hh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gsk801311hh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gtags.net": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17792,63 +16125,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,gw-dv.vip": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,gw7jpuouik.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,hanlinzhijia.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,he2d.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,hlstlyy.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,hubpd.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,hungfei.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,hypersnap.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,id6.me": {
       "winner": "reject",
       "categories": [
         "china",
@@ -17869,13 +16146,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,iemiq.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,imazingchina.com": {
       "winner": "reject",
       "categories": [
@@ -17890,105 +16160,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,immediate49.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,inmense.site": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,institution2.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,iper2.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ipinyou.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,irs01.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,istartsurf.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jab88.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jaccsz.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jddaw.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jiankongbao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jiaopei.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,jiubuhua.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jollyspring.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,jpush.io": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18002,27 +16174,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,kickoffo.site": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,klingxai.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,kmqianneng66.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,kuaizip.com": {
       "winner": "reject",
       "categories": [
@@ -18030,77 +16181,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,kuheju.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ky595images.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,linezing.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,linkhaitao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,lls11100ko.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,logoshejishi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,luxads.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,lxting.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,lydownload.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,m43ocq1uoj.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,madserving.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18135,20 +16216,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,meitustat.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,mgs123.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,miaozhen.com": {
       "winner": "reject",
       "categories": [
@@ -18157,13 +16224,6 @@
       ]
     },
     "DOMAIN-SUFFIX,mindmapper.cc": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,mmstat.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18191,42 +16251,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,n69.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,nalook.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,nasimobi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,nb4ds7c13d.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,newapi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,news-cdn.site": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18240,28 +16265,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,niuk12020gi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,ntfsformac.cc": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,o8u3n4q7fe.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,oadz.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18275,56 +16279,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,onegg.site": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,openinstall.io": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,optimix.asia": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,overturechina.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,oyz61nhz8.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,paime.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,pangolin-sdk-toutiao.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18338,49 +16293,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,penxiangge.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,pglstatp-toutiao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,photozoomchina.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,pp8.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,puata.info": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,purpose36.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qhupdate.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18394,28 +16307,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,qifake.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,qinchugudao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qkixeld.xyz": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qq2tdd0xx.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18429,168 +16321,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,qujishu.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qwuylnl.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qxwoiv.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,qzlog.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,rkcfmfm97.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,rumt-sg.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,rumt-zh.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,s0p6s02x28.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,sbird.xyz": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,sdqoi2d.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,shankejingling.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,shoppkk.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,soarpower.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,solitaire47.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,stgowan.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,synacast.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tapdb.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tapdb.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tc911.vip": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tkll12131nb.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tomonline-inc.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tongjiniao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,tradplusad.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ts166.net": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18604,35 +16335,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,twzui6.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,ubixioe.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ultrapay.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,union-wifi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,uqz.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18646,139 +16349,6 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,v-vay.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,v84tz11w7.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vamaker.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vhgu5ivtew.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vi-mayman.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vid12060hl.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vivaylien.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vkoq4kyzmj.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,volceapplog.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vpath.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,vwe5pjt0jq.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,webdissector.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,wftihvn.xyz": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,wkzw.me": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,wnp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,wrating.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ws.ksmobile.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,wy213.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xbtw.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,xcultur.com": {
       "winner": "reject",
       "categories": [
@@ -18786,42 +16356,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,xdrig.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xianshangzixun.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xianshangzixun.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,xitongqingli.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xiyouence.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xjx11221ts.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18842,84 +16377,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,xttaff.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xulizui6.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xvhttu3c9.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,xwdsp.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yellowjm.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yeql3hzbd.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,yfanads.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yigao.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,ymmobi.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yodo1.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,youle55.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,youmi.net": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18933,49 +16391,7 @@
         "reject"
       ]
     },
-    "DOMAIN-SUFFIX,yunshipei.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
     "DOMAIN-SUFFIX,yunxish.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yxwg21lyyn.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,yyutfzv.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zampda.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zantainet.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zbhuafx.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -18997,48 +16413,6 @@
       ]
     },
     "DOMAIN-SUFFIX,zhzzx.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zoly.tech": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zoosnet.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zoossoft.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zsjxwj.com": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zyiis.net": {
-      "winner": "reject",
-      "categories": [
-        "china",
-        "reject"
-      ]
-    },
-    "DOMAIN-SUFFIX,zzfxfz.com": {
       "winner": "reject",
       "categories": [
         "china",
@@ -19142,6 +16516,14 @@
     "ai/meta": {
       "type_counts": {
         "DOMAIN-SUFFIX": 4
+      },
+      "invalid_domains": [],
+      "invalid_cidrs": [],
+      "risky_keywords": []
+    },
+    "ai/perplexity": {
+      "type_counts": {
+        "DOMAIN-SUFFIX": 1
       },
       "invalid_domains": [],
       "invalid_cidrs": [],
@@ -19367,7 +16749,7 @@
     },
     "service/icloud": {
       "type_counts": {
-        "DOMAIN-SUFFIX": 58
+        "DOMAIN-SUFFIX": 10
       },
       "invalid_domains": [],
       "invalid_cidrs": [],
@@ -19387,7 +16769,7 @@
       "type_counts": {
         "DOMAIN": 1998,
         "DOMAIN-KEYWORD": 40,
-        "DOMAIN-SUFFIX": 50513,
+        "DOMAIN-SUFFIX": 50553,
         "IP-CIDR": 14,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -19403,7 +16785,7 @@
       "type_counts": {
         "DOMAIN": 30,
         "DOMAIN-KEYWORD": 41,
-        "DOMAIN-SUFFIX": 112557,
+        "DOMAIN-SUFFIX": 112564,
         "GEOIP": 1,
         "IP-CIDR": 5789,
         "IP-CIDR6": 2255
@@ -19416,7 +16798,7 @@
       "type_counts": {
         "DOMAIN": 820,
         "DOMAIN-KEYWORD": 282,
-        "DOMAIN-SUFFIX": 169870,
+        "DOMAIN-SUFFIX": 294,
         "IP-CIDR": 489,
         "URL-REGEX": 14
       },
@@ -19444,7 +16826,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6191,
+    "count": 4607,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -19581,32 +16963,6 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,ad-splash-tracking.hktvmall.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ad-splash-tracking.hktvmall.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,ad-splash.hktvmall.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ad-splash.hktvmall.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,ad.51wnl.com"
         },
         "covering": {
@@ -19662,9 +17018,9 @@
           "rule": "DOMAIN,ad.cctv.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ad.cctv.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,cctv.com"
         }
       },
       {
@@ -19753,9 +17109,9 @@
           "rule": "DOMAIN,ad.qq.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ad.qq.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,qq.com"
         }
       },
       {
@@ -19922,9 +17278,9 @@
           "rule": "DOMAIN,adash-emas.cn-hangzhou.aliyuncs.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,aliyuncs.com"
         }
       },
       {
@@ -19948,9 +17304,9 @@
           "rule": "DOMAIN,adashx.m.taobao.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adashx.m.taobao.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,taobao.com"
         }
       },
       {
@@ -20010,19 +17366,6 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adcanvas.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adcanvas.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,adcdn.tencentmusic.com"
         },
         "covering": {
@@ -20042,19 +17385,6 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,tencentmusic.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adcolony.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adcolony.com"
         }
       },
       {
@@ -20127,19 +17457,6 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adguanggao.eee114.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adguanggao.eee114.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,adimg.uve.weibo.com"
         },
         "covering": {
@@ -20164,19 +17481,6 @@
       {
         "type": "exact_domain_covered",
         "covered": {
-          "category": "global",
-          "item": "proxy",
-          "rule": "DOMAIN,adkit.9pub.io"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,9pub.io"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN,adlink-api.huan.tv"
@@ -20195,9 +17499,9 @@
           "rule": "DOMAIN,adm.funshion.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adm.funshion.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,funshion.com"
         }
       },
       {
@@ -20452,19 +17756,6 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,ads.inmobi.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,inmobi.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,ads.ishansong.com"
         },
         "covering": {
@@ -20497,19 +17788,6 @@
           "category": "global",
           "item": "proxy",
           "rule": "DOMAIN-SUFFIX,rustore.ru"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,ads.servebom.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,servebom.com"
         }
       },
       {
@@ -20829,19 +18107,6 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adservice.sigmob.cn"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,sigmob.cn"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,adserviceretry.kugou.com"
         },
         "covering": {
@@ -20871,9 +18136,9 @@
           "rule": "DOMAIN,adsfile.qq.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adsfile.qq.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,qq.com"
         }
       },
       {
@@ -20923,9 +18188,9 @@
           "rule": "DOMAIN,adsfs.heytapimage.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adsfs.heytapimage.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,heytapimage.com"
         }
       },
       {
@@ -20936,9 +18201,9 @@
           "rule": "DOMAIN,adsfs.oppomobile.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adsfs.oppomobile.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,oppomobile.com"
         }
       },
       {
@@ -20949,9 +18214,9 @@
           "rule": "DOMAIN,adslvfile.qq.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adslvfile.qq.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,qq.com"
         }
       },
       {
@@ -20975,9 +18240,22 @@
           "rule": "DOMAIN,adsmind.gdtimg.com"
         },
         "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,gdtimg.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adsmind.gdtimg.com"
+          "rule": "DOMAIN,adsmind.gdtimg.com"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,gdtimg.com"
         }
       },
       {
@@ -21040,9 +18318,9 @@
           "rule": "DOMAIN,adstats.tencentmusic.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adstats.tencentmusic.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,tencentmusic.com"
         }
       },
       {
@@ -21053,9 +18331,9 @@
           "rule": "DOMAIN,adstextview.qq.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adstextview.qq.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,qq.com"
         }
       },
       {
@@ -21196,9 +18474,9 @@
           "rule": "DOMAIN,adv.sec.intl.miui.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adv.sec.intl.miui.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,miui.com"
         }
       },
       {
@@ -21209,9 +18487,9 @@
           "rule": "DOMAIN,adv.sec.miui.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adv.sec.miui.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,miui.com"
         }
       },
       {
@@ -21323,77 +18601,12 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adx-bj-req.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-bj.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-cn.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,adx-open-service.youku.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adx-open-service.youku.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-os.anythinktech.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,anythinktech.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,adx-os.bridgeoos.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adx-os.bridgeoos.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,youku.com"
         }
       },
       {
@@ -21414,25 +18627,12 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adx-strategy-api-cn.statisticslinks.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,statisticslinks.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,adx.ads.heytapmobi.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ads.heytapmobi.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,heytapmobi.com"
         }
       },
       {
@@ -21443,9 +18643,9 @@
           "rule": "DOMAIN,adx.ads.oppomobile.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ads.oppomobile.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,oppomobile.com"
         }
       },
       {
@@ -21466,25 +18666,12 @@
         "covered": {
           "category": "reject",
           "item": "advertising",
-          "rule": "DOMAIN,adxlog-adnet.vivo.com.cn"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,adxlog-adnet.vivo.com.cn"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
           "rule": "DOMAIN,aegis.qq.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,aegis.qq.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,qq.com"
         }
       },
       {
@@ -21557,19 +18744,6 @@
         "covered": {
           "category": "global",
           "item": "proxy",
-          "rule": "DOMAIN,ak.sail-horizon.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,sail-horizon.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "global",
-          "item": "proxy",
           "rule": "DOMAIN,alcdn.msauth.net"
         },
         "covering": {
@@ -21586,9 +18760,9 @@
           "rule": "DOMAIN,ali-ad.a.yximgs.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,ali-ad.a.yximgs.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,yximgs.com"
         }
       },
       {
@@ -21807,9 +18981,9 @@
           "rule": "DOMAIN,amdcopen.m.taobao.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,amdcopen.m.taobao.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,taobao.com"
         }
       },
       {
@@ -21823,19 +18997,6 @@
           "category": "global",
           "item": "proxy",
           "rule": "DOMAIN-SUFFIX,mail.ru"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,analysis.chatglm.cn"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,analysis.chatglm.cn"
         }
       },
       {
@@ -21859,9 +19020,9 @@
           "rule": "DOMAIN,analytics-api.samsunghealthcn.com"
         },
         "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com"
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,samsunghealthcn.com"
         }
       },
       {
@@ -21914,19 +19075,6 @@
           "category": "reject",
           "item": "advertising",
           "rule": "DOMAIN-SUFFIX,analytics.oceanengine.com"
-        }
-      },
-      {
-        "type": "exact_domain_covered",
-        "covered": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN,analytics.rayjump.com"
-        },
-        "covering": {
-          "category": "reject",
-          "item": "advertising",
-          "rule": "DOMAIN-SUFFIX,rayjump.com"
         }
       },
       {
@@ -22044,6 +19192,240 @@
           "category": "china",
           "item": "domains",
           "rule": "DOMAIN-SUFFIX,tencent-cloud.net"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,tencent-cloud.net"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao-b.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao1.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao2.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao2.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao3.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao3.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-access.pangolin-sdk-toutiao4.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,pangolin-sdk-toutiao4.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-ad-data.kajicam.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,kajicam.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-ad-product.huxiu.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,huxiu.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-ad.kajicam.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,kajicam.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,api-eu.carrotquest.app"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,carrotquest.app"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,api-eu.carrotquest.io"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,carrotquest.io"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,api-eu.mixpanel.com"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mixpanel.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-gd.hiaiabc.com"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,hiaiabc.com"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-htp.beizi.biz"
+        },
+        "covering": {
+          "category": "china",
+          "item": "domains",
+          "rule": "DOMAIN-SUFFIX,beizi.biz"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN,api-htp.beizi.biz"
+        },
+        "covering": {
+          "category": "reject",
+          "item": "advertising",
+          "rule": "DOMAIN-SUFFIX,beizi.biz"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,api-js.mindbox.ru"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,mindbox.ru"
+        }
+      },
+      {
+        "type": "exact_domain_covered",
+        "covered": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN,api-ru.carrotquest.app"
+        },
+        "covering": {
+          "category": "global",
+          "item": "proxy",
+          "rule": "DOMAIN-SUFFIX,carrotquest.app"
         }
       }
     ],
@@ -24070,12 +21452,12 @@
     "cidr_rule_count": 9838
   },
   "reject_proxy_overlap_sanitize": {
-    "removed_count": 47285,
+    "removed_count": 167,
     "per_item": {
       "advertising": {
-        "before": 218759,
-        "after": 171475,
-        "removed": 47284
+        "before": 2065,
+        "after": 1899,
+        "removed": 166
       },
       "privacy": {
         "before": 20,
@@ -24091,1002 +21473,837 @@
     "samples": [
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0.avmarket.rs",
+        "rule": "DOMAIN,8rn1y79f02-1.algolianet.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0186141170.apps.iocnt.de",
+        "rule": "DOMAIN,abtest-ch.snssdk.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,02ip.ru",
+        "rule": "DOMAIN,ad-cdn.qingting.fm",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0427d7.se",
+        "rule": "DOMAIN,ad.doubleclick.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0816bvh.ru",
+        "rule": "DOMAIN,ad.qingting.fm",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,08ro35delw.ru",
+        "rule": "DOMAIN,adclick.g.doubleclick.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0916video.ru",
+        "rule": "DOMAIN,adexp.liftoff.io",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0emm.com",
+        "rule": "DOMAIN,admarketing.yahoo.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0pn.ru",
+        "rule": "DOMAIN,ads-api.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,0srhzn032t.kempfkuechen.de",
+        "rule": "DOMAIN,ads-api.twitter.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,10.im.cz",
+        "rule": "DOMAIN,ads-jp.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1001paixnidia.fr",
+        "rule": "DOMAIN,ads-sg.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,104231.dtiblog.com",
+        "rule": "DOMAIN,ads.auctions.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1080872514.rsc.cdn77.org",
+        "rule": "DOMAIN,ads.finance.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1090pjopm.de",
+        "rule": "DOMAIN,ads.google.cn",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1097834592.rsc.cdn77.org",
+        "rule": "DOMAIN,ads.linkedin.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,10fbb07a4b0.se",
+        "rule": "DOMAIN,ads.pinterest.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,10q6e9ne5.de",
+        "rule": "DOMAIN,ads.pubmatic.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,10sn95to9.de",
+        "rule": "DOMAIN,ads.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,10x.yecstore.be",
+        "rule": "DOMAIN,ads.youtube.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1136838699.b-cdn.net",
+        "rule": "DOMAIN,adsense.google.cn",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1187531871.rsc.cdn77.org",
+        "rule": "DOMAIN,adserver.unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,11g1ip22h.de",
+        "rule": "DOMAIN,adservice.google.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1208344341.rsc.cdn77.org",
+        "rule": "DOMAIN,adspecs.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,123-counter.de",
+        "rule": "DOMAIN,adstudio-assets.scdn.co",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,123hmdhjg2.dyndns.org",
+        "rule": "DOMAIN,adstudio.spotify.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,130gelh8q.de",
+        "rule": "DOMAIN,adtago.s3.amazonaws.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,137kfj65k.de",
+        "rule": "DOMAIN,adtech.yahooinc.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,13p76nnir.de",
+        "rule": "DOMAIN,advertising-api-eu.amazon.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1414.hexa.su",
+        "rule": "DOMAIN,advertising-api-fe.amazon.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1437953666.rsc.cdn77.org",
+        "rule": "DOMAIN,advertising-api.amazon.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,14cpoff22.de",
+        "rule": "DOMAIN,advertising.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,14fefmsjd.de",
+        "rule": "DOMAIN,advertising.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1529462937.rsc.cdn77.org",
+        "rule": "DOMAIN,advertising.yandex.ru",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1548164934.rsc.cdn77.org",
+        "rule": "DOMAIN,advice-ads.s3.amazonaws.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1675450967.rsc.cdn77.org",
+        "rule": "DOMAIN,afs.googlesyndication.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,16ao.mathon.fr",
+        "rule": "DOMAIN,an.facebook.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,16iis7i2p.de",
+        "rule": "DOMAIN,analytics.pinterest.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,16pr72tb5.de",
+        "rule": "DOMAIN,analytics.pointdrive.linkedin.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,17co2k5a.de",
+        "rule": "DOMAIN,analytics.query.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,17do048qm.de",
+        "rule": "DOMAIN,analytics.s3.amazonaws.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,180hits.de",
+        "rule": "DOMAIN,analytics.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,181m2fscr.de",
+        "rule": "DOMAIN,analyticsengine.s3.amazonaws.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,184c4i95p.de",
+        "rule": "DOMAIN,api-adservices.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,18tlm4jee.de",
+        "rule": "DOMAIN,api.statsig.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,191920.bambonature.de",
+        "rule": "DOMAIN,app-measurement.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,19515bia.de",
+        "rule": "DOMAIN,auction.unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1991482557.rsc.cdn77.org",
+        "rule": "DOMAIN,beacons.gvt2.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1a8f9rq9c.de",
+        "rule": "DOMAIN,bingads.microsoft.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1aqi93ml4.de",
+        "rule": "DOMAIN,books-analytics-events.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1astrjasr.ru",
+        "rule": "DOMAIN,browser.events.data.msn.cn",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1b3tmfcbq.de",
+        "rule": "DOMAIN,browser.events.data.msn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1bm3n8sld.de",
+        "rule": "DOMAIN,business-api.tiktok.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1bva.sg.fr",
+        "rule": "DOMAIN,click.googleanalytics.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1cctcm1gq.de",
+        "rule": "DOMAIN,click.liftoff.io",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1ckbfk08k.de",
+        "rule": "DOMAIN,config.unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1cpbac.ru",
+        "rule": "DOMAIN,crashlyticsreports-pa.googleapis.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1dtdsln1j.de",
+        "rule": "DOMAIN,doubleclick-cn.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1ep2l1253.de",
+        "rule": "DOMAIN,edge.ads.twitch.tv",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1fd92n6t8.de",
+        "rule": "DOMAIN,events.reddit.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1g46ls536.de",
+        "rule": "DOMAIN,events.redditmedia.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1gbjadpsq.de",
+        "rule": "DOMAIN,firebaselogging-pa.googleapis.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1hkmr7jb0.de",
+        "rule": "DOMAIN,flurry.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1i8c0f11.de",
+        "rule": "DOMAIN,g-staic.ganjingworld.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1igare0jn.de",
+        "rule": "DOMAIN,g2.ganjing.world",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1itot7tm.de",
+        "rule": "DOMAIN,gemini.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1j771bhgi.de",
+        "rule": "DOMAIN,geo.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1jpbh5iht.de",
+        "rule": "DOMAIN,google-analytics.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1knhg4mmq.de",
+        "rule": "DOMAIN,googleads.g.doubleclick-cn.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1l-hit.mail.ru",
+        "rule": "DOMAIN,googleads.g.doubleclick.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1l-hit.vkplay.ru",
+        "rule": "DOMAIN,googleadservices-cn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1l-view.mail.ru",
+        "rule": "DOMAIN,googleadservices.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1l-view.my.games",
+        "rule": "DOMAIN,googletagservices-cn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1lbk62l5c.de",
+        "rule": "DOMAIN,heads-ak.spotify.com.edgesuite.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1lj11b2ii.de",
+        "rule": "DOMAIN,heads-fa.spotify.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1m72cfole.de",
+        "rule": "DOMAIN,iad.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1mrmsp0ki.de",
+        "rule": "DOMAIN,iadcontent.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1n1lyt93s.stoll-fenstertechnik.de",
+        "rule": "DOMAIN,iadctest.qwapi.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1nfltpsbk.de",
+        "rule": "DOMAIN,iadmoo.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1nqrqa.de",
+        "rule": "DOMAIN,iadsdk.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1ns1rosb.de",
+        "rule": "DOMAIN,impression-asia.liftoff.io",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1odi7j43c.de",
+        "rule": "DOMAIN,lh3.googleadsserving.cn",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1p3293dngsv.dodofacile.fr",
+        "rule": "DOMAIN,log-upload-os.hoyoverse.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1p3opxwwet.ru",
+        "rule": "DOMAIN,log.byteoversea.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1p8ln1dtr.de",
+        "rule": "DOMAIN,log.fc.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1percent.fr",
+        "rule": "DOMAIN,log.pinterest.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1pqfa71mc.de",
+        "rule": "DOMAIN,metrics.icloud.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1r4g65b63.de",
+        "rule": "DOMAIN,metrics.mzstatic.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1s1r7hr1k.de",
+        "rule": "DOMAIN,metrika.yandex.ru",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1sputnik.ru",
+        "rule": "DOMAIN,mobile.events.data.microsoft.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1sqfobn52.de",
+        "rule": "DOMAIN,ms4.applvn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1tds26q95.de",
+        "rule": "DOMAIN,nmetrics.samsung.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1traf.ru",
+        "rule": "DOMAIN,notes-analytics-events.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,1wincdn.b-cdn.net",
+        "rule": "DOMAIN,o-sdk.mediation.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2006mindfreaklike.blogspot.com",
+        "rule": "DOMAIN,offerwall.yandex.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,20l2ldrn2.de",
+        "rule": "DOMAIN,ogads-pa.clients6.google.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,20linutes.fr",
+        "rule": "DOMAIN,open.snssdk.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,20mlinutes.fr",
+        "rule": "DOMAIN,outlookads.live.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,218emo1t.de",
+        "rule": "DOMAIN,pagead2.googleadservices.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,21hn4b64m.de",
+        "rule": "DOMAIN,pagead2.googlesyndication.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2222.ro",
+        "rule": "DOMAIN,pica-a-display.diwodiwo.xyz",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,22blqkmkg.de",
+        "rule": "DOMAIN,pica-ad-api.diwodiwo.xyz",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,22lmsi1t5.de",
+        "rule": "DOMAIN,pixon.ads-pixiv.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,237online.fr",
+        "rule": "DOMAIN,proxy.advp.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,23hssicm9.de",
+        "rule": "DOMAIN,s.amazon-adsystem.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,244kecmb3.de",
+        "rule": "DOMAIN,samsung-com.112.2o7.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,247blinds.fr",
+        "rule": "DOMAIN,samsungads.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,247support.adtech.fr",
+        "rule": "DOMAIN,securemetrics.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24d.ir",
+        "rule": "DOMAIN,securepubads.g.doubleclick.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24hmoneygram.weebly.com",
+        "rule": "DOMAIN,smetrics.samsung.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24log.de",
+        "rule": "DOMAIN,static.ads-twitter.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24log.es",
+        "rule": "DOMAIN,stats.wp.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24log.it",
+        "rule": "DOMAIN,tnc3-aliec2.snssdk.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24log.ru",
+        "rule": "DOMAIN,tnc3-alisc1.snssdk.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24new.ru",
+        "rule": "DOMAIN,tnc3-bjlgy.snssdk.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24s1b0et1.de",
+        "rule": "DOMAIN,tpc.googlesyndication-cn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,24uur.werktijden.nl",
+        "rule": "DOMAIN,tpc.googlesyndication.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,250f0ma86.de",
+        "rule": "DOMAIN,udc.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,25obpfr.de",
+        "rule": "DOMAIN,udcm.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,25serve.yourporngod.com",
+        "rule": "DOMAIN,unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2639iqjkl.de",
+        "rule": "DOMAIN,watson.microsoft.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,26q4nn691.de",
+        "rule": "DOMAIN,watson.telemetry.microsoft.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,27igqr8b.de",
+        "rule": "DOMAIN,weather-analytics-events.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2819.linux2.testsider.dk",
+        "rule": "DOMAIN,webview.unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,28ee238dde8640af.hd-plus.de",
+        "rule": "DOMAIN,widgets.outbrain.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,291hkcido.de",
+        "rule": "DOMAIN,widgets.pinterest.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,29apfjmg2.de",
+        "rule": "DOMAIN,wildcard.moatads.com.edgekey.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,29s55bf2.de",
+        "rule": "DOMAIN-SUFFIX,ads.pubmatic.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2a2k3aom6.de",
+        "rule": "DOMAIN-SUFFIX,ads.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2a4snhmtm.de",
+        "rule": "DOMAIN-SUFFIX,adservice.google.co.uk",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2aa6f9qgrh9.acc.evservice.nl",
+        "rule": "DOMAIN-SUFFIX,adservice.google.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2aefgbf.de",
+        "rule": "DOMAIN-SUFFIX,amazon-adsystem.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2c4rrl8pe.de",
+        "rule": "DOMAIN-SUFFIX,analytics.yahoo.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2cjlj3c15.de",
+        "rule": "DOMAIN-SUFFIX,animezilla.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2d6g0ag5l.de",
+        "rule": "DOMAIN-SUFFIX,api-adservices.apple.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2fa.velpa.pl",
+        "rule": "DOMAIN-SUFFIX,app-analytics-services.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2fb8or7ai.de",
+        "rule": "DOMAIN-SUFFIX,app.adjust.net.in",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2fgrrc9t0.de",
+        "rule": "DOMAIN-SUFFIX,cdn.optimizely.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2fnptjci.de",
+        "rule": "DOMAIN-SUFFIX,cluster.xhamster.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2g2kaa598.de",
+        "rule": "DOMAIN-SUFFIX,cnzz.trafficmanager.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2gg6ebbhh.de",
+        "rule": "DOMAIN-SUFFIX,collector.xhamster.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2girls1cup.nl",
+        "rule": "DOMAIN-SUFFIX,doppiocdn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2girls1cup.ws",
+        "rule": "DOMAIN-SUFFIX,doppiocdn.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2gwzdkjrtb.ru",
+        "rule": "DOMAIN-SUFFIX,doubleclick.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2h6skj2da.de",
+        "rule": "DOMAIN-SUFFIX,dpm.demdex.net",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2hpb1i5th.de",
+        "rule": "DOMAIN-SUFFIX,evtubescms.phncdn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2i30i8h6i.de",
+        "rule": "DOMAIN-SUFFIX,galleryn2.vcmdiawe.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2i87bpcbf.de",
+        "rule": "DOMAIN-SUFFIX,galleryn3.vcmdiawe.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2imon4qar.de",
+        "rule": "DOMAIN-SUFFIX,gateway.unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2jmis11eq.de",
+        "rule": "DOMAIN-SUFFIX,google-analytics.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2jod3cl3j.de",
+        "rule": "DOMAIN-SUFFIX,googleadservices.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2k19.nl",
+        "rule": "DOMAIN-SUFFIX,googlesyndication.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2k6eh90gs.de",
+        "rule": "DOMAIN-SUFFIX,googletagmanager.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2kn40j226.de",
+        "rule": "DOMAIN-SUFFIX,googletagservices.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2lqcd8s9.de",
+        "rule": "DOMAIN-SUFFIX,hubt.pornhub.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2m3gdt0gc.de",
+        "rule": "DOMAIN-SUFFIX,img.strpst.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2m55gqleg.de",
+        "rule": "DOMAIN-SUFFIX,mc.yandex.ru",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2mdn-cn.net",
+        "rule": "DOMAIN-SUFFIX,ogads-pa.clients6.google.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2mdn.net",
+        "rule": "DOMAIN-SUFFIX,rlcdn.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2mg2ibr6b.de",
+        "rule": "DOMAIN-SUFFIX,scorecardresearch.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2mke5l187.de",
+        "rule": "DOMAIN-SUFFIX,static-cdn.strpst.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2mo3neop.de",
+        "rule": "DOMAIN-SUFFIX,static.cloudflareinsights.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2nn7r6bh1.de",
+        "rule": "DOMAIN-SUFFIX,swag.live",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2o7.net",
+        "rule": "DOMAIN-SUFFIX,taboola.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2om93s33n.de",
+        "rule": "DOMAIN-SUFFIX,unityads.unity3d.com",
         "reason": "covered_by_proxy"
       },
       {
         "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2p1kreiqg.de",
+        "rule": "DOMAIN-SUFFIX,vrmedia-nss.xhcdn.com",
         "reason": "covered_by_proxy"
       },
       {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2parale.ro",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2pc6q54ga.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2quality.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2rb5hh5t6.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2re6rpip2.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2rlgdkf7s.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2rmifan7n.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2roueselectrique.fr",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2s2enegt0.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2spdo6g9h.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2t4f7g9a.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2ta5l5rc0.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2tfg9bo2i.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2tlc698ma.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2tq7pgs0f.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2ts55ek00.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,2xclick.ru",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,3.sinecosine.nl",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,302kslgdl.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,303ag0nc7.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,307i6i7do.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30986g8ab.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30d5shnjq.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30hccor10.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30koqnlks.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30m4hpei1.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30p70ar8m.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30pk41r1i.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30se9p8a0.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,30tgh64jp.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,3120jpllh.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,314gqd3es.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,316feq0nc.de",
-        "reason": "covered_by_proxy"
-      },
-      {
-        "item": "advertising",
-        "rule": "DOMAIN-SUFFIX,317796hmh.de",
+        "item": "hijacking",
+        "rule": "DOMAIN,geo2.adobe.com",
         "reason": "covered_by_proxy"
       }
     ]
@@ -25096,7 +22313,7 @@
     "samples": []
   },
   "child_collapse": {
-    "moved_count": 396,
+    "moved_count": 393,
     "samples": [
       {
         "rule": "DOMAIN-SUFFIX,disney.my.sentry.io",
@@ -25771,18 +22988,6 @@
         "parent_rule": "DOMAIN-SUFFIX,icloud.com"
       },
       {
-        "rule": "DOMAIN-SUFFIX,mask-api.icloud.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "icloud"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
-      },
-      {
         "rule": "DOMAIN,swallow.apple.com",
         "from": {
           "category": "global",
@@ -25843,18 +23048,6 @@
         "parent_rule": "DOMAIN-SUFFIX,seed-sequoia.siri.apple.com"
       },
       {
-        "rule": "DOMAIN-SUFFIX,gateway.icloud.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "icloud"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
-      },
-      {
         "rule": "DOMAIN,seed-swallow.siri.apple.com",
         "from": {
           "category": "global",
@@ -25865,18 +23058,6 @@
           "item": "apple"
         },
         "parent_rule": "DOMAIN-SUFFIX,seed-swallow.siri.apple.com"
-      },
-      {
-        "rule": "DOMAIN-SUFFIX,mask.icloud.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "icloud"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
       },
       {
         "rule": "DOMAIN,probe.siri.apple.com",
@@ -27497,6 +24678,42 @@
           "item": "youtube"
         },
         "parent_rule": "DOMAIN-SUFFIX,googlevideo.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,r6---sn-i3beln7r.googlevideo.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "youtube"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googlevideo.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,r7---sn-ipoxu-umbd.googlevideo.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "youtube"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googlevideo.com"
+      },
+      {
+        "rule": "DOMAIN-SUFFIX,r9---sn-i3b7sn7d.googlevideo.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "streaming",
+          "item": "youtube"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,googlevideo.com"
       }
     ],
     "passes": 2
@@ -27519,16 +24736,16 @@
     "problem_count": 0,
     "problems": [],
     "counts": {
-      "ai": 85,
+      "ai": 86,
       "streaming": 1791,
       "social": 195,
       "developer": 149,
       "gaming": 596,
       "shopping": 452,
-      "service": 237,
-      "global": 51634,
-      "china": 120359,
-      "reject": 171664
+      "service": 189,
+      "global": 51674,
+      "china": 120602,
+      "reject": 2089
     }
   },
   "config_audit": [],
@@ -27547,7 +24764,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6191
+        "count": 4607
       },
       {
         "severity": "INFO",
@@ -27557,32 +24774,32 @@
       {
         "severity": "INFO",
         "reason": "reject_proxy_overlap_sanitized",
-        "count": 47285
+        "count": 167
       },
       {
         "severity": "INFO",
         "reason": "child_collapsed_to_parent_category",
-        "count": 396
+        "count": 393
       }
     ]
   },
   "global_quality": {
-    "exact_duplicate_occurrences": 1664,
+    "exact_duplicate_occurrences": 1427,
     "same_category_duplicate_rule_count": 87,
-    "cross_category_conflict_count": 1563,
-    "semantic_domain_redundancy_count": 6191,
+    "cross_category_conflict_count": 1327,
+    "semantic_domain_redundancy_count": 4607,
     "semantic_cidr_redundancy_count": 429,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
     "risky_keyword_count": 4,
     "compiled_output_problem_count": 0,
-    "reject_proxy_overlap_removed": 47285,
+    "reject_proxy_overlap_removed": 167,
     "child_policy_split_count": 0,
-    "child_collapsed_count": 396
+    "child_collapsed_count": 393
   },
   "direct_sanitization": {
-    "input_rules": 120673,
-    "output_rules": 111372,
+    "input_rules": 120680,
+    "output_rules": 111379,
     "removed": {
       "non_domain": 8086,
       "foreign_tld": 848,
@@ -27591,7 +24808,7 @@
       "invalid": 44
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 52619,
+    "proxy_domain_evidence_rules": 52588,
     "foreign_tld_count": 817
   }
 }

@@ -50,6 +50,12 @@
       "source": "rules/atomic/ai/meta.list"
     },
     {
+      "name": "gr-ai-perplexity",
+      "domain": "geosite:gr-ai-perplexity",
+      "ip": null,
+      "source": "rules/atomic/ai/perplexity.list"
+    },
+    {
       "name": "gr-tiktok",
       "domain": "geosite:gr-tiktok",
       "ip": null,
