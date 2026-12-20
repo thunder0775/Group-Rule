@@ -72,6 +72,7 @@ RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/copilot.list,🧠 AI,force-remote-dns
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/xai.list,🧠 AI,force-remote-dns
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/meta.list,🧠 AI,force-remote-dns
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/atomic/ai/perplexity.list,🧠 AI,force-remote-dns
 
 # 05. TikTok：独立专用网络，必须先于 social.list 命中。
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/compiled/tiktok.list,🧠 AI,force-remote-dns
