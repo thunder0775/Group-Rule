@@ -44,6 +44,12 @@
       "source": "rules/atomic/ai/xai.list"
     },
     {
+      "name": "gr-ai-meta",
+      "domain": "geosite:gr-ai-meta",
+      "ip": null,
+      "source": "rules/atomic/ai/meta.list"
+    },
+    {
       "name": "gr-tiktok",
       "domain": "geosite:gr-tiktok",
       "ip": null,

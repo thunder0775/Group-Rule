@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T14:56:43+00:00",
+  "generated_at": "2026-12-20T18:52:37+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
-      "rule_count": 36,
+      "rule_count": 32,
       "previous_count": 36,
-      "healthy_sources": 2,
+      "healthy_sources": 1,
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list",
@@ -22,24 +22,6 @@
           "final_url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 34,
-          "status": "ok",
-          "redirect_host_changed": false
-        },
-        {
-          "url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/js/ai.list",
-          "mode": "rules",
-          "policy_filter": null,
-          "min_rules": 1,
-          "previous_source_rules": 8,
-          "considered_lines": 8,
-          "malformed_lines": 0,
-          "invalid_ratio": 0.0,
-          "status_code": 200,
-          "bytes": 270,
-          "sha256": "8313c239d93fe6b253861e324c7f2cdaabdd052e3495525dffc442cc341bb445",
-          "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/js/ai.list",
-          "content_type": "text/plain; charset=utf-8",
-          "rules": 8,
           "status": "ok",
           "redirect_host_changed": false
         }
@@ -127,6 +109,13 @@
       "state": "updated",
       "rule_count": 2,
       "previous_count": 2,
+      "healthy_sources": 0,
+      "sources": []
+    },
+    "ai/meta": {
+      "state": "updated",
+      "rule_count": 4,
+      "previous_count": 0,
       "healthy_sources": 0,
       "sources": []
     },
@@ -870,7 +859,7 @@
     },
     "service/microsoft": {
       "state": "updated",
-      "rule_count": 802,
+      "rule_count": 805,
       "previous_count": 802,
       "healthy_sources": 1,
       "sources": [
@@ -1026,7 +1015,7 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 50843,
+      "rule_count": 50838,
       "previous_count": 50843,
       "healthy_sources": 3,
       "sources": [
@@ -1077,7 +1066,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363049,
-          "sha256": "c85d1a238fb8c45c81a67ec7addbc76eafba26850314c2fdab82246b34eb7c90",
+          "sha256": "e7a651ede78a46814910bc49ff98f85280aa552bdcb3050658f92e8dee2c2b5c",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47526,
@@ -1268,14 +1257,14 @@
     }
   },
   "compiled_counts": {
-    "ai": 84,
+    "ai": 85,
     "streaming": 1799,
     "social": 759,
     "developer": 149,
     "gaming": 723,
     "shopping": 453,
-    "service": 1916,
-    "global": 49710,
+    "service": 1919,
+    "global": 49705,
     "china": 120216,
     "reject": 171487
   },
@@ -9128,16 +9117,6 @@
       [
         "ai",
         "copilot"
-      ],
-      [
-        "ai",
-        "openai"
-      ]
-    ],
-    "DOMAIN-SUFFIX,bard.google.com": [
-      [
-        "ai",
-        "gemini"
       ],
       [
         "ai",
@@ -23589,7 +23568,7 @@
       "type_counts": {
         "DOMAIN": 5,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 28,
+        "DOMAIN-SUFFIX": 24,
         "IP-CIDR": 2
       },
       "invalid_domains": [],
@@ -23629,6 +23608,14 @@
     "ai/xai": {
       "type_counts": {
         "DOMAIN-SUFFIX": 2
+      },
+      "invalid_domains": [],
+      "invalid_cidrs": [],
+      "risky_keywords": []
+    },
+    "ai/meta": {
+      "type_counts": {
+        "DOMAIN-SUFFIX": 4
       },
       "invalid_domains": [],
       "invalid_cidrs": [],
@@ -23903,7 +23890,7 @@
       "type_counts": {
         "DOMAIN": 36,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 762,
+        "DOMAIN-SUFFIX": 765,
         "USER-AGENT": 3
       },
       "invalid_domains": [],
@@ -23959,7 +23946,7 @@
       "type_counts": {
         "DOMAIN": 1983,
         "DOMAIN-KEYWORD": 39,
-        "DOMAIN-SUFFIX": 48661,
+        "DOMAIN-SUFFIX": 48656,
         "IP-CIDR": 13,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -24016,7 +24003,7 @@
     }
   },
   "semantic_domain_audit": {
-    "count": 6088,
+    "count": 6086,
     "samples": [
       {
         "type": "exact_domain_covered",
@@ -32091,14 +32078,14 @@
     "problem_count": 0,
     "problems": [],
     "counts": {
-      "ai": 84,
+      "ai": 85,
       "streaming": 1799,
       "social": 759,
       "developer": 149,
       "gaming": 723,
       "shopping": 453,
-      "service": 1916,
-      "global": 49710,
+      "service": 1919,
+      "global": 49705,
       "china": 120216,
       "reject": 171487
     }
@@ -32125,7 +32112,7 @@
       {
         "severity": "INFO",
         "reason": "semantic_domain_redundancy",
-        "count": 6088
+        "count": 6086
       },
       {
         "severity": "INFO",
@@ -32145,10 +32132,10 @@
     ]
   },
   "global_quality": {
-    "exact_duplicate_occurrences": 2197,
-    "same_category_duplicate_rule_count": 144,
+    "exact_duplicate_occurrences": 2196,
+    "same_category_duplicate_rule_count": 143,
     "cross_category_conflict_count": 1893,
-    "semantic_domain_redundancy_count": 6088,
+    "semantic_domain_redundancy_count": 6086,
     "semantic_cidr_redundancy_count": 457,
     "invalid_domain_count": 0,
     "invalid_cidr_count": 0,
@@ -32169,7 +32156,7 @@
       "invalid": 42
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 52899,
+    "proxy_domain_evidence_rules": 52898,
     "foreign_tld_count": 817
   }
 }
