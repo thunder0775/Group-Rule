@@ -11,11 +11,12 @@
   },
   "sources": {
     "ai": {
-      "openai": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list"}, {"url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/js/ai.list"}],
+      "openai": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list"}],
       "anthropic": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Claude/Claude.list"}],
       "gemini": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Gemini/Gemini.list"}],
       "copilot": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Copilot/Copilot.list"}],
-      "xai": []
+      "xai": [],
+      "meta": []
     },
     "streaming": {
       "youtube": [{"url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list"}],
@@ -88,6 +89,7 @@
   },
   "custom": {
     "ai/xai.list": ["DOMAIN-SUFFIX,x.ai", "DOMAIN-SUFFIX,grok.com"],
+    "ai/meta.list": ["DOMAIN-SUFFIX,muse.ai", "DOMAIN-SUFFIX,meta.ai", "DOMAIN-SUFFIX,metaaiusercontent.com", "DOMAIN-SUFFIX,metaaivm.com"],
     "streaming/max.list": ["DOMAIN-SUFFIX,discomax.com", "DOMAIN-SUFFIX,max.com", "DOMAIN-SUFFIX,h264.io"]
   },
   "policy": {
