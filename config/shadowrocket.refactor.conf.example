@@ -1,0 +1,19 @@
+# Group-Rule refactor 小火箭模板（五组，多人共用）
+# 节点备注含：住宅 / 电信 / 移动 / 联通 时自动分组；本地运营商靠 SSID 策略或入口域名分线路对应
+[Proxy Group]
+🧠 AI住宅 = url-test,interval=600,timeout=2,url=https://chat.openai.com/cdn-cgi/trace,policy-regex-filter=住宅
+⚡ 优选-电信 = url-test,interval=600,timeout=1,policy-regex-filter=电信
+⚡ 优选-移动 = url-test,interval=600,timeout=1,policy-regex-filter=移动
+⚡ 优选-联通 = url-test,interval=600,timeout=1,policy-regex-filter=联通
+⚡ 通用优选 = fallback,⚡ 优选-电信,⚡ 优选-移动,⚡ 优选-联通
+# SSID 示例：家里WiFi名=电信宽带时自动用电信组（按实际SSID改）
+# [SSID Setting]
+# 家里WiFi名 = ⚡ 优选-电信
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/thunder0775/Group-Rule/refactor/rules/refactor/reject.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/thunder0775/Group-Rule/refactor/rules/refactor/china.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/thunder0775/Group-Rule/refactor/rules/refactor/ai.list,🧠 AI住宅,force-remote-dns
+RULE-SET,https://raw.githubusercontent.com/thunder0775/Group-Rule/refactor/rules/refactor/tiktok.list,🧠 AI住宅,force-remote-dns
+RULE-SET,https://raw.githubusercontent.com/thunder0775/Group-Rule/refactor/rules/refactor/proxy.list,⚡ 通用优选,force-remote-dns
+GEOIP,CN,DIRECT
+FINAL,⚡ 通用优选
