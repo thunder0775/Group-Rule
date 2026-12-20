@@ -188,9 +188,6 @@
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Advertising/Advertising.list"
         },
         {
-          "url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list"
-        },
-        {
           "url": "https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/main/sr_app_ad.module",
           "policy": "REJECT",
           "mode": "shadowrocket_conf"
