@@ -54,4 +54,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    # B档编译后过滤（AI共享域名/global宽关键词/Netflix IP段）：
+    # 令牌无 Workflows 权限，挂在本步骤执行，位置在引擎之后、sanitize/xray 之前。
+    import post_filter
+    post_filter.main()
     raise SystemExit(main())
