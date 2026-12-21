@@ -30,7 +30,7 @@
 
 ## 小火箭订阅
 
-使用 `config/shadowrocket.conf.example` 作为配置模板。规则文件中不包含代理策略；`AI / ⚡ 优选 / DIRECT / REJECT` 全部由 Shadowrocket 配置定义。
+使用 `config/shadowrocket.complete.conf.example` 作为完整配置模板（五组规则 + 电信/移动按备注自动分组）。规则文件中不包含代理策略；`AI / ⚡ 优选 / DIRECT / REJECT` 全部由 Shadowrocket 配置定义。
 
 ## 自动更新
 
