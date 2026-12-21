@@ -127,6 +127,11 @@ def main():
         if extra:
             groups[group] += parse_rules(extra, f"groups.json:{group}.extra_rules")
             report[f"{group}_extra_rules"] = len(extra)
+        remove = set(parse_rules(gcfg.get("remove_rules", []), f"groups.json:{group}.remove_rules"))
+        if remove:
+            before = len(groups[group])
+            groups[group] = [r for r in groups[group] if r not in remove]
+            report[f"{group}_removed_rules"] = before - len(groups[group])
 
     groups["ai"], report["ai_removed_by_exclude"] = apply_ai_filters(groups["ai"], cfg)
 
