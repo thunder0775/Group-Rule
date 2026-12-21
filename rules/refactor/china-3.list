@@ -1,5 +1,4 @@
 # Group-Rule refactor: china part 3/3
-DOMAIN-SUFFIX,qiangumeitan.com
 DOMAIN-SUFFIX,qiangungun.com
 DOMAIN-SUFFIX,qianguyihao.com
 DOMAIN-SUFFIX,qiangyingjituan.com
@@ -14533,8 +14532,6 @@ DOMAIN-SUFFIX,tiger-info.com
 DOMAIN-SUFFIX,tiger-motion.com
 DOMAIN-SUFFIX,tiger2doudou.com
 DOMAIN-SUFFIX,tigerbbs.com
-DOMAIN-SUFFIX,tigerbrokers.com
-DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,tigerdns.com
 DOMAIN-SUFFIX,tigeresop.com
 DOMAIN-SUFFIX,tigerfintech.com
