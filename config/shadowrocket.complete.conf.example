@@ -4,7 +4,7 @@
 # ===== 运营商自动分配怎么实现 =====
 # 1. 节点备注里带「电信」或「移动」字样（订阅节点命名时标注）。
 # 2. 📡 电信 / 📱 移动 组用 policy-regex-filter=电信 / 移动 自动筛出对应备注的节点，
-#    电信/移动/多网每 300 秒用 Google 204 测整条链路延迟（tolerance=50 防频繁切换）；AI 组保留 ChatGPT trace 测 CF 入口。
+#    电信/移动/多网每 600 秒用 Google 204 测整条链路延迟（tolerance=100 防频繁切换断连）；AI 组保留 ChatGPT trace 测 CF 入口。
 # 3. ⚡ 多网 组正则排除住宅/Grok，收全部优选节点兜底；🧠 AI 组只收备注含住宅/Grok专用。
 # 4. 🚀 策略选择 里手动选当前用电信/移动/多网。客户端无法感知本地运营商，
 #    换网络（WiFi 电信 <-> 手机流量移动）需手动切组，或用小火箭 SSID 策略按 WiFi 名自动切。
@@ -19,7 +19,7 @@ tun-excluded-routes = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 17
 exclude-simple-hostnames = true
 
 # 代理域名：隧道里解析，本机查询用。真正拨号由节点只查 A。这里不要改成直连 DNS
-dns-server = https://8.8.8.8/dns-query#proxy&no-h3
+dns-server = https://1.1.1.1/dns-query#proxy&no-h3,https://8.8.8.8/dns-query#proxy&no-h3
 # 直连：阿里 + DNSPod，两家运营商都能通。不要用 853，也不要 h3
 direct-dns-server = 223.5.5.5,119.29.29.29
 # 备用只留代理 DoH，失败也不要落到阿里或系统 DNS
@@ -69,9 +69,9 @@ update-url = https://gist.githubusercontent.com/thunder0775/97e6e77af9d3253d4a21
 [Proxy Group]
 # 普通代理分类全部使用 🚀 策略选择；⚡ 多网 作为其内部自动节点池。
 🚀 策略选择 = select,PROXY,⚡ 多网,📱 移动,📡  电信,🧠 AI,policy-select-name=⚡ 多网
-⚡ 多网 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=50,interval=300
-📡  电信 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=电信,timeout=5,tolerance=50,interval=300
-📱 移动 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=移动,timeout=5,tolerance=50,interval=300
+⚡ 多网 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=100,interval=600
+📡  电信 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=电信,timeout=5,tolerance=100,interval=600
+📱 移动 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=移动,timeout=5,tolerance=100,interval=600
 🧠 AI = url-test,优选,use=true,interval=600,timeout=5,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=Grok专用|住宅
 
 [Rule]
