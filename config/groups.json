@@ -386,7 +386,20 @@
         "DOMAIN-SUFFIX,hulu.com",
         "DOMAIN-SUFFIX,max.com",
         "DOMAIN-SUFFIX,paramountplus.com",
-        "DOMAIN-SUFFIX,peacocktv.com"
+        "DOMAIN-SUFFIX,peacocktv.com",
+        "DOMAIN-SUFFIX,binanceapi.com",
+        "DOMAIN-SUFFIX,binance.cloud",
+        "DOMAIN-SUFFIX,binancecnt.com",
+        "DOMAIN-SUFFIX,okex.com",
+        "DOMAIN-SUFFIX,okexcn.com",
+        "DOMAIN-SUFFIX,bybit-global.com",
+        "DOMAIN-SUFFIX,bybitglobal.com",
+        "DOMAIN-SUFFIX,bybit.cloud",
+        "DOMAIN-SUFFIX,bybit.eu",
+        "DOMAIN-SUFFIX,bitgetimg.com",
+        "DOMAIN-SUFFIX,huobi.pro",
+        "DOMAIN-SUFFIX,kucoin.plus",
+        "DOMAIN-SUFFIX,transferwise.com"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
