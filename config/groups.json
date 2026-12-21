@@ -44,7 +44,8 @@
       "xray_tag": "gr-china",
       "min_count": 100000,
       "sources_note": [
-        "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)"
+        "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)",
+        "extra_rules 通用.cn直连(DOMAIN-SUFFIX,cn,reject优先仍拦广告.cn)+国内.com漏网 beike/xianyu/hema/pdd/jdlogistics"
       ],
       "extra_rules": [
         "DOMAIN-SUFFIX,gov.cn",
@@ -60,7 +61,14 @@
         "DOMAIN-SUFFIX,qualcomm.com.cn",
         "DOMAIN-SUFFIX,intel.cn",
         "DOMAIN-SUFFIX,amd.com.cn",
-        "DOMAIN-SUFFIX,nvidia.cn"
+        "DOMAIN-SUFFIX,nvidia.cn",
+        "DOMAIN-SUFFIX,cn",
+        "DOMAIN-SUFFIX,beike.com",
+        "DOMAIN-SUFFIX,xianyu.com",
+        "DOMAIN-SUFFIX,hema.com",
+        "DOMAIN-SUFFIX,pdd.com",
+        "DOMAIN-SUFFIX,jdlogistics.com",
+        "DOMAIN-SUFFIX,dingdong.com.cn"
       ]
     },
     "ai": {
