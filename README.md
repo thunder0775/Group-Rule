@@ -68,12 +68,12 @@ GitHub Actions 每天自动更新，也支持手动 `workflow_dispatch`。配置
 
 GitHub Actions 下载并校验 XTLS/Xray-rules-dat 提供的标准基础数据，然后追加 Group-Rule 自定义分类。不会用精简自定义数据覆盖 Xray 原有分类，原有 geosite:cn、private、广告分类及基础 GeoIP 分类继续保留。
 
-新增域名分类：
-- geosite:gr-reject
+新增域名分类（五组）：
+- geosite:gr-reject（另有 geoip:gr-reject）
 - geosite:gr-china
-- geosite:gr-ai-openai、geosite:gr-ai-anthropic、geosite:gr-ai-gemini、geosite:gr-ai-copilot、geosite:gr-ai-xai、geosite:gr-ai-meta、geosite:gr-ai-perplexity
+- geosite:gr-ai（另有 geoip:gr-ai）
 - geosite:gr-tiktok
-- geosite:gr-streaming、geosite:gr-gaming、geosite:gr-developer、geosite:gr-social、geosite:gr-shopping、geosite:gr-service、geosite:gr-global
+- geosite:gr-proxy（另有 geoip:gr-proxy）
 
 包含 IP-CIDR 的分类另外提供同名 geoip:gr-* 标签；没有 IP 段的分类不生成空 GeoIP 分类。
 
@@ -83,11 +83,11 @@ GitHub Actions 下载并校验 XTLS/Xray-rules-dat 提供的标准基础数据�
 
     {
       "ConstItem": {
-        "GeoSourceUrl": "https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/xray/{0}.dat"
+        "GeoSourceUrl": "https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/xray/{0}.dat"
       }
     }
 
-{0} 是 v2rayN 下载器的格式占位符，运行时会分别请求 geosite.dat 和 geoip.dat，保存到 Xray 资源目录（v2rayN Windows 目录下的 bin）。保留 GuiItem.AutoUpdateInterval 大于 0，v2rayN 会按该小时数自动更新 Geo 文件；你的原始 GUI 配置当前为 10 小时。首次切换数据源后，可在 v2rayN 更新界面手动执行一次 Geo 文件更新。
+上面用镜像地址，国内直连 raw.githubusercontent.com 经常失败导致 Geo 更新不生效、核心因缺 gr- 标签启动失败；镜像不可用时可换回 https://raw.githubusercontent.com/thunder0775/Group-Rule/main/rules/xray/{0}.dat。{0} 是 v2rayN 下载器的格式占位符，运行时会分别请求 geosite.dat 和 geoip.dat，保存到 Xray 资源目录（v2rayN Windows 目录下的 bin）。保留 GuiItem.AutoUpdateInterval 大于 0，v2rayN 会按该小时数自动更新 Geo 文件；你的原始 GUI 配置当前为 10 小时。首次切换数据源后，可在 v2rayN 更新界面手动执行一次 Geo 文件更新。
 
 Xray 节点核心保持 Xray，不要切换到 sing-box。v2rayN 7.25.6 的 UpdateService.GetGeoFilesRequest 会使用 ConstItem.GeoSourceUrl 下载这两个固定文件名；TaskManager.UpdateTaskRunGeo 按 GuiItem.AutoUpdateInterval 触发更新。
 
