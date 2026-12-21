@@ -455,11 +455,35 @@ def build_groups():
         for source in cfg.get("remote_sources", []):
             data = fetch(source["url"], source.get("timeout_seconds", 60),
                          source.get("max_bytes", 33554432))
-            # groups.json 远程大源按旧引擎口径原文保留（含域名大小写）
-            rules = [line.strip() for line in
-                     data.decode("utf-8-sig", "replace").splitlines()
-                     if line.strip() and not line.lstrip().startswith("#")
-                     and line.strip().split(",", 1)[0].upper() in RULE_TYPES]
+            if source.get("format") == "adguard":
+                # AdGuard DNS filter 格式：||域名^ 拦截、@@||域名^ 例外放行。
+                # 只收严格域名/IP 行，通配符/正则/$badfilter 跳过；例外域名
+                # 从本组精确摘除同名规则（AdGuard 官方白名单，防误杀）。
+                rules, exceptions = [], set()
+                for line in data.decode("utf-8-sig", "replace").splitlines():
+                    line = line.strip()
+                    m = re.match(r"^(@@)?\|\|([a-z0-9.-]+)\^(\$important)?$", line)
+                    if not m:
+                        continue
+                    domain = m.group(2).strip(".")
+                    if not domain or "." not in domain:
+                        continue
+                    if m.group(1):
+                        exceptions.add(domain)
+                    elif re.fullmatch(r"(\d{1,3}\.){3}\d{1,3}", domain):
+                        rules.append(f"IP-CIDR,{domain}/32")
+                    else:
+                        rules.append(f"DOMAIN-SUFFIX,{domain}")
+                for domain in exceptions:
+                    groups[group].discard(f"DOMAIN-SUFFIX,{domain}")
+                    groups[group].discard(f"DOMAIN,{domain}")
+                report.setdefault("adguard_exceptions", {})[group] = len(exceptions)
+            else:
+                # groups.json 远程大源按旧引擎口径原文保留（含域名大小写）
+                rules = [line.strip() for line in
+                         data.decode("utf-8-sig", "replace").splitlines()
+                         if line.strip() and not line.lstrip().startswith("#")
+                         and line.strip().split(",", 1)[0].upper() in RULE_TYPES]
             if len(set(rules)) < source.get("min_rules", 1):
                 raise EngineError(
                     f"远程源 {source.get('name', source['url'])} 条数低于 min_rules")
