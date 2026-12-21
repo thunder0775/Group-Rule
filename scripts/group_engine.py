@@ -475,8 +475,22 @@ def build_groups():
 
     seen, final = set(), {}
     for group in gcfg["priority"]:
-        final[group] = sorted(groups[group] - seen)
-        seen.update(final[group])
+        # 性能优化：IP 类规则加 no-resolve，域名请求不再为匹配 IP-CIDR
+        # 触发本地 DNS 预解析（此前 reject 在最前，492 条 IP-CIDR 无
+        # no-resolve，每个新域名都要先经代理 DoH 解析，整体变慢）；
+        # IP 直连请求仍可命中。URL-REGEX/USER-AGENT 无 MITM 时基本
+        # 不生效且逐连接正则匹配开销大，proxy 组内与 FINAL 同策略
+        # 更是纯开销，直接丢弃。Xray 编译本就忽略这两类。
+        cleaned = set()
+        for rule in groups[group] - seen:
+            kind = rule.split(",", 1)[0].strip().upper()
+            if kind in ("URL-REGEX", "USER-AGENT"):
+                continue
+            if kind in ("IP-CIDR", "IP-CIDR6") and not rule.rstrip().endswith("no-resolve"):
+                rule = rule.rstrip() + ",no-resolve"
+            cleaned.add(rule)
+        final[group] = sorted(cleaned)
+        seen.update(groups[group])
     for group in gcfg["priority"]:
         min_count = gcfg["groups"][group].get("min_count", DEFAULT_MIN_COUNT.get(group, 1))
         if len(final[group]) < min_count:
