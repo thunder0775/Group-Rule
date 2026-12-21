@@ -12,7 +12,14 @@ Qwen/DeepSeek/Kimi 不进 AI。auth0.com 全域不进住宅，只留厂商子域
 
 v2rayN 路由示例（顺序）：geosite:gr-reject→block，geosite:gr-china→direct，geosite:gr-ai→住宅，geosite:gr-tiktok→住宅，geosite:gr-proxy→优选，geoip:cn→direct，final→优选。域名与IP规则分开建（Xray AND语义）。
 
-运营商对应：小火箭按备注正则分电信/移动组 url-test（用户确认无联通用户，不设联通组） + SSID 示例；彻底自动靠入口域名分线路解析（规则层不动）。v2rayN 无备注自动分组，靠订阅分组/手动选。
+运营商自动分配（完整配置 config/shadowrocket.complete.conf.example）：
+- 节点备注标注运营商名（含「电信」或「移动」）；📡 电信 / 📱 移动 组以 policy-regex-filter=电信 / 移动 自动筛选对应节点，url-test 每 600 秒测速自动选最快（tolerance=100）。
+- ⚡ 多网组正则排除住宅/Grok，收全部优选兜底；🧠 AI 组只收备注含「住宅」或「Grok专用」的节点，住宅节点备注必须带「住宅」。
+- 🚀 策略选择里手动选电信/移动/多网。客户端无法感知本地运营商：换网络需手动切组，或用小火箭 SSID 策略按 WiFi 名自动切换（家里 WiFi 电信、手机流量移动的场景）。
+- 用户确认无联通用户，不设联通组。彻底自动靠入口域名分线路解析（规则层不动）。v2rayN 无备注自动分组，靠订阅分组/手动选。
+- 完整配置以 gist 实际配置为基准：General 全保留、五组 RULE-SET update-interval=86400、个人例外、STUN/IPv6/GEOIP/FINAL、Host、URL Rewrite；[Proxy] 为订阅占位说明，订阅名默认「优选」，不同名需改各组引用。
+
+残留清理（2026-12-21）：删除已从 sources.json 移除、无任何 workflow/模板/docs 引用的 atomic 残留 9 个（gaming/epic、nintendo、sony、steam，service/baidu、bilibili、douyin、xiaohongshu、zhihu）与旧模板 config/shadowrocket.conf.example。rules/compiled 是 group_engine 基线、rules/atomic 其余文件是旧引擎输入、scripts/post_filter.py 被 split_tiktok 导入，均在用不删；待 group_engine 改为直抓上游后再清。
 
 切换步骤：1) 5-6人手动更新小火箭配置（换 refactor 模板五组 RULE-SET，main 路径）2) v2rayN 2-3人更新路由标签为 gr-reject/gr-china/gr-ai/gr-tiktok/gr-proxy（旧 gr-ai-* 等标签已消失；china/tiktok 无 geoip，只建 geosite）3) 实测 muse.ai/perplexity 出口住宅、广告、国内直连。
 
