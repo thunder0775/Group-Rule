@@ -1,4 +1,7 @@
 # Group-Rule refactor: reject part 2/5
+DOMAIN-SUFFIX,data.batch-ajocampaign-outboundcan2.test.ajo.adobe.com
+DOMAIN-SUFFIX,data.batch-ajocampaignorchestrationche2.test.ajo.adobe.com
+DOMAIN-SUFFIX,data.batch-ajocampaignorchestrationgbr9.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ajocampaignorchestrationind2.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ajocampaignoutbound.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-caixa.test.ajo.adobe.com
@@ -43828,9 +43831,3 @@ DOMAIN-SUFFIX,kdrvs.online
 DOMAIN-SUFFIX,kdrwbvnzyvnwi.site
 DOMAIN-SUFFIX,kdrxsyazaisva.site
 DOMAIN-SUFFIX,kdscdswkfbtpw.space
-DOMAIN-SUFFIX,kdsf11.com
-DOMAIN-SUFFIX,kdsk32lfa.xyz
-DOMAIN-SUFFIX,kdsljbhvivlpt.online
-DOMAIN-SUFFIX,kdsvscnffrtau.online
-DOMAIN-SUFFIX,kdtbpt.brogsitter.de
-DOMAIN-SUFFIX,kdtphnanqpvso.space

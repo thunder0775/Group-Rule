@@ -3,7 +3,7 @@
     "shadowrocket": "rules/refactor/reject.list",
     "xray": "geosite:gr-reject",
     "policy": "REJECT",
-    "count": 219174,
+    "count": 219160,
     "shadowrocket_parts": [
       "rules/refactor/reject-1.list",
       "rules/refactor/reject-2.list",
@@ -33,12 +33,12 @@
     "shadowrocket": "rules/refactor/tiktok.list",
     "xray": "geosite:gr-tiktok",
     "policy": "住宅",
-    "count": 35
+    "count": 34
   },
   "proxy": {
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53363
+    "count": 53177
   }
 }
