@@ -462,7 +462,7 @@ def build_groups():
                 rules, exceptions = [], set()
                 for line in data.decode("utf-8-sig", "replace").splitlines():
                     line = line.strip()
-                    m = re.match(r"^(@@)?\|\|([a-z0-9.-]+)\^(\$important)?$", line)
+                    m = re.match(r"^(@@)?\|\|([a-z0-9.-]+)\^(\$important|\|)?$", line)
                     if not m:
                         continue
                     domain = m.group(2).strip(".")
@@ -477,6 +477,8 @@ def build_groups():
                 for domain in exceptions:
                     groups[group].discard(f"DOMAIN-SUFFIX,{domain}")
                     groups[group].discard(f"DOMAIN,{domain}")
+                rules = [r for r in rules
+                         if r.split(",", 1)[1] not in exceptions]
                 report.setdefault("adguard_exceptions", {})[group] = len(exceptions)
             else:
                 # groups.json 远程大源按旧引擎口径原文保留（含域名大小写）
