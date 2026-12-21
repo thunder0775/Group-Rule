@@ -30,6 +30,13 @@
           "timeout_seconds": 60,
           "max_bytes": 33554432
         }
+      ],
+      "extra_rules": [
+        "DOMAIN-SUFFIX,connect.facebook.net"
+      ],
+      "remove_rules": [
+        "IP-CIDR,0.0.0.0/24",
+        "IP-CIDR,10.72.25.0/24"
       ]
     },
     "china": {
@@ -38,15 +45,27 @@
       "min_count": 100000,
       "sources_note": [
         "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)"
+      ],
+      "extra_rules": [
+        "DOMAIN-SUFFIX,gov.cn",
+        "DOMAIN-SUFFIX,edu.cn",
+        "DOMAIN-SUFFIX,azure.cn",
+        "DOMAIN-SUFFIX,live.cn",
+        "DOMAIN-SUFFIX,office.com.cn",
+        "DOMAIN-SUFFIX,icbc.com.cn",
+        "DOMAIN-SUFFIX,apple.com.cn",
+        "DOMAIN-SUFFIX,moonshot.cn",
+        "DOMAIN-SUFFIX,microsoft.com.cn"
       ]
     },
     "ai": {
       "policy": "住宅",
       "xray_tag": "gr-ai",
-      "min_count": 70,
+      "min_count": 60,
       "sources_note": [
         "compiled/ai (blackmatrix7 OpenAI/Claude/Gemini/Copilot + custom xai/meta/perplexity)",
-        "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号"
+        "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号",
+        "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio"
       ],
       "extra_rules": [
         "DOMAIN,account.microsoft.com",
@@ -62,7 +81,37 @@
         "DOMAIN-SUFFIX,paypalobjects.com",
         "DOMAIN-SUFFIX,stripe.com",
         "DOMAIN-SUFFIX,stripeassets.com",
-        "DOMAIN-SUFFIX,stripecdn.com"
+        "DOMAIN-SUFFIX,stripecdn.com",
+        "DOMAIN,aistudio.google.com",
+        "DOMAIN-SUFFIX,sora.com",
+        "DOMAIN-SUFFIX,copilot.com",
+        "DOMAIN-SUFFIX,poe.com",
+        "DOMAIN-SUFFIX,midjourney.com",
+        "DOMAIN-SUFFIX,huggingface.co",
+        "DOMAIN-SUFFIX,character.ai",
+        "DOMAIN-SUFFIX,replicate.com",
+        "DOMAIN-SUFFIX,marscode.com",
+        "DOMAIN-SUFFIX,trae.ai"
+      ],
+      "remove_rules": [
+        "DOMAIN-KEYWORD,openai",
+        "DOMAIN,www.bing.com",
+        "DOMAIN,r.bing.com",
+        "DOMAIN,api.msn.com",
+        "DOMAIN,assets.msn.com",
+        "DOMAIN,in.appcenter.ms",
+        "DOMAIN,self.events.data.microsoft.com",
+        "DOMAIN,location.microsoft.com",
+        "DOMAIN,odc.officeapps.live.com",
+        "DOMAIN,api.statsig.com",
+        "DOMAIN-SUFFIX,ai.com",
+        "DOMAIN,gateway.bingviz.microsoft.net",
+        "DOMAIN,gateway.bingviz.microsoftapp.net",
+        "DOMAIN,services.bingapis.com",
+        "DOMAIN,sydney.bing.com",
+        "DOMAIN-SUFFIX,edgeservices.bing.com",
+        "DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io",
+        "DOMAIN-SUFFIX,api.microsoftapp.net"
       ]
     },
     "tiktok": {
@@ -71,6 +120,15 @@
       "min_count": 30,
       "sources_note": [
         "compiled/tiktok (blackmatrix7 TikTok)"
+      ],
+      "remove_rules": [
+        "DOMAIN-SUFFIX,capcut.com",
+        "DOMAIN-SUFFIX,capcutapi.com",
+        "DOMAIN-SUFFIX,capcutapi.us",
+        "DOMAIN-SUFFIX,capcutstatic.com",
+        "DOMAIN-SUFFIX,marscode.com",
+        "DOMAIN-SUFFIX,trae.ai",
+        "DOMAIN,trae-api-sg.mchost.guru"
       ]
     },
     "proxy": {
@@ -79,6 +137,43 @@
       "min_count": 50000,
       "sources_note": [
         "compiled/global+social+gaming+shopping+developer+service+streaming 合并"
+      ],
+      "extra_rules": [
+        "DOMAIN-SUFFIX,capcut.com",
+        "DOMAIN-SUFFIX,capcutapi.com",
+        "DOMAIN-SUFFIX,capcutstatic.com",
+        "DOMAIN-SUFFIX,bing.com",
+        "DOMAIN-SUFFIX,msn.com"
+      ],
+      "remove_rules": [
+        "DOMAIN-KEYWORD,1drv",
+        "DOMAIN-KEYWORD,anthropic",
+        "DOMAIN-KEYWORD,appledaily",
+        "DOMAIN-KEYWORD,appspot",
+        "DOMAIN-KEYWORD,blogspot",
+        "DOMAIN-KEYWORD,browserleaks",
+        "DOMAIN-KEYWORD,chatgpt",
+        "DOMAIN-KEYWORD,claude",
+        "DOMAIN-KEYWORD,discord",
+        "DOMAIN-KEYWORD,dropbox",
+        "DOMAIN-KEYWORD,epicgames",
+        "DOMAIN-KEYWORD,facebook",
+        "DOMAIN-KEYWORD,fbcdn",
+        "DOMAIN-KEYWORD,github",
+        "DOMAIN-KEYWORD,gmail",
+        "DOMAIN-KEYWORD,google",
+        "DOMAIN-KEYWORD,instagram",
+        "DOMAIN-KEYWORD,microsoft",
+        "DOMAIN-KEYWORD,onedrive",
+        "DOMAIN-KEYWORD,paypal",
+        "DOMAIN-KEYWORD,pinterest",
+        "DOMAIN-KEYWORD,recaptcha",
+        "DOMAIN-KEYWORD,spotify",
+        "DOMAIN-KEYWORD,telegram",
+        "DOMAIN-KEYWORD,twimg",
+        "DOMAIN-KEYWORD,twitter",
+        "DOMAIN-KEYWORD,whatsapp",
+        "DOMAIN-KEYWORD,youtube"
       ]
     }
   },
