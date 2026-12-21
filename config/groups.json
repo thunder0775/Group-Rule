@@ -65,7 +65,7 @@
       "sources_note": [
         "compiled/ai (blackmatrix7 OpenAI/Claude/Gemini/Copilot + custom xai/meta/perplexity)",
         "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号",
-        "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio"
+        "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio/mistral/cohere/stability/runway/elevenlabs/together/groq/fireworks/cursor/windsurf/suno/leonardo/pika/luma/ideogram"
       ],
       "extra_rules": [
         "DOMAIN,account.microsoft.com",
@@ -91,7 +91,22 @@
         "DOMAIN-SUFFIX,character.ai",
         "DOMAIN-SUFFIX,replicate.com",
         "DOMAIN-SUFFIX,marscode.com",
-        "DOMAIN-SUFFIX,trae.ai"
+        "DOMAIN-SUFFIX,trae.ai",
+        "DOMAIN-SUFFIX,mistral.ai",
+        "DOMAIN-SUFFIX,cohere.com",
+        "DOMAIN-SUFFIX,stability.ai",
+        "DOMAIN-SUFFIX,runwayml.com",
+        "DOMAIN-SUFFIX,elevenlabs.io",
+        "DOMAIN-SUFFIX,together.ai",
+        "DOMAIN-SUFFIX,groq.com",
+        "DOMAIN-SUFFIX,fireworks.ai",
+        "DOMAIN-SUFFIX,cursor.com",
+        "DOMAIN-SUFFIX,windsurf.com",
+        "DOMAIN-SUFFIX,suno.com",
+        "DOMAIN-SUFFIX,leonardo.ai",
+        "DOMAIN-SUFFIX,pika.art",
+        "DOMAIN-SUFFIX,luma.ai",
+        "DOMAIN-SUFFIX,ideogram.ai"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
