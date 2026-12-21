@@ -9228,12 +9228,10 @@ DOMAIN-SUFFIX,binance.cc
 DOMAIN-SUFFIX,binance.charity
 DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.co
-DOMAIN-SUFFIX,binance.com
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.me
 DOMAIN-SUFFIX,binance.net
 DOMAIN-SUFFIX,binance.org
-DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
@@ -9347,11 +9345,9 @@ DOMAIN-SUFFIX,bitcola.io
 DOMAIN-SUFFIX,bitdefender.com
 DOMAIN-SUFFIX,bitdownloader.com
 DOMAIN-SUFFIX,bitexen.com
-DOMAIN-SUFFIX,bitfinex.com
 DOMAIN-SUFFIX,bitflyer.com
 DOMAIN-SUFFIX,bitflyer.jp
 DOMAIN-SUFFIX,bitforex.com
-DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,bitget.site
 DOMAIN-SUFFIX,bitgetimg.com
 DOMAIN-SUFFIX,bithash.net
@@ -9384,7 +9380,6 @@ DOMAIN-SUFFIX,bitski.com
 DOMAIN-SUFFIX,bitsnoop.com
 DOMAIN-SUFFIX,bitsquare.io
 DOMAIN-SUFFIX,bitstamp.com
-DOMAIN-SUFFIX,bitstamp.net
 DOMAIN-SUFFIX,bitstream.com
 DOMAIN-SUFFIX,bitterwinter.org
 DOMAIN-SUFFIX,bittorent.com
@@ -11088,7 +11083,6 @@ DOMAIN-SUFFIX,bybeatsdre.com
 DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
-DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybit.kz
 DOMAIN-SUFFIX,bybit.org
@@ -13186,7 +13180,6 @@ DOMAIN-SUFFIX,cohere.ai
 DOMAIN-SUFFIX,cohost.org
 DOMAIN-SUFFIX,coin98.com
 DOMAIN-SUFFIX,coinalyze.net
-DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coinbene.com
 DOMAIN-SUFFIX,coincheck.com
 DOMAIN-SUFFIX,coinchoice.net
@@ -13760,7 +13753,6 @@ DOMAIN-SUFFIX,cruxpool.com
 DOMAIN-SUFFIX,crwflags.com
 DOMAIN-SUFFIX,crwn-live-portfolio.herokuapp.com
 DOMAIN-SUFFIX,cryptline.net
-DOMAIN-SUFFIX,crypto.com
 DOMAIN-SUFFIX,cryptocat.org
 DOMAIN-SUFFIX,cryptocoinsnews.com
 DOMAIN-SUFFIX,cryptocompare.com
@@ -15772,7 +15764,6 @@ DOMAIN-SUFFIX,disneynewseries.com
 DOMAIN-SUFFIX,disneynow.com
 DOMAIN-SUFFIX,disneypeoplesurveys.com
 DOMAIN-SUFFIX,disneyplus.bn5x.net
-DOMAIN-SUFFIX,disneyplus.com
 DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
 DOMAIN-SUFFIX,disneyprivacycenter.com
 DOMAIN-SUFFIX,disneyredirects.com
@@ -21018,7 +21009,6 @@ DOMAIN-SUFFIX,gate.cc
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gate.hockeyapp.net
 DOMAIN-SUFFIX,gate.huang.cool
-DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,gate.tv
 DOMAIN-SUFFIX,gate02.ne.jp
 DOMAIN-SUFFIX,gateapi.io
@@ -21264,7 +21254,6 @@ DOMAIN-SUFFIX,gellerreport.com
 DOMAIN-SUFFIX,gemfire.net
 DOMAIN-SUFFIX,gemforex.com
 DOMAIN-SUFFIX,gemfury.com
-DOMAIN-SUFFIX,gemini.com
 DOMAIN-SUFFIX,gemkenz.com.tw
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,gemports.com
@@ -24619,7 +24608,6 @@ DOMAIN-SUFFIX,htvncdn.net
 DOMAIN-SUFFIX,htvpn.com
 DOMAIN-SUFFIX,htw666.com
 DOMAIN-SUFFIX,htwhbook.com
-DOMAIN-SUFFIX,htx.com
 DOMAIN-SUFFIX,htyj-bj.com
 DOMAIN-SUFFIX,htznr.li
 DOMAIN-SUFFIX,hu1lib.org
@@ -24726,7 +24714,6 @@ DOMAIN-SUFFIX,hujirt.mn
 DOMAIN-SUFFIX,hullcham.strikingly.com
 DOMAIN-SUFFIX,huloo.cc
 DOMAIN-SUFFIX,huloo.tv
-DOMAIN-SUFFIX,hulu.com
 DOMAIN-SUFFIX,hulu.jp
 DOMAIN-SUFFIX,hulu.tv
 DOMAIN-SUFFIX,hulu.us
@@ -24782,7 +24769,6 @@ DOMAIN-SUFFIX,huntervalleynews.net.au
 DOMAIN-SUFFIX,huntleyarchives.com
 DOMAIN-SUFFIX,huo360.com
 DOMAIN-SUFFIX,huobi.co
-DOMAIN-SUFFIX,huobi.com
 DOMAIN-SUFFIX,huobi.li
 DOMAIN-SUFFIX,huobi.me
 DOMAIN-SUFFIX,huobi.pr
@@ -28578,7 +28564,6 @@ DOMAIN-SUFFIX,kproxy.site
 DOMAIN-SUFFIX,kqes.net
 DOMAIN-SUFFIX,kr-sel.doh.sb
 DOMAIN-SUFFIX,kraftonde.com
-DOMAIN-SUFFIX,kraken.com
 DOMAIN-SUFFIX,kraken.onl
 DOMAIN-SUFFIX,krakenjs.com
 DOMAIN-SUFFIX,krash.net
@@ -28668,7 +28653,6 @@ DOMAIN-SUFFIX,kubeacademy.com
 DOMAIN-SUFFIX,kubeapps.com
 DOMAIN-SUFFIX,kubernetes.io
 DOMAIN-SUFFIX,kubieziel.de
-DOMAIN-SUFFIX,kucoin.com
 DOMAIN-SUFFIX,kucoin.plus
 DOMAIN-SUFFIX,kue9.xxxy.biz
 DOMAIN-SUFFIX,kuese.com
@@ -30865,7 +30849,6 @@ DOMAIN-SUFFIX,mauerspecht.org
 DOMAIN-SUFFIX,maven.org
 DOMAIN-SUFFIX,max-a.co.jp
 DOMAIN-SUFFIX,max-tcs.ru
-DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,max.idv.tw
 DOMAIN-SUFFIX,max.ru
 DOMAIN-SUFFIX,max72pro.com
@@ -33629,7 +33612,6 @@ DOMAIN-SUFFIX,netflav.com
 DOMAIN-SUFFIX,netflav1.com
 DOMAIN-SUFFIX,netflav5.com
 DOMAIN-SUFFIX,netflix.ca
-DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.com.au
 DOMAIN-SUFFIX,netflix.com.edgesuite.net
 DOMAIN-SUFFIX,netflix.net
@@ -35293,7 +35275,6 @@ DOMAIN-SUFFIX,okx-dns1.com
 DOMAIN-SUFFIX,okx-dns2.com
 DOMAIN-SUFFIX,okx.ac
 DOMAIN-SUFFIX,okx.cab
-DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okxav.com
 DOMAIN-SUFFIX,okxxxmovies.com
 DOMAIN-SUFFIX,okztwo.com
@@ -36113,7 +36094,6 @@ DOMAIN-SUFFIX,parallels.com
 DOMAIN-SUFFIX,paramitaargentina.org
 DOMAIN-SUFFIX,paramitadirect.com
 DOMAIN-SUFFIX,paramount.com
-DOMAIN-SUFFIX,paramountplus.com
 DOMAIN-SUFFIX,paranormal88.fr
 DOMAIN-SUFFIX,parastorage.com
 DOMAIN-SUFFIX,parceljs.org
@@ -36433,7 +36413,6 @@ DOMAIN-SUFFIX,peacetv.in
 DOMAIN-SUFFIX,peach-cherry.com
 DOMAIN-SUFFIX,peachy18.com
 DOMAIN-SUFFIX,peachyforum.com
-DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,pearson-anaya.com
 DOMAIN-SUFFIX,pearson-intl.com
 DOMAIN-SUFFIX,pearson-schule.ch
@@ -49820,7 +49799,6 @@ DOMAIN-SUFFIX,wirexapp.com
 DOMAIN-SUFFIX,wisdomexperience.org
 DOMAIN-SUFFIX,wisdompubs.org
 DOMAIN-SUFFIX,wise-research.com
-DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,wisecoin.com
 DOMAIN-SUFFIX,wiseid.com
 DOMAIN-SUFFIX,wisekey.com
