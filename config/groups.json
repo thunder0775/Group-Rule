@@ -55,7 +55,12 @@
         "DOMAIN-SUFFIX,icbc.com.cn",
         "DOMAIN-SUFFIX,apple.com.cn",
         "DOMAIN-SUFFIX,moonshot.cn",
-        "DOMAIN-SUFFIX,microsoft.com.cn"
+        "DOMAIN-SUFFIX,microsoft.com.cn",
+        "DOMAIN-SUFFIX,qualcomm.cn",
+        "DOMAIN-SUFFIX,qualcomm.com.cn",
+        "DOMAIN-SUFFIX,intel.cn",
+        "DOMAIN-SUFFIX,amd.com.cn",
+        "DOMAIN-SUFFIX,nvidia.cn"
       ]
     },
     "ai": {
