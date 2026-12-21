@@ -15,7 +15,7 @@
     "shadowrocket": "rules/refactor/ai.list",
     "xray": "geosite:gr-ai",
     "policy": "住宅",
-    "count": 65
+    "count": 80
   },
   "tiktok": {
     "shadowrocket": "rules/refactor/tiktok.list",
@@ -27,6 +27,6 @@
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53618
+    "count": 53609
   }
 }
