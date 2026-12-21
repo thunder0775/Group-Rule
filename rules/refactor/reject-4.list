@@ -1,5 +1,4 @@
 # Group-Rule refactor: reject part 4/5
-DOMAIN-SUFFIX,q-counter.com
 DOMAIN-SUFFIX,q-stats.nl
 DOMAIN-SUFFIX,q.11ghqextfougerengtx5gyueby4.cyou
 DOMAIN-SUFFIX,q.amsterdamparken.de
@@ -43834,3 +43833,4 @@ DOMAIN-SUFFIX,stape.purisspa.com.br
 DOMAIN-SUFFIX,stape.purityairfilters.com
 DOMAIN-SUFFIX,stape.qcollectionparfums.nl
 DOMAIN-SUFFIX,stape.qed.lt
+DOMAIN-SUFFIX,stape.quadrosdecorativos.com
