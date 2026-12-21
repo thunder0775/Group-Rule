@@ -4,7 +4,7 @@
 # ===== 运营商自动分配怎么实现 =====
 # 1. 节点备注里带「电信」或「移动」字样（订阅节点命名时标注）。
 # 2. 📡 电信 / 📱 移动 组用 policy-regex-filter=电信 / 移动 自动筛出对应备注的节点，
-#    url-test 每 600 秒测速，自动选延迟最低的（tolerance=100 防频繁切换）。
+#    电信/移动/多网每 300 秒用 Google 204 测整条链路延迟（tolerance=50 防频繁切换）；AI 组保留 ChatGPT trace 测 CF 入口。
 # 3. ⚡ 多网 组正则排除住宅/Grok，收全部优选节点兜底；🧠 AI 组只收备注含住宅/Grok专用。
 # 4. 🚀 策略选择 里手动选当前用电信/移动/多网。客户端无法感知本地运营商，
 #    换网络（WiFi 电信 <-> 手机流量移动）需手动切组，或用小火箭 SSID 策略按 WiFi 名自动切。
@@ -69,9 +69,9 @@ update-url = https://gist.githubusercontent.com/thunder0775/97e6e77af9d3253d4a21
 [Proxy Group]
 # 普通代理分类全部使用 🚀 策略选择；⚡ 多网 作为其内部自动节点池。
 🚀 策略选择 = select,PROXY,⚡ 多网,📱 移动,📡  电信,🧠 AI,policy-select-name=⚡ 多网
-⚡ 多网 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=100,interval=600
-📡  电信 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=电信,policy-select-name=JP-电信-稳60.07MB/S-2096,timeout=5,tolerance=100,interval=600
-📱 移动 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=移动,timeout=5,tolerance=100,interval=600
+⚡ 多网 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=50,interval=300
+📡  电信 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=电信,policy-select-name=JP-电信-稳60.07MB/S-2096,timeout=5,tolerance=50,interval=300
+📱 移动 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=移动,timeout=5,tolerance=50,interval=300
 🧠 AI = url-test,优选,use=true,interval=600,timeout=5,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=Grok专用|住宅
 
 [Rule]
