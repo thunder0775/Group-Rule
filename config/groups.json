@@ -284,7 +284,10 @@
         "DOMAIN-SUFFIX,gome.com.cn",
         "DOMAIN-SUFFIX,acfun.cn",
         "DOMAIN-SUFFIX,damai.cn",
-        "DOMAIN-SUFFIX,mafengwo.cn"
+        "DOMAIN-SUFFIX,mafengwo.cn",
+        "DOMAIN-SUFFIX,zhipuai.cn",
+        "DOMAIN-SUFFIX,chatglm.cn",
+        "DOMAIN-SUFFIX,minimaxi.com"
       ]
     },
     "ai": {
@@ -294,7 +297,8 @@
       "sources_note": [
         "compiled/ai (blackmatrix7 OpenAI/Claude/Gemini/Copilot + custom xai/meta/perplexity)",
         "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号",
-        "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio/mistral/cohere/stability/runway/elevenlabs/together/groq/fireworks/cursor/windsurf/suno/leonardo/pika/luma/ideogram"
+        "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio/mistral/cohere/stability/runway/elevenlabs/together/groq/fireworks/cursor/windsurf/suno/leonardo/pika/luma/ideogram",
+        "extra_rules AI深查补: notebooklm/labs/githubcopilot/you/phind/blackbox/codeium/tabnine/v0/bolt/lovable/jasper/copy/writesonic/openrouter/fal/recraft/krea/udio/heygen/synthesia/gamma/claude.com; figma/canva/grammarly/deepl/brave/github通用不进"
       ],
       "extra_rules": [
         "DOMAIN,account.microsoft.com",
@@ -335,7 +339,30 @@
         "DOMAIN-SUFFIX,leonardo.ai",
         "DOMAIN-SUFFIX,pika.art",
         "DOMAIN-SUFFIX,luma.ai",
-        "DOMAIN-SUFFIX,ideogram.ai"
+        "DOMAIN-SUFFIX,ideogram.ai",
+        "DOMAIN-SUFFIX,notebooklm.google.com",
+        "DOMAIN-SUFFIX,labs.google.com",
+        "DOMAIN-SUFFIX,githubcopilot.com",
+        "DOMAIN-SUFFIX,you.com",
+        "DOMAIN-SUFFIX,phind.com",
+        "DOMAIN-SUFFIX,blackbox.ai",
+        "DOMAIN-SUFFIX,codeium.com",
+        "DOMAIN-SUFFIX,tabnine.com",
+        "DOMAIN-SUFFIX,v0.dev",
+        "DOMAIN-SUFFIX,bolt.new",
+        "DOMAIN-SUFFIX,lovable.dev",
+        "DOMAIN-SUFFIX,jasper.ai",
+        "DOMAIN-SUFFIX,copy.ai",
+        "DOMAIN-SUFFIX,writesonic.com",
+        "DOMAIN-SUFFIX,openrouter.ai",
+        "DOMAIN-SUFFIX,fal.ai",
+        "DOMAIN-SUFFIX,recraft.ai",
+        "DOMAIN-SUFFIX,krea.ai",
+        "DOMAIN-SUFFIX,udio.com",
+        "DOMAIN-SUFFIX,heygen.com",
+        "DOMAIN-SUFFIX,synthesia.io",
+        "DOMAIN-SUFFIX,gamma.app",
+        "DOMAIN-SUFFIX,claude.com"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
