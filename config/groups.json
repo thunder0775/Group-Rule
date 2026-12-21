@@ -298,7 +298,8 @@
         "compiled/ai (blackmatrix7 OpenAI/Claude/Gemini/Copilot + custom xai/meta/perplexity)",
         "extra_rules 干净例外: PayPal/Braintree/Stripe/Google账号/Apple账号/微软账号",
         "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio/mistral/cohere/stability/runway/elevenlabs/together/groq/fireworks/cursor/windsurf/suno/leonardo/pika/luma/ideogram",
-        "extra_rules AI深查补: notebooklm/labs/githubcopilot/you/phind/blackbox/codeium/tabnine/v0/bolt/lovable/jasper/copy/writesonic/openrouter/fal/recraft/krea/udio/heygen/synthesia/gamma/claude.com; figma/canva/grammarly/deepl/brave/github通用不进"
+        "extra_rules AI深查补: notebooklm/labs/githubcopilot/you/phind/blackbox/codeium/tabnine/v0/bolt/lovable/jasper/copy/writesonic/openrouter/fal/recraft/krea/udio/heygen/synthesia/gamma/claude.com; figma/canva/grammarly/deepl/brave/github通用不进",
+        "extra_rules 高敏感干净例外: 交易所binance/okx/coinbase/kraken/bybit/bitget/gate/kucoin/htx/crypto/bitfinex/gemini/bitstamp+wise/payoneer+流媒体netflix/disneyplus/hulu/max/paramount/peacock; X/社交/普通国外站保持proxy"
       ],
       "extra_rules": [
         "DOMAIN,account.microsoft.com",
@@ -362,7 +363,30 @@
         "DOMAIN-SUFFIX,heygen.com",
         "DOMAIN-SUFFIX,synthesia.io",
         "DOMAIN-SUFFIX,gamma.app",
-        "DOMAIN-SUFFIX,claude.com"
+        "DOMAIN-SUFFIX,claude.com",
+        "DOMAIN-SUFFIX,binance.com",
+        "DOMAIN-SUFFIX,binance.us",
+        "DOMAIN-SUFFIX,okx.com",
+        "DOMAIN-SUFFIX,coinbase.com",
+        "DOMAIN-SUFFIX,kraken.com",
+        "DOMAIN-SUFFIX,bybit.com",
+        "DOMAIN-SUFFIX,bitget.com",
+        "DOMAIN-SUFFIX,gate.io",
+        "DOMAIN-SUFFIX,kucoin.com",
+        "DOMAIN-SUFFIX,htx.com",
+        "DOMAIN-SUFFIX,huobi.com",
+        "DOMAIN-SUFFIX,crypto.com",
+        "DOMAIN-SUFFIX,bitfinex.com",
+        "DOMAIN-SUFFIX,gemini.com",
+        "DOMAIN-SUFFIX,bitstamp.net",
+        "DOMAIN-SUFFIX,wise.com",
+        "DOMAIN-SUFFIX,payoneer.com",
+        "DOMAIN-SUFFIX,netflix.com",
+        "DOMAIN-SUFFIX,disneyplus.com",
+        "DOMAIN-SUFFIX,hulu.com",
+        "DOMAIN-SUFFIX,max.com",
+        "DOMAIN-SUFFIX,paramountplus.com",
+        "DOMAIN-SUFFIX,peacocktv.com"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
