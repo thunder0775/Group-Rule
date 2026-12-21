@@ -3,7 +3,7 @@
     "shadowrocket": "rules/refactor/reject.list",
     "xray": "geosite:gr-reject",
     "policy": "REJECT",
-    "count": 218802
+    "count": 219175
   },
   "china": {
     "shadowrocket": "rules/refactor/china.list",
@@ -27,6 +27,6 @@
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53620
+    "count": 53650
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:38:04+00:00",
+  "generated_at": "2026-12-21T01:57:52+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -712,7 +712,7 @@
     },
     "global/proxy": {
       "state": "updated",
-      "rule_count": 52752,
+      "rule_count": 52782,
       "previous_count": 52745,
       "healthy_sources": 3,
       "sources": [
@@ -722,15 +722,15 @@
           "policy_filter": null,
           "min_rules": 1,
           "previous_source_rules": 26871,
-          "considered_lines": 26871,
+          "considered_lines": 26901,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 765442,
-          "sha256": "b246b2b7ecd6d72a2d9c7006f4d3cae211a1eba023a0cd44f9b0e8b94e84480e",
+          "bytes": 766354,
+          "sha256": "46135bec12175eeaae1baf57475b462c894a1681f6254e80d655a73f52bcb4d4",
           "final_url": "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 26871,
+          "rules": 26901,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -740,15 +740,15 @@
           "policy_filter": "PROXY",
           "min_rules": 1,
           "previous_source_rules": 27132,
-          "considered_lines": 27144,
+          "considered_lines": 27174,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
           "status_code": 200,
-          "bytes": 940677,
-          "sha256": "2d6c5435f3f436eac6f522287159c33bf8405571c4e3ed736e5b9210dac207f1",
+          "bytes": 941769,
+          "sha256": "524cb1bd8f2acca8c1c2211c626a54a78c2df63e36763b45989d7edbb54675eb",
           "final_url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
           "content_type": "text/plain; charset=utf-8",
-          "rules": 27132,
+          "rules": 27162,
           "status": "ok",
           "redirect_host_changed": false
         },
@@ -763,7 +763,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363049,
-          "sha256": "98c430bacff417951a1eb215e906d9f619d6b91e33a6fd7512ea1d47fe6d26b2",
+          "sha256": "63f1ebb751f52f1b6b3b8a297a9398229088aa44e6dea647c131dd2477922d25",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47526,
@@ -924,7 +924,7 @@
     "gaming": 596,
     "shopping": 452,
     "service": 189,
-    "global": 51674,
+    "global": 51704,
     "china": 120602,
     "reject": 2089
   },
@@ -16769,7 +16769,7 @@
       "type_counts": {
         "DOMAIN": 1998,
         "DOMAIN-KEYWORD": 40,
-        "DOMAIN-SUFFIX": 50553,
+        "DOMAIN-SUFFIX": 50583,
         "IP-CIDR": 14,
         "URL-REGEX": 145,
         "USER-AGENT": 2
@@ -22964,6 +22964,18 @@
         "parent_rule": "DOMAIN-SUFFIX,warnermediacdn.com"
       },
       {
+        "rule": "DOMAIN,seed-sequoia.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,seed-sequoia.siri.apple.com"
+      },
+      {
         "rule": "DOMAIN,guzzoni-apple-com.v.aaplimg.com",
         "from": {
           "category": "global",
@@ -22974,54 +22986,6 @@
           "item": "apple"
         },
         "parent_rule": "DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com"
-      },
-      {
-        "rule": "DOMAIN-SUFFIX,mask-h2.icloud.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "icloud"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
-      },
-      {
-        "rule": "DOMAIN,swallow.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,swallow.apple.com"
-      },
-      {
-        "rule": "DOMAIN,guzzoni.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,guzzoni.apple.com"
-      },
-      {
-        "rule": "DOMAIN,seed.siri.apple.com",
-        "from": {
-          "category": "global",
-          "item": "proxy"
-        },
-        "to": {
-          "category": "service",
-          "item": "apple"
-        },
-        "parent_rule": "DOMAIN-SUFFIX,seed.siri.apple.com"
       },
       {
         "rule": "DOMAIN,swallow-apple-com.v.aaplimg.com",
@@ -23036,7 +23000,19 @@
         "parent_rule": "DOMAIN-SUFFIX,swallow-apple-com.v.aaplimg.com"
       },
       {
-        "rule": "DOMAIN,seed-sequoia.siri.apple.com",
+        "rule": "DOMAIN-SUFFIX,mask-h2.icloud.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "icloud"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,icloud.com"
+      },
+      {
+        "rule": "DOMAIN,guzzoni.apple.com",
         "from": {
           "category": "global",
           "item": "proxy"
@@ -23045,7 +23021,7 @@
           "category": "service",
           "item": "apple"
         },
-        "parent_rule": "DOMAIN-SUFFIX,seed-sequoia.siri.apple.com"
+        "parent_rule": "DOMAIN-SUFFIX,guzzoni.apple.com"
       },
       {
         "rule": "DOMAIN,seed-swallow.siri.apple.com",
@@ -23058,6 +23034,30 @@
           "item": "apple"
         },
         "parent_rule": "DOMAIN-SUFFIX,seed-swallow.siri.apple.com"
+      },
+      {
+        "rule": "DOMAIN,swallow.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,swallow.apple.com"
+      },
+      {
+        "rule": "DOMAIN,seed.siri.apple.com",
+        "from": {
+          "category": "global",
+          "item": "proxy"
+        },
+        "to": {
+          "category": "service",
+          "item": "apple"
+        },
+        "parent_rule": "DOMAIN-SUFFIX,seed.siri.apple.com"
       },
       {
         "rule": "DOMAIN,probe.siri.apple.com",
@@ -24743,7 +24743,7 @@
       "gaming": 596,
       "shopping": 452,
       "service": 189,
-      "global": 51674,
+      "global": 51704,
       "china": 120602,
       "reject": 2089
     }
@@ -24808,7 +24808,7 @@
       "invalid": 44
     },
     "explicit_deny_count": 9,
-    "proxy_domain_evidence_rules": 52587,
+    "proxy_domain_evidence_rules": 52617,
     "foreign_tld_count": 817
   }
 }
