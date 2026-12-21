@@ -16,40 +16,40 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 383824,
-  "compiled_rule_count": 383824,
+  "source_rule_count": 384366,
+  "compiled_rule_count": 384366,
   "ignored_rule_count": 0,
   "ignored_by_type": {},
-  "geosite_size_bytes": 16460504,
-  "geoip_size_bytes": 2252910,
-  "geosite_sha256": "2b07d4254ce35345996e0e0dd92cd90942a6184647664b2f4b242f3c78b0cf77",
-  "geoip_sha256": "0001bf639e54370e5cc5487d2f30ecf5d1e9ea927dcd737ec99795108c30a9bf",
+  "geosite_size_bytes": 16473385,
+  "geoip_size_bytes": 2253600,
+  "geosite_sha256": "a581ae6eeb56a6c4947e6e06ccf15ae0f3629f6476a09c1a6f589fbd130a44b9",
+  "geoip_sha256": "b2bb131e9f6ac1b052a4d7c92ef1c57de13cbd4460a0bc72d762dab0579f2545",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 219160,
-      "domain_rule_count": 218668,
+      "source_rule_count": 219707,
+      "domain_rule_count": 219146,
       "domain_by_type": {
         "0": 282,
-        "2": 217566,
+        "2": 218044,
         "3": 820
       },
-      "ip_cidr_count": 492,
-      "compiled_rule_count": 219160,
+      "ip_cidr_count": 561,
+      "compiled_rule_count": 219707,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
     },
     "gr-china": {
       "source": "rules/refactor/china.list",
-      "source_rule_count": 111292,
-      "domain_rule_count": 111292,
+      "source_rule_count": 111290,
+      "domain_rule_count": 111290,
       "domain_by_type": {
-        "2": 111267,
+        "2": 111265,
         "3": 25
       },
       "ip_cidr_count": 0,
-      "compiled_rule_count": 111292,
+      "compiled_rule_count": 111290,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
@@ -86,15 +86,15 @@
     },
     "gr-proxy": {
       "source": "rules/refactor/proxy.list",
-      "source_rule_count": 53177,
-      "domain_rule_count": 53049,
+      "source_rule_count": 53174,
+      "domain_rule_count": 53046,
       "domain_by_type": {
         "0": 38,
-        "2": 50947,
+        "2": 50944,
         "3": 2064
       },
       "ip_cidr_count": 128,
-      "compiled_rule_count": 53177,
+      "compiled_rule_count": 53174,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
