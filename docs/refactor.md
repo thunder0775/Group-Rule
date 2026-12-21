@@ -17,15 +17,15 @@ v2rayN 路由示例（顺序）：geosite:gr-reject→block，geosite:gr-china�
 - ⚡ 多网组正则排除住宅/Grok，收全部优选兜底；🧠 AI 组只收备注含「住宅」或「Grok专用」的节点，住宅节点备注必须带「住宅」。
 - 🚀 策略选择里手动选电信/移动/多网。客户端无法感知本地运营商：换网络需手动切组，或用小火箭 SSID 策略按 WiFi 名自动切换（家里 WiFi 电信、手机流量移动的场景）。
 - 用户确认无联通用户，不设联通组。彻底自动靠入口域名分线路解析（规则层不动）。v2rayN 无备注自动分组，靠订阅分组/手动选。
-- 完整配置以 gist 实际配置为基准：General 全保留、五组 RULE-SET update-interval=86400、个人例外、STUN/IPv6/GEOIP/FINAL、Host、URL Rewrite；[Proxy] 为订阅占位说明，订阅名默认「优选」，不同名需改各组引用。
+- 完整配置以 gist 实际配置为基准：General 全保留、11 条 RULE-SET update-interval=86400（reject 拆 5 份、china 拆 3 份）、个人例外、STUN/IPv6/GEOIP/FINAL、Host、URL Rewrite；[Proxy] 为订阅占位说明，订阅名默认「优选」，不同名需改各组引用。
 
 残留清理（2026-12-21）：删除已从 sources.json 移除、无任何 workflow/模板/docs 引用的 atomic 残留 9 个（gaming/epic、nintendo、sony、steam，service/baidu、bilibili、douyin、xiaohongshu、zhihu）与旧模板 config/shadowrocket.conf.example。rules/compiled 是 group_engine 基线、rules/atomic 其余文件是旧引擎输入、scripts/post_filter.py 被 split_tiktok 导入，均在用不删；待 group_engine 改为直抓上游后再清。
 
-切换步骤：1) 5-6人手动更新小火箭配置（换 refactor 模板五组 RULE-SET，main 路径）2) v2rayN 2-3人更新路由标签为 gr-reject/gr-china/gr-ai/gr-tiktok/gr-proxy（旧 gr-ai-* 等标签已消失；china/tiktok 无 geoip，只建 geosite）3) 实测 muse.ai/perplexity 出口住宅、广告、国内直连。
+切换步骤：1) 5-6人手动更新小火箭配置（换 refactor 模板 11 条 RULE-SET，main 路径）2) v2rayN 2-3人更新路由标签为 gr-reject/gr-china/gr-ai/gr-tiktok/gr-proxy（旧 gr-ai-* 等标签已消失；china/tiktok 无 geoip，只建 geosite）3) 实测 muse.ai/perplexity 出口住宅、广告、国内直连。
 
 ## 与 gist 实际配置对比的优化点
-- 规则集 13 条 RULE-SET 收敛为五组 5 条，含 meta/perplexity（gist 缺，muse.ai 原走通用）。
+- 规则集 13 条旧 RULE-SET 收敛为五组语义、11 条文件引用：reject 拆 reject-1..5、china 拆 china-1..3，ai/tiktok/proxy 各 1 条，含 meta/perplexity（gist 缺，muse.ai 原走通用）。完整 reject.list/china.list 继续生成，兼容旧配置与 Xray。
 - RULE-SET 补 update-interval=86400，规则每日自动拉取，不依赖手动更新配置。
 - 保留 gist 骨架：DoH #proxy、block-quic、STUN REJECT-DROP、IPv6 REJECT、银行 skip-proxy、ccwu.cc/dpdns.org/dnshe.com 个人例外、URL Rewrite。
 - AI 组正则保持 Grok专用|住宅；多网组排除住宅/Grok 不变。
-- gist 需手动同步：五组 RULE-SET 行、update-interval（main 路径，合并后直接生效）。
+- gist 需手动同步：11 条 RULE-SET 行、update-interval（main 路径，合并后直接生效）。

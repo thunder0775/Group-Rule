@@ -99,7 +99,11 @@ DOMAIN-SUFFIX,stun.cloudflare.com,REJECT
 DOMAIN-SUFFIX,stun.services.mozilla.com,REJECT
 
 # 01. 拦截最高优先级（refactor 五组，main 分支路径）
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-1.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-2.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-3.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-4.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-5.list,REJECT,update-interval=86400
 
 # 02. 自定义例外（保留 gist 个人例外）
 DOMAIN-SUFFIX,ccwu.cc,🚀 策略选择,force-remote-dns
@@ -107,7 +111,9 @@ DOMAIN-SUFFIX,dpdns.org,DIRECT
 DOMAIN-SUFFIX,dnshe.com,DIRECT
 
 # 03. 中国大陆域名直连
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china.list,DIRECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-1.list,DIRECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-2.list,DIRECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-3.list,DIRECT,update-interval=86400
 
 # 04. AI + 干净例外：住宅，含 muse.ai/perplexity（五组合并后单文件，不再逐厂商 RULE-SET）
 RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/ai.list,🧠 AI,force-remote-dns,update-interval=86400

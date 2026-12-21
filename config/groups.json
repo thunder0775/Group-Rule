@@ -18,6 +18,7 @@
       "policy": "REJECT",
       "xray_tag": "gr-reject",
       "min_count": 100000,
+      "split_parts": 5,
       "sources_note": [
         "compiled/reject (blackmatrix7 Advertising/Privacy/Hijacking + huijingfei)",
         "Vincent-Loeng reject.list 大源（目的大于性能）"
@@ -43,6 +44,7 @@
       "policy": "DIRECT",
       "xray_tag": "gr-china",
       "min_count": 100000,
+      "split_parts": 3,
       "sources_note": [
         "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)",
         "extra_rules 真中国.cn精准清单188条(按主体/解析判断,海外服务.cn如facebook/reddit/外汇/港美股券商保留proxy)+主流国内.cn30条+国内.com漏网"

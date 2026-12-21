@@ -6,7 +6,9 @@ sources declared in groups.json (Vincent-Loeng reject big source), applies
 ai extra_rules (clean-network exceptions), exclude / not_in_ai / whitelist,
 then priority dedupe reject>china>ai>tiktok>proxy and writes
 rules/refactor/*.list + rules/refactor/route-tags.json
-(Shadowrocket group <-> Xray tag 1:1).
+(Shadowrocket group <-> Xray tag 1:1). Groups with split_parts in
+groups.json also get contiguous <group>-N.list shards for Shadowrocket;
+the complete <group>.list remains for compatibility and Xray.
 
 Fail-closed: a failed/timed-out fetch, a remote source below its min_rules,
 a malformed rule, or any group below its min_count aborts before any file
@@ -150,6 +152,9 @@ def main():
                 f"group {group} has {len(final[group])} rules, below min_count={min_count}; "
                 "refusing to write any output"
             )
+        parts = cfg["groups"][group].get("split_parts", 1)
+        if not isinstance(parts, int) or isinstance(parts, bool) or parts < 1:
+            raise EngineError(f"group {group} has invalid split_parts={parts!r}")
 
     outdir = ROOT / "rules/refactor"
     outdir.mkdir(parents=True, exist_ok=True)
@@ -165,15 +170,43 @@ def main():
             "policy": cfg["groups"][group]["policy"],
             "count": len(lst),
         }
+        parts = cfg["groups"][group].get("split_parts", 1)
+        if parts > 1:
+            # Contiguous, near-equal shards of the sorted final list. Their
+            # concatenation is exactly the complete list, so Shadowrocket
+            # can fetch smaller files without changing rule semantics.
+            base, extra = divmod(len(lst), parts)
+            start = 0
+            part_paths = []
+            for index in range(parts):
+                size = base + (1 if index < extra else 0)
+                chunk = lst[start:start + size]
+                start += size
+                name = f"{group}-{index + 1}.list"
+                (outdir / name).write_text(
+                    f"# Group-Rule refactor: {group} part {index + 1}/{parts}\n"
+                    + "\n".join(chunk) + "\n",
+                    encoding="utf-8",
+                )
+                part_paths.append(f"rules/refactor/{name}")
+            tags[group]["shadowrocket_parts"] = part_paths
     (outdir / "route-tags.json").write_text(
         json.dumps(tags, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    # Reconcile route-tags counts against the files actually written.
+    # Reconcile route-tags counts and shards against files actually written.
     for group, tag in tags.items():
         written = load(outdir / f"{group}.list")
         if len(written) != tag["count"] or len(set(written)) != tag["count"]:
             raise EngineError(f"count mismatch for {group}: file={len(written)} tag={tag['count']}")
+        if "shadowrocket_parts" in tag:
+            sharded = []
+            for part_path in tag["shadowrocket_parts"]:
+                sharded += load(ROOT / part_path)
+            if sharded != written:
+                raise EngineError(
+                    f"shard mismatch for {group}: shards={len(sharded)} file={len(written)}"
+                )
 
     report["groups"] = tags
     print(json.dumps(report, ensure_ascii=False))

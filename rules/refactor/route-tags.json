@@ -3,13 +3,25 @@
     "shadowrocket": "rules/refactor/reject.list",
     "xray": "geosite:gr-reject",
     "policy": "REJECT",
-    "count": 219174
+    "count": 219174,
+    "shadowrocket_parts": [
+      "rules/refactor/reject-1.list",
+      "rules/refactor/reject-2.list",
+      "rules/refactor/reject-3.list",
+      "rules/refactor/reject-4.list",
+      "rules/refactor/reject-5.list"
+    ]
   },
   "china": {
     "shadowrocket": "rules/refactor/china.list",
     "xray": "geosite:gr-china",
     "policy": "DIRECT",
-    "count": 111305
+    "count": 111305,
+    "shadowrocket_parts": [
+      "rules/refactor/china-1.list",
+      "rules/refactor/china-2.list",
+      "rules/refactor/china-3.list"
+    ]
   },
   "ai": {
     "shadowrocket": "rules/refactor/ai.list",
