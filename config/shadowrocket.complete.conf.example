@@ -135,8 +135,6 @@ FINAL,🚀 策略选择,force-remote-dns
 localhost = 127.0.0.1
 
 [URL Rewrite]
-# IPPure 第一方赞助广告接口（需 MITM 解密该域名才生效；广告图另由 reject 组 cdn.ippure.com 拦截）
-^https?:\/\/api\.123169\.xyz\/api\/ads - reject
 # YouTube 去广告 / 清晰度参数
 (^https?:\/\/[\w-]+\.googlevideo\.com\/(?!dclk_video_ads).+?)&ctier=L(&.+?),ctier,(.+) $1$2$3 302
 ^https?:\/\/[\w-]+\.googlevideo\.com\/(?!(dclk_video_ads|videoplayback\?)).+&oad - reject
