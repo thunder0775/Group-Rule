@@ -9,7 +9,7 @@
     "shadowrocket": "rules/refactor/china.list",
     "xray": "geosite:gr-china",
     "policy": "DIRECT",
-    "count": 111075
+    "count": 111303
   },
   "ai": {
     "shadowrocket": "rules/refactor/ai.list",
@@ -27,6 +27,6 @@
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53609
+    "count": 53421
   }
 }
