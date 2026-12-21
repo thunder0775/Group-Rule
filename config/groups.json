@@ -306,7 +306,16 @@
         "DOMAIN-SUFFIX,tigerbrokers.com",
         "DOMAIN-SUFFIX,tigerbrokers.net",
         "DOMAIN-SUFFIX,itiger.com",
-        "DOMAIN-SUFFIX,itigerup.com"
+        "DOMAIN-SUFFIX,itigerup.com",
+        "DOMAIN-SUFFIX,longbridge.cloud",
+        "DOMAIN-SUFFIX,longbridge.global",
+        "DOMAIN-SUFFIX,longbridge.sg",
+        "DOMAIN-SUFFIX,longbridge.cn",
+        "DOMAIN-SUFFIX,tigerbrokers.nz",
+        "DOMAIN-SUFFIX,moomooequity.com",
+        "DOMAIN-SUFFIX,moomootrustee.com",
+        "DOMAIN-SUFFIX,itigergrowth.com",
+        "DOMAIN-SUFFIX,itigergrowtha.com"
       ]
     },
     "ai": {
@@ -432,7 +441,16 @@
         "DOMAIN-SUFFIX,tigerbrokers.com",
         "DOMAIN-SUFFIX,tigerbrokers.net",
         "DOMAIN-SUFFIX,itiger.com",
-        "DOMAIN-SUFFIX,itigerup.com"
+        "DOMAIN-SUFFIX,itigerup.com",
+        "DOMAIN-SUFFIX,longbridge.cloud",
+        "DOMAIN-SUFFIX,longbridge.global",
+        "DOMAIN-SUFFIX,longbridge.sg",
+        "DOMAIN-SUFFIX,longbridge.cn",
+        "DOMAIN-SUFFIX,tigerbrokers.nz",
+        "DOMAIN-SUFFIX,moomooequity.com",
+        "DOMAIN-SUFFIX,moomootrustee.com",
+        "DOMAIN-SUFFIX,itigergrowth.com",
+        "DOMAIN-SUFFIX,itigergrowtha.com"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
