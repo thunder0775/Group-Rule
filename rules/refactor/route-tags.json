@@ -3,30 +3,30 @@
     "shadowrocket": "rules/refactor/reject.list",
     "xray": "geosite:gr-reject",
     "policy": "REJECT",
-    "count": 219175
+    "count": 219174
   },
   "china": {
     "shadowrocket": "rules/refactor/china.list",
     "xray": "geosite:gr-china",
     "policy": "DIRECT",
-    "count": 111066
+    "count": 111075
   },
   "ai": {
     "shadowrocket": "rules/refactor/ai.list",
     "xray": "geosite:gr-ai",
     "policy": "住宅",
-    "count": 73
+    "count": 65
   },
   "tiktok": {
     "shadowrocket": "rules/refactor/tiktok.list",
     "xray": "geosite:gr-tiktok",
     "policy": "住宅",
-    "count": 42
+    "count": 35
   },
   "proxy": {
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53650
+    "count": 53618
   }
 }

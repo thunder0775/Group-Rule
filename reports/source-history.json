@@ -3,97 +3,97 @@
     "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b",
     "rules": 34,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Claude/Claude.list": {
     "sha256": "870e7e25d798e7f00338507f773b0eea4dfd15e25e9df0a27d5ae421ae1ab378",
     "rules": 3,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Gemini/Gemini.list": {
     "sha256": "db8f69154426dca76792ab80b3ad6b0e2d078ebe0e52e76faec1724245a4ec49",
     "rules": 13,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Copilot/Copilot.list": {
     "sha256": "12773330de34b84b7fd2f3f2af598480ea62d8574d8e9b8ae9d011a53c044d39",
     "rules": 49,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list": {
     "sha256": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "rules": 190,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Netflix/Netflix.list": {
     "sha256": "ec37f90727e7db062d754487c4bed68ae8bba28f349aef0995f10c06f5e8b231",
     "rules": 1157,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Disney/Disney.list": {
     "sha256": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "rules": 173,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/HBO/HBO.list": {
     "sha256": "f89c50e9a1f433dc1acb8a75aa2cab27d4e2fd82f4fed6ba2820ce9b923680e2",
     "rules": 49,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Spotify/Spotify.list": {
     "sha256": "577afc9442a38c578e0aa8769b192d2f935e808114c60cbd5afd2294c79b74d0",
     "rules": 30,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Telegram/Telegram.list": {
     "sha256": "09f093cce5b3e2994147a2640e03040aac75e1db7bf2103fd1c9a2509b0176ab",
     "rules": 35,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/telegramcidr.list": {
     "sha256": "2fbe4b74d08ef9e0522a355db5071f640d68b83c7a69dba8e4e4cd81bbfcc207",
     "rules": 12,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Twitter/Twitter.list": {
     "sha256": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
     "rules": 33,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Facebook/Facebook.list": {
     "sha256": "747563c96825bbd5f868be955543b0ca1979064e7b094f8aab08aafbce577c36",
@@ -107,49 +107,49 @@
     "sha256": "65f28f9253b0dbb2a81485c788537896a0817766685e7bd91b2f90ec7aa19548",
     "rules": 4,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list": {
     "sha256": "94262918311e66c8a3bcf5a65173ff0c4e1ceaa29e24644acafadc127121a295",
     "rules": 35,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-10-15T21:52:24+00:00",
-    "unchanged_runs": 292
+    "unchanged_runs": 293
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/GitHub/GitHub.list": {
     "sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
     "rules": 31,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/GitLab/GitLab.list": {
     "sha256": "0c41418dd3d49d6313c5516b1d828a39aa13e1c08b9750698b5e4ec5d7ba5f8c",
     "rules": 6,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Dropbox/Dropbox.list": {
     "sha256": "5e66a0c3798c02e8fdbdfd366c178b3273f03746e677193c35b5e4a411b6cbde",
     "rules": 17,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OneDrive/OneDrive.list": {
     "sha256": "9352a648b6a170ec902f4683a9002634e66e776c8362334757bb5ba115f6d3b6",
     "rules": 16,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Google/Google.list": {
     "sha256": "c6efe08ab4c0a12ddba20f5e75abfba2dd63a42b810f8cb5c303433a38e93b73",
@@ -163,17 +163,17 @@
     "sha256": "438384889951117d5f432b600c4b3009583f466de7e87bbe2db865a2ac732a0c",
     "rules": 43,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-10-25T22:38:26+00:00",
-    "unchanged_runs": 227
+    "unchanged_runs": 228
   },
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/apple.list": {
     "sha256": "7071d09cc505c5eead63e6c28230730e1f2cd61bf7cb7c9b73aa7b20bedaa218",
     "rules": 165,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 536
+    "unchanged_runs": 537
   },
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/icloud.list": {
     "sha256": "187fc602218009876224c8dae97cd1f3971bfeb8dd2ae2430a19282e4cc93fe1",
@@ -235,17 +235,17 @@
     "sha256": "46135bec12175eeaae1baf57475b462c894a1681f6254e80d655a73f52bcb4d4",
     "rules": 26901,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-12-21T01:57:52+00:00",
-    "unchanged_runs": 0
+    "unchanged_runs": 1
   },
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": {
     "sha256": "524cb1bd8f2acca8c1c2211c626a54a78c2df63e36763b45989d7edbb54675eb",
     "rules": 27162,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-12-21T01:57:52+00:00",
-    "unchanged_runs": 0
+    "unchanged_runs": 1
   },
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/direct.list": {
     "sha256": "659f4a1418916869c83bace218e6ff94f0489a00ff8255407bcccd1793d94232",
@@ -299,9 +299,9 @@
     "sha256": "632c0e509457a1c08be37b2e4a47a28b618ab67a4f6d7f3b4af305fc21facff7",
     "rules": 781,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-10-28T01:48:05+00:00",
-    "unchanged_runs": 217
+    "unchanged_runs": 218
   },
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list": {
     "sha256": "cfc5a6603c173f01efd9cf8d9586e83b7f716f7c874eeb8d69bacf9a41f93d7a",
@@ -323,33 +323,33 @@
     "sha256": "43d6559fa9932ba0884d1617a18f6c5359c418c1b93f1a15bf243b8e589b3959",
     "rules": 1284,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-11-19T13:05:00+00:00",
-    "unchanged_runs": 117
+    "unchanged_runs": 118
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Privacy/Privacy.list": {
     "sha256": "24b048634166c810833c424455586e57d0db6991ed1bab2adafa09603b4f4c22",
     "rules": 20,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Hijacking/Hijacking.list": {
     "sha256": "47bffe4e8d4f56e736e43f1ed5f639f0b909591de09c5908df6cddad4b9e4e5b",
     "rules": 228,
     "first_seen": "2026-09-05T04:13:53+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:13:53+00:00",
-    "unchanged_runs": 534
+    "unchanged_runs": 535
   },
   "https://raw.githubusercontent.com/GrandpaNiuu/cn-direct-rules/main/dist/rule-set/cn.list": {
     "sha256": "6e33ab0c17debf3e7aafbe7e61acea46a107e7a2d2c81d999c988899e79bf4be",
     "rules": 120528,
     "first_seen": "2026-09-05T04:59:15+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-05T04:59:15+00:00",
-    "unchanged_runs": 530
+    "unchanged_runs": 531
   },
   "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/js/ai.list": {
     "sha256": "8313c239d93fe6b253861e324c7f2cdaabdd052e3495525dffc442cc341bb445",
@@ -363,25 +363,25 @@
     "sha256": "8437bd0bbf3214170f6601f3a9b34d45a7684c9e9f8d7554b608142be8a2e80b",
     "rules": 8,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-07T11:38:03+00:00",
-    "unchanged_runs": 507
+    "unchanged_runs": 508
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Discord/Discord.list": {
     "sha256": "3d18c8fe716de06891ba3d6c34dba254cb65138a10f79e1a1a0628b5237ecb2c",
     "rules": 29,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-07T11:38:03+00:00",
-    "unchanged_runs": 507
+    "unchanged_runs": 508
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Developer/Developer.list": {
     "sha256": "d665f274c517e512aaf7ee72eff8ade6bccfc7146be9fbc24f92707ef2a829ec",
     "rules": 70,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-07T11:38:03+00:00",
-    "unchanged_runs": 507
+    "unchanged_runs": 508
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Steam/Steam.list": {
     "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7",
@@ -419,40 +419,40 @@
     "sha256": "63ed1092c588beb377cad51b574c921ca113a880752b6c0b8c96b9ecc7f13366",
     "rules": 612,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-10-25T22:38:26+00:00",
-    "unchanged_runs": 227
+    "unchanged_runs": 228
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Amazon/Amazon.list": {
     "sha256": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "rules": 205,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-07T11:38:03+00:00",
-    "unchanged_runs": 507
+    "unchanged_runs": 508
   },
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/PayPal/PayPal.list": {
     "sha256": "4ffb6f94d2f1eff835c24b533c3d1d6e0c5a4cfbc32740fa9c32315ae218fd18",
     "rules": 248,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-09-07T11:38:03+00:00",
-    "unchanged_runs": 507
+    "unchanged_runs": 508
   },
   "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": {
-    "sha256": "63f1ebb751f52f1b6b3b8a297a9398229088aa44e6dea647c131dd2477922d25",
+    "sha256": "00132afdc7b65be784c5feed0477913304a2984d6816770905047e56b1d88e1a",
     "rules": 47526,
     "first_seen": "2026-09-07T11:38:03+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
-    "last_changed": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
+    "last_changed": "2026-12-21T03:11:50+00:00",
     "unchanged_runs": 0
   },
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list": {
     "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
     "rules": 642,
     "first_seen": "2026-12-20T19:08:13+00:00",
-    "last_seen": "2026-12-21T01:57:52+00:00",
+    "last_seen": "2026-12-21T03:11:50+00:00",
     "last_changed": "2026-12-20T19:08:13+00:00",
-    "unchanged_runs": 8
+    "unchanged_runs": 9
   }
 }

@@ -35356,6 +35356,7 @@ DOMAIN-SUFFIX,connect.eamc.org
 DOMAIN-SUFFIX,connect.ere-registratie.nl
 DOMAIN-SUFFIX,connect.evocalize.com
 DOMAIN-SUFFIX,connect.exportarts.io
+DOMAIN-SUFFIX,connect.facebook.net
 DOMAIN-SUFFIX,connect.fujicarebd.com
 DOMAIN-SUFFIX,connect.gaga.rs
 DOMAIN-SUFFIX,connect.gaysocialclub.co.uk
@@ -218666,10 +218667,8 @@ DOMAIN-SUFFIX,zzzoraclecloudsupportp04e10-app-hs.eloquademos.com
 DOMAIN-SUFFIX,zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com
 DOMAIN-SUFFIX,zzzoraclecloudsupportp07e10-app-hs.eloquademos.com
 DOMAIN-SUFFIX,zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
-IP-CIDR,0.0.0.0/24
 IP-CIDR,0.0.0.1/32
 IP-CIDR,1.3.0.10/32
-IP-CIDR,10.72.25.0/24
 IP-CIDR,101.124.19.122/32
 IP-CIDR,101.201.29.182/32
 IP-CIDR,101.226.10.8/32

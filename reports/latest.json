@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:57:52+00:00",
+  "generated_at": "2026-12-21T03:11:50+00:00",
   "status": {
     "ai/openai": {
       "state": "updated",
@@ -713,7 +713,7 @@
     "global/proxy": {
       "state": "updated",
       "rule_count": 52782,
-      "previous_count": 52745,
+      "previous_count": 52775,
       "healthy_sources": 3,
       "sources": [
         {
@@ -721,7 +721,7 @@
           "mode": "rules",
           "policy_filter": null,
           "min_rules": 1,
-          "previous_source_rules": 26871,
+          "previous_source_rules": 26901,
           "considered_lines": 26901,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -739,7 +739,7 @@
           "mode": "shadowrocket_conf",
           "policy_filter": "PROXY",
           "min_rules": 1,
-          "previous_source_rules": 27132,
+          "previous_source_rules": 27162,
           "considered_lines": 27174,
           "malformed_lines": 0,
           "invalid_ratio": 0.0,
@@ -763,7 +763,7 @@
           "invalid_ratio": 0.0,
           "status_code": 200,
           "bytes": 1363049,
-          "sha256": "63f1ebb751f52f1b6b3b8a297a9398229088aa44e6dea647c131dd2477922d25",
+          "sha256": "00132afdc7b65be784c5feed0477913304a2984d6816770905047e56b1d88e1a",
           "final_url": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list",
           "content_type": "text/plain; charset=utf-8",
           "rules": 47526,
