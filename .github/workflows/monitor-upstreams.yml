@@ -48,25 +48,9 @@ jobs:
           echo "changed=false" >> "$GITHUB_OUTPUT"
           exit "$status"
 
-      - name: Guard direct-rule upstreams
+      - name: Build five groups (direct upstream fetch)
         if: steps.check.outputs.changed == 'true'
-        run: python scripts/direct_source_guard.py
-
-      - name: Build and audit
-        if: steps.check.outputs.changed == 'true'
-        run: python scripts/rule_engine.py
-
-      - name: Split TikTok dedicated rules
-        if: steps.check.outputs.changed == 'true'
-        run: python scripts/split_tiktok.py
-
-      - name: Sanitize China direct rules
-        if: steps.check.outputs.changed == 'true'
-        run: python scripts/direct_rule_sanitize.py
-
-      - name: Regression test direct rules
-        if: steps.check.outputs.changed == 'true'
-        run: python scripts/direct_rule_regression.py
+        run: python scripts/group_engine.py
 
       - name: Run Xray geodata compiler tests
         if: steps.check.outputs.changed == 'true'
@@ -121,8 +105,12 @@ jobs:
               "rules":[
                 {"type":"field","domain":["geosite:gr-reject"],"outboundTag":"direct"},
                 {"type":"field","ip":["geoip:gr-reject"],"outboundTag":"direct"},
-                {"type":"field","domain":["geosite:gr-ai-openai"],"outboundTag":"direct"},
-                {"type":"field","ip":["geoip:gr-ai-openai"],"outboundTag":"direct"}
+                {"type":"field","domain":["geosite:gr-china"],"outboundTag":"direct"},
+                {"type":"field","domain":["geosite:gr-ai"],"outboundTag":"direct"},
+                {"type":"field","ip":["geoip:gr-ai"],"outboundTag":"direct"},
+                {"type":"field","domain":["geosite:gr-tiktok"],"outboundTag":"direct"},
+                {"type":"field","domain":["geosite:gr-proxy"],"outboundTag":"direct"},
+                {"type":"field","ip":["geoip:gr-proxy"],"outboundTag":"direct"}
               ]
             }
           }
@@ -132,19 +120,19 @@ jobs:
 
       - name: Show report
         if: always()
-        run: cat reports/latest.md
+        run: cat rules/refactor/route-tags.json
 
       - name: Commit generated rules
         if: steps.check.outputs.changed == 'true' && success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rules reports
+          git add rules
           if git diff --cached --quiet; then
             echo "No generated changes."
             exit 0
           fi
-          git commit -m "chore: update generated Shadowrocket and Xray rules"
+          git commit -m "更新生成的分流规则与 Xray 数据"
           git fetch origin "${{ github.ref_name }}"
           git rebase "origin/${{ github.ref_name }}"
           git push origin "HEAD:${{ github.ref_name }}"

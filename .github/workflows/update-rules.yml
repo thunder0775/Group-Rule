@@ -17,7 +17,6 @@ on:
     paths:
       - "config/**"
       - "config/groups.json"
-      - "rules/custom/**"
       - "scripts/**"
       - "tests/**"
       - ".github/workflows/update-rules.yml"
@@ -48,22 +47,7 @@ jobs:
         run: |
           echo "Reason: ${{ inputs.reason || 'scheduled-fallback-or-push' }}"
 
-      - name: Guard direct-rule upstreams
-        run: python scripts/direct_source_guard.py
-
-      - name: Build and audit
-        run: python scripts/rule_engine.py
-
-      - name: Split TikTok dedicated rules
-        run: python scripts/split_tiktok.py
-
-      - name: Sanitize China direct rules
-        run: python scripts/direct_rule_sanitize.py
-
-      - name: Regression test direct rules
-        run: python scripts/direct_rule_regression.py
-
-      - name: Build five refactor groups
+      - name: Build five groups (direct upstream fetch)
         run: python scripts/group_engine.py
 
       - name: Run Xray geodata compiler tests
@@ -130,19 +114,19 @@ jobs:
 
       - name: Show report
         if: always()
-        run: cat reports/latest.md
+        run: cat rules/refactor/route-tags.json
 
       - name: Commit generated rules
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rules reports
+          git add rules
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
-          git commit -m "chore: update generated Shadowrocket and Xray rules"
+          git commit -m "更新生成的分流规则与 Xray 数据"
           git fetch origin "${{ github.ref_name }}"
           git rebase "origin/${{ github.ref_name }}"
           git push origin "HEAD:${{ github.ref_name }}"

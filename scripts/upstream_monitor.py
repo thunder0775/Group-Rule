@@ -15,41 +15,42 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = ROOT / "config" / "sources.json"
-REPORT = ROOT / "reports" / "latest.json"
+HASHES = ROOT / "rules" / "refactor" / "source-hashes.json"
+TLD_URL = "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt"
 TIMEOUT = 30
-MAX_BYTES = 10 * 1024 * 1024
+MAX_BYTES = 40 * 1024 * 1024
 WORKERS = 12
 CONFIRM_SECONDS = 600
 
 
 def load_sources() -> list[str]:
-    data = json.loads(CFG.read_text(encoding="utf-8"))
     urls: list[str] = []
+    data = json.loads(CFG.read_text(encoding="utf-8"))
     for category in data.get("sources", {}).values():
         for entries in category.values():
             for item in entries:
                 url = item.get("url")
                 if url and url not in urls:
                     urls.append(url)
+    groups = json.loads((ROOT / "config" / "groups.json").read_text(encoding="utf-8"))
+    for cfg in groups.get("groups", {}).values():
+        for item in cfg.get("remote_sources", []):
+            url = item.get("url")
+            if url and url not in urls:
+                urls.append(url)
+    if TLD_URL not in urls:
+        urls.append(TLD_URL)
     return urls
 
 
 def load_previous() -> dict[str, str]:
-    if not REPORT.exists():
+    if not HASHES.exists():
         return {}
     try:
-        data = json.loads(REPORT.read_text(encoding="utf-8"))
+        data = json.loads(HASHES.read_text(encoding="utf-8"))
     except Exception:
         return {}
-
-    result: dict[str, str] = {}
-    for section in data.get("status", {}).values():
-        for source in section.get("sources", []):
-            url = source.get("url")
-            sha256 = source.get("sha256")
-            if url and sha256:
-                result[url] = sha256
-    return result
+    return {url: sha for url, sha in data.items() if isinstance(sha, str)}
 
 
 def fetch_hash(url: str) -> tuple[str, str | None, str | None]:

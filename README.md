@@ -4,29 +4,19 @@
 
 ## 核心原则
 
-1. **规则与代理策略解耦**：`.list` 只包含匹配规则，不包含 `AI / DIRECT / PROXY / REJECT`。
-2. **原子规则细分**：AI、流媒体、社交、开发、服务、国内、拦截分别维护。
-3. **单源隔离**：某个远程源失败，只保留该原子规则的上一稳定版本，其余规则继续更新。
-4. **多源冗余**：同一原子规则可以配置多个上游；健康源并集进入原子规则，单个上游故障不会拖垮整体。
-5. **自动健康审计**：检查 HTTP、HTML 错误页、规则数量骤降/暴增、无效规则比例、重定向主机变化。
-6. **规则质量审计**：检查 DOMAIN、DOMAIN-SUFFIX、CIDR 的格式与语义，识别危险的短 `DOMAIN-KEYWORD`。
-7. **跨分类裁决**：完全相同规则按 `config/priority.json` 自动保留最高优先级分类；原子文件不被改写。
-8. **语义冗余只审计不盲删**：父域覆盖子域、父 CIDR 覆盖子网等情况进入报告，避免因为自动清理造成分流范围变化。
-9. **编译输出自检**：生成后再次检查规则格式、策略泄漏、DOMAIN/CIDR 合法性。
-10. **发布闸门**：`BLOCK` 问题会使 Actions 失败并禁止提交生成结果；`WARNING` 保留 Last Known Good 并继续其他原子规则；`INFO` 仅记录。
-11. **历史变化追踪**：记录上游 SHA、规则数、首次发现、最近变化与连续未变化次数。
-12. **小火箭只负责分流**：代理策略完全写在自己的 Shadowrocket 配置里。
+五组分流：reject（广告拦截）/ china（国内直连）/ ai（AI 与干净网络走住宅）/
+tiktok（住宅）/ proxy（国内不可达走优选），优先级 reject>china>ai>tiktok>proxy。
 
-## 审计层级
-
-`上游可用性 → 内容完整性 → 规则结构 → 规则语义 → 跨分类冲突 → 编译输出 → 发布闸门`
-
-审计结果分为：
-
-- `BLOCK`：禁止本次生成结果进入 Git 提交，例如配置错误、无 Last Known Good 的原子规则不可用、编译输出非法。
-- `ERROR`：严重运行异常，作为后续扩展保留级别。
-- `WARNING`：源异常、重定向主机变化、危险关键词等，记录并按故障隔离策略继续。
-- `INFO`：语义冗余等信息，不改变规则。
+1. **规则与代理策略解耦**：`.list` 只包含匹配规则，策略写在小火箭配置里。
+2. **单引擎直抓上游**：`scripts/group_engine.py` 按 `config/sources.json` 与
+   `config/groups.json` 直抓上游，内存完成策略一致性、冲突裁决、post_filter、
+   TikTok 拆分、china 清洗与五组去重，只落盘五组产物。
+3. **Fail-closed**：任一上游抓取失败/为空/超限，或任一组低于 `min_count`，
+   在写文件前报错退出，旧产物保持不变。
+4. **china 直连双源**：只允许两个批准上游，且经域名限定、非 CN TLD、
+   海外域名与代理重叠清洗和回归检查。
+5. **小火箭与 Xray 对齐**：五组标签一一对应（gr-reject/gr-china/gr-ai/
+   gr-tiktok/gr-proxy），reject/china 另有拆分分片兼容小文件拉取。
 
 ## 小火箭订阅
 
@@ -38,23 +28,11 @@ GitHub Actions 每天自动更新，也支持手动 `workflow_dispatch`。配置
 
 ## 输出
 
-- `rules/atomic/**`：细粒度、可独立审计的规则
-- `rules/compiled/**`：按类别合并并完成精确冲突裁决的规则
-- `reports/latest.md`：人类可读审计报告
-- `reports/latest.json`：机器可读审计结果
-- `reports/source-history.json`：上游 SHA/规则数历史，用于异常变化检测
-
-## 健康阈值
-
-在 `config/sources.json` 的 `health` 中统一控制：
-
-- `min_rules`：单源最低有效规则数
-- `min_rule_ratio`：相对历史规则数的最低保留比例
-- `max_rule_ratio`：相对历史规则数的最高增长比例
-- `max_invalid_ratio`：允许的无效行比例
-- `max_audit_samples`：报告中保留的详细样本数量
-
-单个源也可以覆盖这些阈值，不需要修改引擎代码。
+- `rules/refactor/{reject,china,ai,tiktok,proxy}.list`：五组完整规则
+- `rules/refactor/reject-1..5.list`、`china-1..3.list`：拆分分片（拼接与完整文件一致）
+- `rules/refactor/route-tags.json`：五组策略、Xray 标签与条数
+- `rules/refactor/source-hashes.json`：上游内容哈希，供监控判断变化
+- `rules/xray/`：geosite.dat / geoip.dat 等 Xray 产物
 
 ## 首次部署
 
@@ -62,7 +40,7 @@ GitHub Actions 每天自动更新，也支持手动 `workflow_dispatch`。配置
 
 ## Xray / v2rayN 自动更新地理规则
 
-本仓库保留原有 Shadowrocket .list 工作流；sing-box SRS 自动更新模块已移除。新增 Xray 专用 geosite.dat / geoip.dat 编译发布模块，适用于需要继续使用 VLESS-XHTTP 的 Xray 核心。
+Xray 专用 geosite.dat / geoip.dat 由同一流水线编译发布，适用于 Xray 核心。
 
 ### 编译内容
 
@@ -116,7 +94,7 @@ AI / TikTok / 其他策略分类同理，将出口设置为对应的节点组。
 
 - DOMAIN → Xray Full；DOMAIN-SUFFIX → Domain（根域与子域）；DOMAIN-KEYWORD → Substr；IP-CIDR / IP-CIDR6 → GeoIP CIDR。
 - URL-REGEX 与 USER-AGENT 无法等价转换成 Xray 路由匹配条件，不会伪转换；原始 .list 保留，具体行及数量记录在 rules/xray/unsupported-rules.txt 与编译报告中。
-- 当前 15 个输入没有 no-resolve 标记。需要保持不主动解析域名来进行 IP 匹配时，Xray 的 domainStrategy 保持 AsIs。
+- 需要保持不主动解析域名来进行 IP 匹配时，Xray 的 domainStrategy 保持 AsIs。
 - IPv6 放行/丢弃、STUN 端口、DNS 远程/直连选择仍属于客户端路由/DNS 配置，不写进 dat 文件。
 
 ### 文件

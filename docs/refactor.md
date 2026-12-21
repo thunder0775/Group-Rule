@@ -8,7 +8,7 @@
 Qwen/DeepSeek/Kimi 不进 AI。auth0.com 全域不进住宅，只留厂商子域。
 广告大源 Vincent-Loeng 加回（目的大于性能）。
 
-引擎：scripts/group_engine.py 本体进仓库，workflow 每日顺序 rule_engine(compiled 基线) → group_engine(五组) → compile_xray_geodata(五标签 dat)。config/groups.json 结构化落盘干净例外 extra_rules、Vincent 大源 remote_sources（超时/失败报错/条数下限熔断）、exclude/not_in_ai/whitelist 与每组 min_count 防塌方护栏，不达标不落盘。旧 atomic/compiled 保留过渡。
+引擎：scripts/group_engine.py 单引擎直抓上游（config/sources.json + config/groups.json），内存完成策略一致性/冲突裁决/post_filter/TikTok拆分/china清洗/五组去重，只落盘 rules/refactor 五组产物与 source-hashes.json；workflow 顺序 group_engine → compile_xray_geodata(五标签 dat)。Fail-closed：上游失败/为空/超限或组条数低于 min_count 时不落盘。
 
 v2rayN 路由示例（顺序）：geosite:gr-reject→block，geosite:gr-china→direct，geosite:gr-ai→住宅，geosite:gr-tiktok→住宅，geosite:gr-proxy→优选，geoip:cn→direct，final→优选。域名与IP规则分开建（Xray AND语义）。
 
@@ -19,7 +19,7 @@ v2rayN 路由示例（顺序）：geosite:gr-reject→block，geosite:gr-china�
 - 用户确认无联通用户，不设联通组。彻底自动靠入口域名分线路解析（规则层不动）。v2rayN 无备注自动分组，靠订阅分组/手动选。
 - 完整配置以 gist 实际配置为基准：General 全保留、11 条 RULE-SET update-interval=86400（reject 拆 5 份、china 拆 3 份）、个人例外、STUN/IPv6/GEOIP/FINAL、Host、URL Rewrite；[Proxy] 为订阅占位说明，订阅名默认「优选」，不同名需改各组引用。
 
-残留清理（2026-12-21）：删除已从 sources.json 移除、无任何 workflow/模板/docs 引用的 atomic 残留 9 个（gaming/epic、nintendo、sony、steam，service/baidu、bilibili、douyin、xiaohongshu、zhihu）与旧模板 config/shadowrocket.conf.example。rules/compiled 是 group_engine 基线、rules/atomic 其余文件是旧引擎输入、scripts/post_filter.py 被 split_tiktok 导入，均在用不删；待 group_engine 改为直抓上游后再清。
+残留清理（2026-12-21）：引擎改直抓上游后，删除 rules/atomic、rules/compiled、rules/custom、reports 与旧脚本 rule_engine/post_filter/split_tiktok/direct_rule_sanitize/direct_rule_regression/direct_source_guard/policy_consistency（逻辑已合并进 group_engine.py）；上游监控改读 rules/refactor/source-hashes.json。
 
 切换步骤：1) 5-6人手动更新小火箭配置（换 refactor 模板 11 条 RULE-SET，main 路径）2) v2rayN 2-3人更新路由标签为 gr-reject/gr-china/gr-ai/gr-tiktok/gr-proxy（旧 gr-ai-* 等标签已消失；china/tiktok 无 geoip，只建 geosite）3) 实测 muse.ai/perplexity 出口住宅、广告、国内直连。
 
