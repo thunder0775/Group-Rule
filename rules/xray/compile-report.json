@@ -16,48 +16,48 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 384025,
-  "compiled_rule_count": 383824,
+  "source_rule_count": 384026,
+  "compiled_rule_count": 383825,
   "ignored_rule_count": 201,
   "ignored_by_type": {
     "URL-REGEX": 160,
     "USER-AGENT": 41
   },
-  "geosite_size_bytes": 16460504,
+  "geosite_size_bytes": 16460524,
   "geoip_size_bytes": 2252910,
-  "geosite_sha256": "371ee5bfddbbd19797d8681a3e77dc97f649a9b431bafb4ac0250d39c515b1a1",
+  "geosite_sha256": "48d5297e776529e10f1328dd1b257b684f977ffe1d875a6e29586aefd6c58dec",
   "geoip_sha256": "0001bf639e54370e5cc5487d2f30ecf5d1e9ea927dcd737ec99795108c30a9bf",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 219174,
-      "domain_rule_count": 218668,
+      "source_rule_count": 219175,
+      "domain_rule_count": 218669,
       "domain_by_type": {
         "0": 282,
         "2": 217566,
-        "3": 820
+        "3": 821
       },
       "ip_cidr_count": 492,
-      "compiled_rule_count": 219160,
+      "compiled_rule_count": 219161,
       "ignored_rule_count": 14,
       "ignored_by_type": {
         "URL-REGEX": 14
       },
       "ignored_rules": [
-        "rules/refactor/reject.list:219162: URL-REGEX,/\\d+/resolve",
-        "rules/refactor/reject.list:219163: URL-REGEX,/\\d+/sign_d",
-        "rules/refactor/reject.list:219164: URL-REGEX,^https?:\\/\\/.+?\\.beacon\\.qq\\.com",
-        "rules/refactor/reject.list:219165: URL-REGEX,^https?:\\/\\/.+?\\.l\\.qq\\.com",
-        "rules/refactor/reject.list:219166: URL-REGEX,^https?:\\/\\/\\w+\\.gdt\\.qq\\.com",
-        "rules/refactor/reject.list:219167: URL-REGEX,^https?:\\/\\/ad\\d\\.sina\\.com",
-        "rules/refactor/reject.list:219168: URL-REGEX,^https?:\\/\\/ad\\d\\.sina\\.com.cn",
-        "rules/refactor/reject.list:219169: URL-REGEX,^https?:\\/\\/app\\.58\\.com\\/api\\/log\\/",
-        "rules/refactor/reject.list:219170: URL-REGEX,^https?:\\/\\/cdn-1rtb\\.caiyunapp\\.com/creative/.*$",
-        "rules/refactor/reject.list:219171: URL-REGEX,^https?:\\/\\/d\\d.sinaimg.cn",
-        "rules/refactor/reject.list:219172: URL-REGEX,^https?:\\/\\/goblin\\.hupu\\.com/[^/]+/[^/]+\\/interfaceAd\\/",
-        "rules/refactor/reject.list:219173: URL-REGEX,^https?:\\/\\/sa\\d\\.tuisong\\.baidu\\.com",
-        "rules/refactor/reject.list:219174: URL-REGEX,^https?:\\/\\/sax\\w?\\.sina\\.com\\.cn",
-        "rules/refactor/reject.list:219175: URL-REGEX,^https?:\\/\\/update\\.pan\\.baidu\\.com\\/statistics"
+        "rules/refactor/reject.list:219163: URL-REGEX,/\\d+/resolve",
+        "rules/refactor/reject.list:219164: URL-REGEX,/\\d+/sign_d",
+        "rules/refactor/reject.list:219165: URL-REGEX,^https?:\\/\\/.+?\\.beacon\\.qq\\.com",
+        "rules/refactor/reject.list:219166: URL-REGEX,^https?:\\/\\/.+?\\.l\\.qq\\.com",
+        "rules/refactor/reject.list:219167: URL-REGEX,^https?:\\/\\/\\w+\\.gdt\\.qq\\.com",
+        "rules/refactor/reject.list:219168: URL-REGEX,^https?:\\/\\/ad\\d\\.sina\\.com",
+        "rules/refactor/reject.list:219169: URL-REGEX,^https?:\\/\\/ad\\d\\.sina\\.com.cn",
+        "rules/refactor/reject.list:219170: URL-REGEX,^https?:\\/\\/app\\.58\\.com\\/api\\/log\\/",
+        "rules/refactor/reject.list:219171: URL-REGEX,^https?:\\/\\/cdn-1rtb\\.caiyunapp\\.com/creative/.*$",
+        "rules/refactor/reject.list:219172: URL-REGEX,^https?:\\/\\/d\\d.sinaimg.cn",
+        "rules/refactor/reject.list:219173: URL-REGEX,^https?:\\/\\/goblin\\.hupu\\.com/[^/]+/[^/]+\\/interfaceAd\\/",
+        "rules/refactor/reject.list:219174: URL-REGEX,^https?:\\/\\/sa\\d\\.tuisong\\.baidu\\.com",
+        "rules/refactor/reject.list:219175: URL-REGEX,^https?:\\/\\/sax\\w?\\.sina\\.com\\.cn",
+        "rules/refactor/reject.list:219176: URL-REGEX,^https?:\\/\\/update\\.pan\\.baidu\\.com\\/statistics"
       ]
     },
     "gr-china": {

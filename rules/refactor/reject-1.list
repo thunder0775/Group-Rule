@@ -259,6 +259,7 @@ DOMAIN,cdn.aiclk.com
 DOMAIN,cdn.chinaliftoff-creatives.io
 DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
+DOMAIN,cdn.ippure.com
 DOMAIN,cdn.liftoff-creatives.io
 DOMAIN,cdn.ynuf.aliapp.org
 DOMAIN,cfg.imtt.qq.com
@@ -43833,4 +43834,3 @@ DOMAIN-SUFFIX,data.batch-accenture.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ajocampaign-outboundaus5.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ajocampaign-outboundcan2.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ajocampaignorchestrationche2.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-ajocampaignorchestrationgbr9.test.ajo.adobe.com

@@ -1,20 +1,20 @@
 # Xray cannot route these Shadowrocket rule types equivalently.
 # URL-REGEX matches URLs, not only hosts; USER-AGENT is not a routing matcher.
 # Original .list files remain unchanged. These lines are reported, not converted.
-rules/refactor/reject.list:219162: URL-REGEX,/\d+/resolve
-rules/refactor/reject.list:219163: URL-REGEX,/\d+/sign_d
-rules/refactor/reject.list:219164: URL-REGEX,^https?:\/\/.+?\.beacon\.qq\.com
-rules/refactor/reject.list:219165: URL-REGEX,^https?:\/\/.+?\.l\.qq\.com
-rules/refactor/reject.list:219166: URL-REGEX,^https?:\/\/\w+\.gdt\.qq\.com
-rules/refactor/reject.list:219167: URL-REGEX,^https?:\/\/ad\d\.sina\.com
-rules/refactor/reject.list:219168: URL-REGEX,^https?:\/\/ad\d\.sina\.com.cn
-rules/refactor/reject.list:219169: URL-REGEX,^https?:\/\/app\.58\.com\/api\/log\/
-rules/refactor/reject.list:219170: URL-REGEX,^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$
-rules/refactor/reject.list:219171: URL-REGEX,^https?:\/\/d\d.sinaimg.cn
-rules/refactor/reject.list:219172: URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
-rules/refactor/reject.list:219173: URL-REGEX,^https?:\/\/sa\d\.tuisong\.baidu\.com
-rules/refactor/reject.list:219174: URL-REGEX,^https?:\/\/sax\w?\.sina\.com\.cn
-rules/refactor/reject.list:219175: URL-REGEX,^https?:\/\/update\.pan\.baidu\.com\/statistics
+rules/refactor/reject.list:219163: URL-REGEX,/\d+/resolve
+rules/refactor/reject.list:219164: URL-REGEX,/\d+/sign_d
+rules/refactor/reject.list:219165: URL-REGEX,^https?:\/\/.+?\.beacon\.qq\.com
+rules/refactor/reject.list:219166: URL-REGEX,^https?:\/\/.+?\.l\.qq\.com
+rules/refactor/reject.list:219167: URL-REGEX,^https?:\/\/\w+\.gdt\.qq\.com
+rules/refactor/reject.list:219168: URL-REGEX,^https?:\/\/ad\d\.sina\.com
+rules/refactor/reject.list:219169: URL-REGEX,^https?:\/\/ad\d\.sina\.com.cn
+rules/refactor/reject.list:219170: URL-REGEX,^https?:\/\/app\.58\.com\/api\/log\/
+rules/refactor/reject.list:219171: URL-REGEX,^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$
+rules/refactor/reject.list:219172: URL-REGEX,^https?:\/\/d\d.sinaimg.cn
+rules/refactor/reject.list:219173: URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
+rules/refactor/reject.list:219174: URL-REGEX,^https?:\/\/sa\d\.tuisong\.baidu\.com
+rules/refactor/reject.list:219175: URL-REGEX,^https?:\/\/sax\w?\.sina\.com\.cn
+rules/refactor/reject.list:219176: URL-REGEX,^https?:\/\/update\.pan\.baidu\.com\/statistics
 rules/refactor/tiktok.list:36: USER-AGENT,TikTok*
 rules/refactor/proxy.list:53188: URL-REGEX,"^https?:\/\/(.*\.)?13mei[5-7]\.buzz.*$"
 rules/refactor/proxy.list:53189: URL-REGEX,"^https?:\/\/(.*\.)?18j[efg]\.life.*$"
