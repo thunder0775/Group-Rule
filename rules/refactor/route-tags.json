@@ -16,7 +16,7 @@
     "shadowrocket": "rules/refactor/china.list",
     "xray": "geosite:gr-china",
     "policy": "DIRECT",
-    "count": 111296,
+    "count": 111292,
     "shadowrocket_parts": [
       "rules/refactor/china-1.list",
       "rules/refactor/china-2.list",
@@ -27,7 +27,7 @@
     "shadowrocket": "rules/refactor/ai.list",
     "xray": "geosite:gr-ai",
     "policy": "住宅",
-    "count": 152
+    "count": 161
   },
   "tiktok": {
     "shadowrocket": "rules/refactor/tiktok.list",
@@ -39,6 +39,6 @@
     "shadowrocket": "rules/refactor/proxy.list",
     "xray": "geosite:gr-proxy",
     "policy": "优选",
-    "count": 53368
+    "count": 53363
   }
 }

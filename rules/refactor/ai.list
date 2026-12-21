@@ -81,6 +81,8 @@ DOMAIN-SUFFIX,huobi.com
 DOMAIN-SUFFIX,huobi.pro
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,itiger.com
+DOMAIN-SUFFIX,itigergrowth.com
+DOMAIN-SUFFIX,itigergrowtha.com
 DOMAIN-SUFFIX,itigerup.com
 DOMAIN-SUFFIX,jasper.ai
 DOMAIN-SUFFIX,kraken.com
@@ -89,8 +91,12 @@ DOMAIN-SUFFIX,kucoin.com
 DOMAIN-SUFFIX,kucoin.plus
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,longbridge.cloud
+DOMAIN-SUFFIX,longbridge.cn
 DOMAIN-SUFFIX,longbridge.com
+DOMAIN-SUFFIX,longbridge.global
 DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridge.sg
 DOMAIN-SUFFIX,longbridgeapp.com
 DOMAIN-SUFFIX,longbridgehk.com
 DOMAIN-SUFFIX,lovable.dev
@@ -103,6 +109,8 @@ DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,moomoo.com
+DOMAIN-SUFFIX,moomooequity.com
+DOMAIN-SUFFIX,moomootrustee.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,notebooklm.google.com
@@ -138,6 +146,7 @@ DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,tigerbrokers.com
 DOMAIN-SUFFIX,tigerbrokers.net
+DOMAIN-SUFFIX,tigerbrokers.nz
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,transferwise.com
