@@ -9226,15 +9226,12 @@ DOMAIN-SUFFIX,bimworld.com
 DOMAIN-SUFFIX,binads.com
 DOMAIN-SUFFIX,binance.cc
 DOMAIN-SUFFIX,binance.charity
-DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.co
 DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.me
 DOMAIN-SUFFIX,binance.net
 DOMAIN-SUFFIX,binance.org
 DOMAIN-SUFFIX,binance.vision
-DOMAIN-SUFFIX,binanceapi.com
-DOMAIN-SUFFIX,binancecnt.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
@@ -9349,7 +9346,6 @@ DOMAIN-SUFFIX,bitflyer.com
 DOMAIN-SUFFIX,bitflyer.jp
 DOMAIN-SUFFIX,bitforex.com
 DOMAIN-SUFFIX,bitget.site
-DOMAIN-SUFFIX,bitgetimg.com
 DOMAIN-SUFFIX,bithash.net
 DOMAIN-SUFFIX,bither.net
 DOMAIN-SUFFIX,bithumb.com
@@ -11080,13 +11076,9 @@ DOMAIN-SUFFIX,byb10.com
 DOMAIN-SUFFIX,byb5.app
 DOMAIN-SUFFIX,bybdc6.com
 DOMAIN-SUFFIX,bybeatsdre.com
-DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
-DOMAIN-SUFFIX,bybit.cloud
-DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybit.kz
 DOMAIN-SUFFIX,bybit.org
-DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bybt.com
 DOMAIN-SUFFIX,bycbe.com
 DOMAIN-SUFFIX,bycsi.com
@@ -24772,7 +24764,6 @@ DOMAIN-SUFFIX,huobi.co
 DOMAIN-SUFFIX,huobi.li
 DOMAIN-SUFFIX,huobi.me
 DOMAIN-SUFFIX,huobi.pr
-DOMAIN-SUFFIX,huobi.pro
 DOMAIN-SUFFIX,huobi.sc
 DOMAIN-SUFFIX,huobi.tf
 DOMAIN-SUFFIX,huobiasia.vip
@@ -28653,7 +28644,6 @@ DOMAIN-SUFFIX,kubeacademy.com
 DOMAIN-SUFFIX,kubeapps.com
 DOMAIN-SUFFIX,kubernetes.io
 DOMAIN-SUFFIX,kubieziel.de
-DOMAIN-SUFFIX,kucoin.plus
 DOMAIN-SUFFIX,kue9.xxxy.biz
 DOMAIN-SUFFIX,kuese.com
 DOMAIN-SUFFIX,kufar.by
@@ -35244,9 +35234,7 @@ DOMAIN-SUFFIX,okcdn.ru
 DOMAIN-SUFFIX,okclips.net
 DOMAIN-SUFFIX,okcoin.com
 DOMAIN-SUFFIX,oke8.ddns.us
-DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,okex.me
-DOMAIN-SUFFIX,okexcn.com
 DOMAIN-SUFFIX,okfun.org
 DOMAIN-SUFFIX,okinawabank.co.jp
 DOMAIN-SUFFIX,okinawatimes.co.jp
@@ -45819,7 +45807,6 @@ DOMAIN-SUFFIX,transcontinentaltimes.com
 DOMAIN-SUFFIX,transexjapan.com
 DOMAIN-SUFFIX,transexualfun.com
 DOMAIN-SUFFIX,transfer.it
-DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,translate.goog
 DOMAIN-SUFFIX,translate.google.co.il
 DOMAIN-SUFFIX,translate.google.co.uk
