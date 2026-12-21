@@ -22,7 +22,7 @@
       "sources_note": [
         "compiled/reject (blackmatrix7 Advertising/Privacy/Hijacking + huijingfei)",
         "Vincent-Loeng reject.list 大源（目的大于性能）",
-        "extra_rules: cdn.ippure.com 为 IPPure 第一方赞助广告图域名，拦截不影响 ippure.com 本体与 api.123169.xyz 检测接口"
+        "IPPure第一方赞助广告不拦: cdn.ippure.com进reject后实测页面变慢且残留广告框,api.123169.xyz与检测接口同域名不能整拦,已撤拦截恢复速度"
       ],
       "remote_sources": [
         {
@@ -34,8 +34,7 @@
         }
       ],
       "extra_rules": [
-        "DOMAIN-SUFFIX,connect.facebook.net",
-        "DOMAIN,cdn.ippure.com"
+        "DOMAIN-SUFFIX,connect.facebook.net"
       ],
       "remove_rules": [
         "IP-CIDR,0.0.0.0/24",
