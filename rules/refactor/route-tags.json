@@ -3,7 +3,7 @@
     "shadowrocket": "rules/refactor/reject.list",
     "xray": "geosite:gr-reject",
     "policy": "REJECT",
-    "count": 220122,
+    "count": 220254,
     "shadowrocket_parts": [
       "rules/refactor/reject-1.list",
       "rules/refactor/reject-2.list",
