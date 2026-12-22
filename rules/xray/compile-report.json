@@ -2,7 +2,7 @@
   "format": "Xray GeoSiteList / GeoIPList protobuf",
   "base_geosite": "geosite.dat",
   "base_geoip": "geoip-lite.dat",
-  "base_geosite_categories": 1577,
+  "base_geosite_categories": 1578,
   "base_geoip_categories": 22,
   "added_geosite_categories": [
     "gr-reject",
@@ -16,26 +16,26 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 384593,
-  "compiled_rule_count": 384593,
+  "source_rule_count": 384691,
+  "compiled_rule_count": 384691,
   "ignored_rule_count": 0,
   "ignored_by_type": {},
-  "geosite_size_bytes": 16478913,
-  "geoip_size_bytes": 2253600,
-  "geosite_sha256": "ae85b136b50e6648bfaa3cb2d96fb67b22c8814d862efd3cf0b02825229765c8",
-  "geoip_sha256": "b2bb131e9f6ac1b052a4d7c92ef1c57de13cbd4460a0bc72d762dab0579f2545",
+  "geosite_size_bytes": 16485035,
+  "geoip_size_bytes": 2252072,
+  "geosite_sha256": "789ff7bebbd7e473e93f8bec22970db00e7754ed903319a7220156f16f664017",
+  "geoip_sha256": "bffd148a8a769fb2fd6382f4147843749c2c79b2bfc3128c08e3f9760d1d201c",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 219934,
-      "domain_rule_count": 219373,
+      "source_rule_count": 220031,
+      "domain_rule_count": 219470,
       "domain_by_type": {
         "0": 282,
-        "2": 218271,
+        "2": 218368,
         "3": 820
       },
       "ip_cidr_count": 561,
-      "compiled_rule_count": 219934,
+      "compiled_rule_count": 220031,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
@@ -86,15 +86,15 @@
     },
     "gr-proxy": {
       "source": "rules/refactor/proxy.list",
-      "source_rule_count": 53174,
-      "domain_rule_count": 53046,
+      "source_rule_count": 53175,
+      "domain_rule_count": 53047,
       "domain_by_type": {
         "0": 38,
-        "2": 50944,
+        "2": 50945,
         "3": 2064
       },
       "ip_cidr_count": 128,
-      "compiled_rule_count": 53174,
+      "compiled_rule_count": 53175,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
