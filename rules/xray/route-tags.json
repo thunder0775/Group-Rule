@@ -10,7 +10,7 @@
     {
       "name": "gr-china",
       "domain": "geosite:gr-china",
-      "ip": null,
+      "ip": "geoip:gr-china",
       "source": "rules/refactor/china.list"
     },
     {

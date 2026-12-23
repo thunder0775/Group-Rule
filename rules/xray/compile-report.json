@@ -13,17 +13,18 @@
   ],
   "added_geoip_categories": [
     "gr-reject",
+    "gr-china",
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 385011,
-  "compiled_rule_count": 385011,
+  "source_rule_count": 385013,
+  "compiled_rule_count": 385013,
   "ignored_rule_count": 0,
   "ignored_by_type": {},
-  "geosite_size_bytes": 16492752,
-  "geoip_size_bytes": 2252404,
-  "geosite_sha256": "e3fb3bfbdeabfcbb246890e6bbf7f5980f6b4a92aee09e1a8fc97069c2a25dc0",
-  "geoip_sha256": "bee407705d8ad752aa932a8987efd70c739d5317e690fb3ec9d65d3a2d0170b6",
+  "geosite_size_bytes": 16492767,
+  "geoip_size_bytes": 2252426,
+  "geosite_sha256": "4ccd787b2e0342b8aed30be05dc6b8e1fabc03b7d1a9635f6c39f7e68f96f21d",
+  "geoip_sha256": "456b237347b3c1afff11aa23392679d92c4a1c6ae50ede864b6f4e53cc5bb221",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
@@ -42,14 +43,14 @@
     },
     "gr-china": {
       "source": "rules/refactor/china.list",
-      "source_rule_count": 111299,
-      "domain_rule_count": 111299,
+      "source_rule_count": 111301,
+      "domain_rule_count": 111300,
       "domain_by_type": {
-        "2": 111274,
+        "2": 111275,
         "3": 25
       },
-      "ip_cidr_count": 0,
-      "compiled_rule_count": 111299,
+      "ip_cidr_count": 1,
+      "compiled_rule_count": 111301,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []

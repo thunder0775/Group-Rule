@@ -1,5 +1,4 @@
 # Group-Rule refactor: china part 3/3
-DOMAIN-SUFFIX,qianguyihao.com
 DOMAIN-SUFFIX,qiangyingjituan.com
 DOMAIN-SUFFIX,qiangyinli.com
 DOMAIN-SUFFIX,qianhai12315.com
@@ -988,6 +987,7 @@ DOMAIN-SUFFIX,qq-xmail.com
 DOMAIN-SUFFIX,qq.cc
 DOMAIN-SUFFIX,qq.cn.com
 DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,qq.design
 DOMAIN-SUFFIX,qq.net
 DOMAIN-SUFFIX,qq.travel
@@ -37098,3 +37098,4 @@ DOMAIN-SUFFIX,zzzyy.com
 DOMAIN-SUFFIX,zzzyyy.com
 DOMAIN-SUFFIX,zzzzaaaa.com
 DOMAIN-SUFFIX,zzzzzz.me
+IP-CIDR,43.153.191.0/24,no-resolve
