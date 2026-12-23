@@ -53046,6 +53046,11 @@ DOMAIN-SUFFIX,zzz.healthonsite.xyz
 DOMAIN-SUFFIX,zzz.healthsection.xyz
 DOMAIN-SUFFIX,zzztube.com
 DOMAIN-SUFFIX,zzztube.tv
+IP-ASN,211157,no-resolve
+IP-ASN,44907,no-resolve
+IP-ASN,59930,no-resolve
+IP-ASN,62014,no-resolve
+IP-ASN,62041,no-resolve
 IP-CIDR,103.10.124.0/23,no-resolve
 IP-CIDR,103.28.54.0/24,no-resolve
 IP-CIDR,103.4.114.233/32,no-resolve
