@@ -100,7 +100,8 @@
         "extra_rules 真中国.cn精准清单188条(按主体/解析判断,海外服务.cn如facebook/reddit/外汇/港美股券商保留proxy)+主流国内.cn30条+国内.com漏网",
         "国内App细分:主域名/CDN/支付直连,广告追踪子域名仍reject优先;补微信图片CDN qpic.cn/gtimg.cn/qlogo.cn等未收录国内CDN(GEOIP no-resolve下未收录域名会落FINAL优选)",
         "2026-12-23用户小火箭日志:微信dns.weixin.qq.com.cn与launchwxacode.wxqcloud.qq.com.cn落FINAL绕日本节点,补qq.com.cn直连;微信短连IP 43.153.191.158 GEOIP误判日本落FINAL共19次,补该/24直连(IP轮换需再看日志)",
-        "2026-12-23用户批准加ACL4SSR ChinaIp上游7456段进china直连,补HTTPDNS IP直连覆盖(内置GEOIP之外);注册海外的腾讯等段仍可能漏,靠日志逐个补/24"
+        "2026-12-23用户批准加ACL4SSR ChinaIp上游7456段进china直连,补HTTPDNS IP直连覆盖(内置GEOIP之外);注册海外的腾讯等段仍可能漏,靠日志逐个补/24",
+        "2026-12-23参考他人配置(blackmatrix7 ChinaMax/WeChat、国内强制直连配置):ChinaMax只取IP-CIDR/IP-ASN共1.25万段叠加ChinaIp;加腾讯132203/45090、阿里37963/45102、字节396986、百度38365的IP-ASN直连(no-resolve只命中IP直连请求,域名请求不受影响),解决HTTPDNS IP轮换与注册海外段漏判,不靠人工看日志逐个补"
       ],
       "extra_rules": [
         "DOMAIN-SUFFIX,gov.cn",
@@ -353,7 +354,13 @@
         "DOMAIN-SUFFIX,diditaxi.com.cn",
         "DOMAIN-SUFFIX,abchina.com.cn",
         "DOMAIN-SUFFIX,qq.com.cn",
-        "IP-CIDR,43.153.191.0/24,no-resolve"
+        "IP-CIDR,43.153.191.0/24,no-resolve",
+        "IP-ASN,132203,no-resolve",
+        "IP-ASN,45090,no-resolve",
+        "IP-ASN,37963,no-resolve",
+        "IP-ASN,45102,no-resolve",
+        "IP-ASN,396986,no-resolve",
+        "IP-ASN,38365,no-resolve"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
@@ -384,6 +391,17 @@
           "name": "ACL4SSR ChinaIp",
           "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list",
           "min_rules": 5000,
+          "timeout_seconds": 60,
+          "max_bytes": 8388608
+        },
+        {
+          "name": "blackmatrix7 ChinaMax IP段",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMax/ChinaMax.list",
+          "only_types": [
+            "IP-CIDR",
+            "IP-ASN"
+          ],
+          "min_rules": 10000,
           "timeout_seconds": 60,
           "max_bytes": 8388608
         }
