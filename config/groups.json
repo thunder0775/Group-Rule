@@ -431,7 +431,8 @@
         "extra_rules 二线AI: poe/midjourney/huggingface/character/replicate/marscode/trae/sora/copilot/aistudio/mistral/cohere/stability/runway/elevenlabs/together/groq/fireworks/cursor/windsurf/suno/leonardo/pika/luma/ideogram",
         "extra_rules AI深查补: notebooklm/labs/githubcopilot/you/phind/blackbox/codeium/tabnine/v0/bolt/lovable/jasper/copy/writesonic/openrouter/fal/recraft/krea/udio/heygen/synthesia/gamma/claude.com; figma/canva/grammarly/deepl/brave/github通用不进",
         "extra_rules 高敏感干净例外: 交易所binance/okx/coinbase/kraken/bybit/bitget/gate/kucoin/htx/crypto/bitfinex/gemini/bitstamp+wise/payoneer+流媒体netflix/disneyplus/hulu/max/paramount/peacock; X/社交/普通国外站保持proxy",
-        "extra_rules 高敏感券商: 富途futunn/futu/futuhk/moomoo/futustatic+长桥longbridgeapp/longbridge/longbridge.hk/longbridgehk+老虎tigerbrokers/itiger/itigerup; Spotify/社交不进,海外银行未用到不加"
+        "extra_rules 高敏感券商: 富途futunn/futu/futuhk/moomoo/futustatic+长桥longbridgeapp/longbridge/longbridge.hk/longbridgehk+老虎tigerbrokers/itiger/itigerup; Spotify/社交不进,海外银行未用到不加",
+        "2026-12-23摘除上游OpenAI列表带入的IP-ASN 14061(DigitalOcean)/20473(Vultr):IP直连到这两家云会误走住宅变慢,AI域名不受影响"
       ],
       "extra_rules": [
         "DOMAIN,account.microsoft.com",
@@ -573,7 +574,11 @@
         "DOMAIN,sydney.bing.com",
         "DOMAIN-SUFFIX,edgeservices.bing.com",
         "DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io",
-        "DOMAIN-SUFFIX,api.microsoftapp.net"
+        "DOMAIN-SUFFIX,api.microsoftapp.net",
+        "IP-ASN,14061,no-resolve",
+        "IP-ASN,20473,no-resolve",
+        "IP-ASN,14061",
+        "IP-ASN,20473"
       ]
     },
     "tiktok": {
