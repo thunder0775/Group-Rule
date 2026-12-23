@@ -23,7 +23,8 @@
         "compiled/reject (blackmatrix7 Advertising/Privacy/Hijacking + huijingfei)",
         "Vincent-Loeng reject.list 大源（目的大于性能）",
         "IPPure第一方赞助广告不拦: cdn.ippure.com进reject后实测页面变慢且残留广告框,api.123169.xyz与检测接口同域名不能整拦,已撤拦截恢复速度",
-        "AdGuard DNS filter 官方源（||域名^ 转 DOMAIN-SUFFIX，@@ 例外白名单精确摘除防误杀；与现 reject 重叠约99.7%，主要保新鲜度与例外修正）"
+        "AdGuard DNS filter 官方源（||域名^ 转 DOMAIN-SUFFIX，@@ 例外白名单精确摘除防误杀；与现 reject 重叠约99.7%，主要保新鲜度与例外修正）",
+        "微信体感慢排查: wxs.qq.com是微信CDN整域误拦已摘(朋友圈广告 wxsnsdy 关键词保留),PCDN登录/NAT域名摘除防重试拖慢"
       ],
       "remote_sources": [
         {
@@ -47,7 +48,12 @@
       ],
       "remove_rules": [
         "IP-CIDR,0.0.0.0/24",
-        "IP-CIDR,10.72.25.0/24"
+        "IP-CIDR,10.72.25.0/24",
+        "DOMAIN-SUFFIX,wxs.qq.com",
+        "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net",
+        "DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net",
+        "DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net",
+        "DOMAIN,wxaintpcos.wxqcloud.qq.com.cn"
       ]
     },
     "china": {
