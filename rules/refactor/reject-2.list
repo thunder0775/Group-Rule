@@ -1,7 +1,4 @@
 # Group-Rule refactor: reject part 2/5
-DOMAIN-SUFFIX,data.batch-pm.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-prog1.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-telefonica.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-uhg.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ulta.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-wunderman.test.ajo.adobe.com
@@ -44075,3 +44072,5 @@ DOMAIN-SUFFIX,kdlgpcradvcmi.space
 DOMAIN-SUFFIX,kdlsdk.neverfullydressed.co.uk
 DOMAIN-SUFFIX,kdluiznnaekvy.space
 DOMAIN-SUFFIX,kdlzhlzdielmy.site
+DOMAIN-SUFFIX,kdmizytjznodo.online
+DOMAIN-SUFFIX,kdmupcsngkdoz.website

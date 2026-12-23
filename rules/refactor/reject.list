@@ -175,9 +175,6 @@ DOMAIN,analyze.lemurbrowser.com
 DOMAIN,andrqd.play.aiseet.atianqi.com
 DOMAIN,ap.dongdianqiu.com
 DOMAIN,ap.dongqiudi.com
-DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
-DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net
-DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net
 DOMAIN,api-access.pangolin-sdk-toutiao-b.com
 DOMAIN,api-access.pangolin-sdk-toutiao.com
 DOMAIN,api-access.pangolin-sdk-toutiao1.com
@@ -793,7 +790,6 @@ DOMAIN,ws.tapjoyads.com
 DOMAIN,wv.inner-active.mobi
 DOMAIN,wwads.cn
 DOMAIN,wxa.wxs.qq.com
-DOMAIN,wxaintpcos.wxqcloud.qq.com.cn
 DOMAIN,wximg.wxs.qq.com
 DOMAIN,wxsmw.wxs.qq.com
 DOMAIN,wxsnsad.tc.qq.com
@@ -212277,7 +212273,6 @@ DOMAIN-SUFFIX,wxqdcakvuv.com
 DOMAIN-SUFFIX,wxqpludtkecwo.online
 DOMAIN-SUFFIX,wxrkvvonxdx.com
 DOMAIN-SUFFIX,wxrqsfyfpkjxn.online
-DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,wxsoratqogziz.site
 DOMAIN-SUFFIX,wxstcswyfmaji.site
 DOMAIN-SUFFIX,wxtuiqwvpfoap.website
