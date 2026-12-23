@@ -53,7 +53,10 @@
         "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net",
         "DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net",
         "DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net",
-        "DOMAIN,wxaintpcos.wxqcloud.qq.com.cn"
+        "DOMAIN,wxaintpcos.wxqcloud.qq.com.cn",
+        "DOMAIN,wxa.wxs.qq.com",
+        "DOMAIN,wximg.wxs.qq.com",
+        "DOMAIN,wxsmw.wxs.qq.com"
       ]
     },
     "china": {
