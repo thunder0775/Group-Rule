@@ -28,7 +28,7 @@ from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RULE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6",
-              "USER-AGENT", "URL-REGEX"}
+              "IP-ASN", "USER-AGENT", "URL-REGEX"}
 DOMAIN_TYPES = {"DOMAIN", "DOMAIN-SUFFIX"}
 PROXY_CATEGORIES = ("ai", "streaming", "social", "developer", "service", "global")
 ROOT_TLDS = {
@@ -482,10 +482,12 @@ def build_groups():
                 report.setdefault("adguard_exceptions", {})[group] = len(exceptions)
             else:
                 # groups.json 远程大源按旧引擎口径原文保留（含域名大小写）
+                only = {x.upper() for x in source.get("only_types", [])}
                 rules = [line.strip() for line in
                          data.decode("utf-8-sig", "replace").splitlines()
                          if line.strip() and not line.lstrip().startswith("#")
-                         and line.strip().split(",", 1)[0].upper() in RULE_TYPES]
+                         and line.strip().split(",", 1)[0].upper() in RULE_TYPES
+                         and (not only or line.strip().split(",", 1)[0].upper() in only)]
             if len(set(rules)) < source.get("min_rules", 1):
                 raise EngineError(
                     f"远程源 {source.get('name', source['url'])} 条数低于 min_rules")
@@ -512,7 +514,7 @@ def build_groups():
             kind = rule.split(",", 1)[0].strip().upper()
             if kind in ("URL-REGEX", "USER-AGENT"):
                 continue
-            if kind in ("IP-CIDR", "IP-CIDR6") and not rule.rstrip().endswith("no-resolve"):
+            if kind in ("IP-CIDR", "IP-CIDR6", "IP-ASN") and not rule.rstrip().endswith("no-resolve"):
                 rule = rule.rstrip() + ",no-resolve"
             cleaned.add(rule)
         final[group] = sorted(cleaned)
