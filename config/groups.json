@@ -86,7 +86,8 @@
         "DOMAIN,api5-normal-quic-lf.ixigua.com",
         "DOMAIN,static-s.iqiyi.com",
         "DOMAIN-SUFFIX,images.sohu.com",
-        "DOMAIN-SUFFIX,js.sohu.com"
+        "DOMAIN-SUFFIX,js.sohu.com",
+        "DOMAIN-KEYWORD,mapi.m.jd.com"
       ]
     },
     "china": {
