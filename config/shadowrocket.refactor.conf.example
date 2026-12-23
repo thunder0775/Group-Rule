@@ -50,9 +50,9 @@ update-url = https://gist.githubusercontent.com/thunder0775/97e6e77af9d3253d4a21
 [Proxy Group]
 # 普通代理分类全部使用 🚀 策略选择；⚡ 多网 作为其内部自动节点池。
 🚀 策略选择 = select,PROXY,⚡ 多网,📱 移动,📡  电信,🧠 AI,policy-select-name=⚡ 多网
-⚡ 多网 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=100,interval=600
-📡  电信 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=电信,timeout=5,tolerance=100,interval=600
-📱 移动 = url-test,优选,use=true,url=https://www.google.com/generate_204,policy-regex-filter=移动,timeout=5,tolerance=100,interval=600
+⚡ 多网 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=^(?!.*(住宅|Grok)).*$,timeout=5,tolerance=100,interval=600
+📡  电信 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=电信,timeout=5,tolerance=100,interval=600
+📱 移动 = url-test,优选,use=true,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=移动,timeout=5,tolerance=100,interval=600
 🧠 AI = url-test,优选,use=true,interval=600,timeout=5,url=https://chatgpt.com/cdn-cgi/trace,policy-regex-filter=Grok专用|住宅
 
 [Rule]
