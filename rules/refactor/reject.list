@@ -212,8 +212,6 @@ DOMAIN,audid-api.taobao.com
 DOMAIN,audid.umeng.com
 DOMAIN,b1-data.ads.heytapmobi.com
 DOMAIN,badjs.weixinbridge.com
-DOMAIN,baichuan-sdk.alicdn.com
-DOMAIN,baichuan-sdk.taobao.com
 DOMAIN,bdad.123pan.cn
 DOMAIN,bdapi-ads.realmemobile.com
 DOMAIN,bdapi-in-ads.realmemobile.com
@@ -254,7 +252,6 @@ DOMAIN,cdn.chinaliftoff-creatives.io
 DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
-DOMAIN,cdn.ynuf.aliapp.org
 DOMAIN,cfg.imtt.qq.com
 DOMAIN,chiq-cloud.com
 DOMAIN,ck.ads.oppomobile.com
@@ -1064,7 +1061,6 @@ DOMAIN-KEYWORD,www.qmlog.cn
 DOMAIN-KEYWORD,wxsnsdy
 DOMAIN-KEYWORD,xn--2qux23c9ziyrq
 DOMAIN-KEYWORD,xxshuyuan
-DOMAIN-KEYWORD,ynuf.alipay.com
 DOMAIN-KEYWORD,zjtoolbar
 DOMAIN-KEYWORD,zymerget
 DOMAIN-SUFFIX,0.avmarket.rs
@@ -159748,7 +159744,6 @@ DOMAIN-SUFFIX,sofagrooves.qpon
 DOMAIN-SUFFIX,soferbraccia.click
 DOMAIN-SUFFIX,sofia.whatcaniseeinkiev.info
 DOMAIN-SUFFIX,sofire.1024tera.com
-DOMAIN-SUFFIX,sofire.bdstatic.com
 DOMAIN-SUFFIX,sofire.terabox.app
 DOMAIN-SUFFIX,sofire.terabox.com
 DOMAIN-SUFFIX,soft-com.biz

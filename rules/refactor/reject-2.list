@@ -1,7 +1,4 @@
 # Group-Rule refactor: reject part 2/5
-DOMAIN-SUFFIX,data.bebrand.hu
-DOMAIN-SUFFIX,data.becuehome.be
-DOMAIN-SUFFIX,data.bedstebilpris.dk
 DOMAIN-SUFFIX,data.bedsteskrotpris.dk
 DOMAIN-SUFFIX,data.bee-smm.com
 DOMAIN-SUFFIX,data.beeble.buzz
@@ -44102,3 +44099,5 @@ DOMAIN-SUFFIX,kdpic.pchome.com.tw
 DOMAIN-SUFFIX,kdpxgr.travellink.no
 DOMAIN-SUFFIX,kdqdr.solawave.co
 DOMAIN-SUFFIX,kdqytm.vipre.com
+DOMAIN-SUFFIX,kdrnt.shoefairyofficial.com
+DOMAIN-SUFFIX,kdrvs.online
