@@ -101,7 +101,12 @@
         "DOMAIN-KEYWORD,talk.bz.getui.com",
         "DOMAIN-SUFFIX,jpush.cn",
         "DOMAIN-SUFFIX,jpush.io",
-        "DOMAIN-SUFFIX,getui.cn"
+        "DOMAIN-SUFFIX,getui.cn",
+        "DOMAIN,baichuan-sdk.alicdn.com",
+        "DOMAIN,baichuan-sdk.taobao.com",
+        "DOMAIN,cdn.ynuf.aliapp.org",
+        "DOMAIN-KEYWORD,ynuf.alipay.com",
+        "DOMAIN-SUFFIX,sofire.bdstatic.com"
       ]
     },
     "china": {
