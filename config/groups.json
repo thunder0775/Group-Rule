@@ -374,7 +374,8 @@
         "IP-ASN,37963,no-resolve",
         "IP-ASN,45102,no-resolve",
         "IP-ASN,396986,no-resolve",
-        "IP-ASN,38365,no-resolve"
+        "IP-ASN,38365,no-resolve",
+        "DOMAIN-SUFFIX,wechatpay.cn"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
