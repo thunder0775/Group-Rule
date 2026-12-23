@@ -25,7 +25,8 @@
         "IPPure第一方赞助广告不拦: cdn.ippure.com进reject后实测页面变慢且残留广告框,api.123169.xyz与检测接口同域名不能整拦,已撤拦截恢复速度",
         "AdGuard DNS filter 官方源（||域名^ 转 DOMAIN-SUFFIX，@@ 例外白名单精确摘除防误杀；与现 reject 重叠约99.7%，主要保新鲜度与例外修正）",
         "微信体感慢排查: wxs.qq.com是微信CDN整域误拦已摘(朋友圈广告 wxsnsdy 关键词保留),PCDN登录/NAT域名摘除防重试拖慢",
-        "2026-12-23同类误拦审计:摘除功能域名(头像/CDN/推送/安全检测/移动网关/客服API/HTTPDNS/搜索),广告追踪类保留"
+        "2026-12-23同类误拦审计:摘除功能域名(头像/CDN/推送/安全检测/移动网关/客服API/HTTPDNS/搜索),广告追踪类保留",
+        "2026-12-23功能SDK摘除:mssdk字节安全风控、monsetting配置下发、个推/极光推送SDK放行;广告/埋点/崩溃SDK继续拦截"
       ],
       "remote_sources": [
         {
@@ -87,7 +88,17 @@
         "DOMAIN,static-s.iqiyi.com",
         "DOMAIN-SUFFIX,images.sohu.com",
         "DOMAIN-SUFFIX,js.sohu.com",
-        "DOMAIN-KEYWORD,mapi.m.jd.com"
+        "DOMAIN-KEYWORD,mapi.m.jd.com",
+        "DOMAIN,mssdk.zijieapi.com",
+        "DOMAIN,mssdk.volces.com",
+        "DOMAIN-SUFFIX,mssdk.bytedance.com",
+        "DOMAIN,monsetting.toutiao.com",
+        "DOMAIN-SUFFIX,monsetting.toutiao.com",
+        "DOMAIN,getui.cn",
+        "DOMAIN,jpush.cn",
+        "DOMAIN,jpush.io",
+        "DOMAIN-KEYWORD,sdk.open.talk.getui.com",
+        "DOMAIN-KEYWORD,talk.bz.getui.com"
       ]
     },
     "china": {
