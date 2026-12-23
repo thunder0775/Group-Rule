@@ -98,7 +98,10 @@
         "DOMAIN,jpush.cn",
         "DOMAIN,jpush.io",
         "DOMAIN-KEYWORD,sdk.open.talk.getui.com",
-        "DOMAIN-KEYWORD,talk.bz.getui.com"
+        "DOMAIN-KEYWORD,talk.bz.getui.com",
+        "DOMAIN-SUFFIX,jpush.cn",
+        "DOMAIN-SUFFIX,jpush.io",
+        "DOMAIN-SUFFIX,getui.cn"
       ]
     },
     "china": {
