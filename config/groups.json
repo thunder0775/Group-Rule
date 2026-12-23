@@ -99,7 +99,8 @@
         "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)",
         "extra_rules 真中国.cn精准清单188条(按主体/解析判断,海外服务.cn如facebook/reddit/外汇/港美股券商保留proxy)+主流国内.cn30条+国内.com漏网",
         "国内App细分:主域名/CDN/支付直连,广告追踪子域名仍reject优先;补微信图片CDN qpic.cn/gtimg.cn/qlogo.cn等未收录国内CDN(GEOIP no-resolve下未收录域名会落FINAL优选)",
-        "2026-12-23用户小火箭日志:微信dns.weixin.qq.com.cn与launchwxacode.wxqcloud.qq.com.cn落FINAL绕日本节点,补qq.com.cn直连;微信短连IP 43.153.191.158 GEOIP误判日本落FINAL共19次,补该/24直连(IP轮换需再看日志)"
+        "2026-12-23用户小火箭日志:微信dns.weixin.qq.com.cn与launchwxacode.wxqcloud.qq.com.cn落FINAL绕日本节点,补qq.com.cn直连;微信短连IP 43.153.191.158 GEOIP误判日本落FINAL共19次,补该/24直连(IP轮换需再看日志)",
+        "2026-12-23用户批准加ACL4SSR ChinaIp上游7456段进china直连,补HTTPDNS IP直连覆盖(内置GEOIP之外);注册海外的腾讯等段仍可能漏,靠日志逐个补/24"
       ],
       "extra_rules": [
         "DOMAIN-SUFFIX,gov.cn",
@@ -377,6 +378,15 @@
         "DOMAIN-SUFFIX,moomootrustee.com",
         "DOMAIN-SUFFIX,itigergrowth.com",
         "DOMAIN-SUFFIX,itigergrowtha.com"
+      ],
+      "remote_sources": [
+        {
+          "name": "ACL4SSR ChinaIp",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list",
+          "min_rules": 5000,
+          "timeout_seconds": 60,
+          "max_bytes": 8388608
+        }
       ]
     },
     "ai": {
