@@ -57,7 +57,8 @@
       "split_parts": 3,
       "sources_note": [
         "compiled/china (GrandpaNiuu cn-direct + ACL4SSR ChinaDomain)",
-        "extra_rules 真中国.cn精准清单188条(按主体/解析判断,海外服务.cn如facebook/reddit/外汇/港美股券商保留proxy)+主流国内.cn30条+国内.com漏网"
+        "extra_rules 真中国.cn精准清单188条(按主体/解析判断,海外服务.cn如facebook/reddit/外汇/港美股券商保留proxy)+主流国内.cn30条+国内.com漏网",
+        "国内App细分:主域名/CDN/支付直连,广告追踪子域名仍reject优先;补微信图片CDN qpic.cn/gtimg.cn/qlogo.cn等未收录国内CDN(GEOIP no-resolve下未收录域名会落FINAL优选)"
       ],
       "extra_rules": [
         "DOMAIN-SUFFIX,gov.cn",
@@ -299,7 +300,16 @@
         "DOMAIN-SUFFIX,mafengwo.cn",
         "DOMAIN-SUFFIX,zhipuai.cn",
         "DOMAIN-SUFFIX,chatglm.cn",
-        "DOMAIN-SUFFIX,minimaxi.com"
+        "DOMAIN-SUFFIX,minimaxi.com",
+        "DOMAIN-SUFFIX,qpic.cn",
+        "DOMAIN-SUFFIX,gtimg.cn",
+        "DOMAIN-SUFFIX,qlogo.cn",
+        "DOMAIN-SUFFIX,alipaydn.com",
+        "DOMAIN-SUFFIX,mybank.cn",
+        "DOMAIN-SUFFIX,jdstatic.com",
+        "DOMAIN-SUFFIX,sinajs.cn",
+        "DOMAIN-SUFFIX,diditaxi.com.cn",
+        "DOMAIN-SUFFIX,abchina.com.cn"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
