@@ -1,7 +1,4 @@
 # Group-Rule refactor: reject part 5/5
-DOMAIN-SUFFIX,stape.reservadasaude.com.br
-DOMAIN-SUFFIX,stape.reservas.pousadaxama.com.br
-DOMAIN-SUFFIX,stape.resettfitness.com.br
 DOMAIN-SUFFIX,stape.resgatedomovimento.com
 DOMAIN-SUFFIX,stape.reside-immobilier.fr
 DOMAIN-SUFFIX,stape.residencialvilamadalena.com
@@ -13860,7 +13857,6 @@ DOMAIN-SUFFIX,tpmrnuaadxgbj.website
 DOMAIN-SUFFIX,tpn134.com
 DOMAIN-SUFFIX,tpnfwr2u3nykwl85kg.cfd
 DOMAIN-SUFFIX,tpnmhqylskzlg.online
-DOMAIN-SUFFIX,tpns.tencent.com
 DOMAIN-SUFFIX,tpock.karinherzog.com.au
 DOMAIN-SUFFIX,tpojcojurow.in
 DOMAIN-SUFFIX,tpolby.dplantes.com
@@ -24274,8 +24270,6 @@ DOMAIN-SUFFIX,upltew.iwellps.com
 DOMAIN-SUFFIX,upmiles-vpbank.com
 DOMAIN-SUFFIX,upmostwedels.cfd
 DOMAIN-SUFFIX,upoll.umengcloud.com
-DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com
-DOMAIN-SUFFIX,upos-sz-static.bilivideo.com
 DOMAIN-SUFFIX,uposfulymbivg.space
 DOMAIN-SUFFIX,uposz.procoffeegear.com
 DOMAIN-SUFFIX,uppbrl.thomassabo.com

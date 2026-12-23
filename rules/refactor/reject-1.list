@@ -163,7 +163,6 @@ DOMAIN,alltbcsp2p.baidu.com
 DOMAIN,alog.umeng.com
 DOMAIN,alogus.umeng.com
 DOMAIN,als.baidu.com
-DOMAIN,amdcopen.m.taobao.com
 DOMAIN,analysis.chatglm.cn
 DOMAIN,analysis.yozocloud.cn
 DOMAIN,analytics-api.samsunghealthcn.com
@@ -201,9 +200,7 @@ DOMAIN,api.shanghailingye.cn
 DOMAIN,api.ssp.xcultur.com
 DOMAIN,api.touch-moblie.com
 DOMAIN,api.yfanads.com
-DOMAIN,api5-normal-quic-lf.ixigua.com
 DOMAIN,apiyd.my91app.com
-DOMAIN,appcfg.v.qq.com
 DOMAIN,applog-perf.uc.cn
 DOMAIN,applog.lc.quark.cn
 DOMAIN,applog.uc.cn
@@ -259,7 +256,6 @@ DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
 DOMAIN,cdn.ynuf.aliapp.org
 DOMAIN,cfg.imtt.qq.com
-DOMAIN,chat1.jd.com
 DOMAIN,chiq-cloud.com
 DOMAIN,ck.ads.oppomobile.com
 DOMAIN,click.chinaliftoff.io
@@ -364,7 +360,6 @@ DOMAIN,hw-ot-ad.a.yximgs.com
 DOMAIN,hw-p2p-pull.video-voip.com
 DOMAIN,hw-p2p.pull.yximgs.com
 DOMAIN,hwpub-s01-drcn.cloud.dbankcloud.cn
-DOMAIN,hybrid.miniapp.taobao.com
 DOMAIN,hye.comp.360os.com
 DOMAIN,hyt.comp.360os.com
 DOMAIN,i.l-new.inmobicdn.net
@@ -398,7 +393,6 @@ DOMAIN,janapi.jd.com
 DOMAIN,jiguang.cn
 DOMAIN,jp.ad.gameley.com
 DOMAIN,jpush.cn
-DOMAIN,jpush.html5.qq.com
 DOMAIN,jpush.io
 DOMAIN,jswebcollects.kugou.com
 DOMAIN,kde.qq.com
@@ -423,7 +417,6 @@ DOMAIN,liveats-vod.video.ptqy.gitv.tv
 DOMAIN,livemonitor.huan.tv
 DOMAIN,livep.l.aiseet.atianqi.com
 DOMAIN,lives.l.aiseet.atianqi.com
-DOMAIN,lives.l.ott.video.qq.com
 DOMAIN,livewebbs2pcdn.msstatic.com
 DOMAIN,lm10111.jtrincc.cn
 DOMAIN,log-api-mn.huxiu.com
@@ -470,7 +463,6 @@ DOMAIN,m.ad.zhangyue.com
 DOMAIN,m.atm.youku.com
 DOMAIN,m.shenshiads.com
 DOMAIN,m1.ad.10010.com
-DOMAIN,mapi.m.jd.com
 DOMAIN,masdkv6.3g.qq.com
 DOMAIN,mazu.m.qq.com
 DOMAIN,mbdlog.iqiyi.com
@@ -596,7 +588,6 @@ DOMAIN,s1.cdn-sg.advlion.com
 DOMAIN,s8t.teads.tv
 DOMAIN,saad.ms.zhangyue.net
 DOMAIN,saas.hpplay.cn
-DOMAIN,safebrowsing.urlsec.qq.com
 DOMAIN,saxysec.com
 DOMAIN,scs.openspeech.cn
 DOMAIN,sdk-ab-config.qquanquan.com
@@ -622,16 +613,11 @@ DOMAIN,sdkconf.avlyun.com
 DOMAIN,sdkconfig.ad.intl.xiaomi.com
 DOMAIN,sdkconfig.ad.xiaomi.com
 DOMAIN,sdkconfig.play.aiseet.atianqi.com
-DOMAIN,sdkconfig.video.qq.com
 DOMAIN,sdklog.zhangyuyidong.cn
 DOMAIN,sdkoptedge.chinanetcenter.com
 DOMAIN,sdkreport.e.qq.com
 DOMAIN,sdktmp.hubcloud.com.cn
 DOMAIN,sdownload.stargame.com
-DOMAIN,search.ixigua.com
-DOMAIN,search3-search.ixigua.com
-DOMAIN,search5-search-hl.ixigua.com
-DOMAIN,search5-search.ixigua.com
 DOMAIN,sensors-log.dongqiudi.com
 DOMAIN,sentry.music.163.com
 DOMAIN,service.changhong.upgrade2.huan.tv
@@ -652,7 +638,6 @@ DOMAIN,ssp.cloooud.com
 DOMAIN,staging-notify.sec.miui.com
 DOMAIN,stat.dongqiudi.com
 DOMAIN,stat.y.qq.com
-DOMAIN,static-s.iqiyi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,statics.woozooo.com
 DOMAIN,statsigapi.net
@@ -766,13 +751,10 @@ DOMAIN,vd6.l.qq.com
 DOMAIN,vi.l.qq.com
 DOMAIN,video-ad.sm.cn
 DOMAIN,video-dsp.pddpic.com
-DOMAIN,video.dispatch.tc.qq.com
 DOMAIN,video.market.xiaomi.com
 DOMAIN,vipauth.hpplay.cn
 DOMAIN,vipgslb.hpplay.cn
 DOMAIN,virusinfo-cloudscan-cn.heytapmobi.com
-DOMAIN,vlive.qqvideo.tc.qq.com
-DOMAIN,vod.cn-shanghai.aliyuncs.com
 DOMAIN,volc.bj.ad.track.66mobi.com
 DOMAIN,vungle.com
 DOMAIN,w.l.qq.com
@@ -14584,8 +14566,6 @@ DOMAIN-SUFFIX,amcgns.giesswein.com
 DOMAIN-SUFFIX,amcraahmou.com
 DOMAIN-SUFFIX,amcraoizaqijs.site
 DOMAIN-SUFFIX,amd.sellingsimplified.net
-DOMAIN-SUFFIX,amdc.m.taobao.com
-DOMAIN-SUFFIX,amdcopen.m.taobao.com
 DOMAIN-SUFFIX,amdcrooc.in
 DOMAIN-SUFFIX,amdcwiptibfy.in
 DOMAIN-SUFFIX,amebanlukas.cfd
@@ -31527,7 +31507,6 @@ DOMAIN-SUFFIX,cdnflow.top
 DOMAIN-SUFFIX,cdnfreemalva.com
 DOMAIN-SUFFIX,cdngain.com
 DOMAIN-SUFFIX,cdnhorizon.nnmtools.com
-DOMAIN-SUFFIX,cdnimg.3g.qq.com
 DOMAIN-SUFFIX,cdnjs.contentsprinter.xyz
 DOMAIN-SUFFIX,cdnjs.hro-cosmetics.com
 DOMAIN-SUFFIX,cdnjs.mopair-erm.net
@@ -31762,7 +31741,6 @@ DOMAIN-SUFFIX,center.io
 DOMAIN-SUFFIX,centeredphosphate.com
 DOMAIN-SUFFIX,centerpointmedia.com
 DOMAIN-SUFFIX,centersession.com
-DOMAIN-SUFFIX,centinelanalytica.com
 DOMAIN-SUFFIX,centipede.davimug.com
 DOMAIN-SUFFIX,centoz.xyz
 DOMAIN-SUFFIX,central.pontebacan.pe
@@ -44074,3 +44052,19 @@ DOMAIN-SUFFIX,data.batch-prog1.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-telefonica.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-uhg.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ulta.test.ajo.adobe.com
+DOMAIN-SUFFIX,data.batch-wunderman.test.ajo.adobe.com
+DOMAIN-SUFFIX,data.batchjourney.int.cjmadobe.com
+DOMAIN-SUFFIX,data.batodd.com
+DOMAIN-SUFFIX,data.bauchemie.at
+DOMAIN-SUFFIX,data.baxar.com.mx
+DOMAIN-SUFFIX,data.bazarplusbd.com
+DOMAIN-SUFFIX,data.bbandco.fr
+DOMAIN-SUFFIX,data.bbazar.com.bd
+DOMAIN-SUFFIX,data.bbbeni.com
+DOMAIN-SUFFIX,data.bbm-lyon.com
+DOMAIN-SUFFIX,data.bcbsks.com
+DOMAIN-SUFFIX,data.beautycarebag.com
+DOMAIN-SUFFIX,data.beautyclinic.de
+DOMAIN-SUFFIX,data.bebrand.hu
+DOMAIN-SUFFIX,data.becuehome.be
+DOMAIN-SUFFIX,data.bedstebilpris.dk

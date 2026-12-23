@@ -1,20 +1,4 @@
 # Group-Rule refactor: reject part 2/5
-DOMAIN-SUFFIX,data.batch-wunderman.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batchjourney.int.cjmadobe.com
-DOMAIN-SUFFIX,data.batodd.com
-DOMAIN-SUFFIX,data.bauchemie.at
-DOMAIN-SUFFIX,data.baxar.com.mx
-DOMAIN-SUFFIX,data.bazarplusbd.com
-DOMAIN-SUFFIX,data.bbandco.fr
-DOMAIN-SUFFIX,data.bbazar.com.bd
-DOMAIN-SUFFIX,data.bbbeni.com
-DOMAIN-SUFFIX,data.bbm-lyon.com
-DOMAIN-SUFFIX,data.bcbsks.com
-DOMAIN-SUFFIX,data.beautycarebag.com
-DOMAIN-SUFFIX,data.beautyclinic.de
-DOMAIN-SUFFIX,data.bebrand.hu
-DOMAIN-SUFFIX,data.becuehome.be
-DOMAIN-SUFFIX,data.bedstebilpris.dk
 DOMAIN-SUFFIX,data.bedsteskrotpris.dk
 DOMAIN-SUFFIX,data.bee-smm.com
 DOMAIN-SUFFIX,data.beeble.buzz
@@ -34682,7 +34666,6 @@ DOMAIN-SUFFIX,http-www-espn-com20.net.mydays.de
 DOMAIN-SUFFIX,http-www-siicex-gob-pe.net.mydays.de
 DOMAIN-SUFFIX,httpaccess.com
 DOMAIN-SUFFIX,httpads.com
-DOMAIN-SUFFIX,httpdns.bilivideo.com
 DOMAIN-SUFFIX,httpool.com
 DOMAIN-SUFFIX,httpring.qq.com
 DOMAIN-SUFFIX,https-apple.com
@@ -37185,7 +37168,6 @@ DOMAIN-SUFFIX,images.share.iheartmedia.com
 DOMAIN-SUFFIX,images.siteconnect.quintiles.com
 DOMAIN-SUFFIX,images.smartpay.changehealthcare.com
 DOMAIN-SUFFIX,images.smbdirect.lenovo.com
-DOMAIN-SUFFIX,images.sohu.com
 DOMAIN-SUFFIX,images.solutions.createyournextcustomer.com
 DOMAIN-SUFFIX,images.solutions.dexmedia.com
 DOMAIN-SUFFIX,images.solutions.halliburton.com
@@ -42785,7 +42767,6 @@ DOMAIN-SUFFIX,js.shangxueba.com
 DOMAIN-SUFFIX,js.shunqi.com
 DOMAIN-SUFFIX,js.smi2.ru
 DOMAIN-SUFFIX,js.softreklam.com
-DOMAIN-SUFFIX,js.sohu.com
 DOMAIN-SUFFIX,js.srcsmrtgs.com
 DOMAIN-SUFFIX,js.stroeermediabrands.de
 DOMAIN-SUFFIX,js.syosetu.top
@@ -44074,3 +44055,16 @@ DOMAIN-SUFFIX,kdmizytjznodo.online
 DOMAIN-SUFFIX,kdmupcsngkdoz.website
 DOMAIN-SUFFIX,kdmyatytentionia.com
 DOMAIN-SUFFIX,kdnvieos.my
+DOMAIN-SUFFIX,kdoci.blessedfamilygifts.com
+DOMAIN-SUFFIX,kdpgu.rriveter.com
+DOMAIN-SUFFIX,kdpic.pchome.com.tw
+DOMAIN-SUFFIX,kdpxgr.travellink.no
+DOMAIN-SUFFIX,kdqdr.solawave.co
+DOMAIN-SUFFIX,kdqytm.vipre.com
+DOMAIN-SUFFIX,kdrnt.shoefairyofficial.com
+DOMAIN-SUFFIX,kdrvs.online
+DOMAIN-SUFFIX,kdrwbvnzyvnwi.site
+DOMAIN-SUFFIX,kdrxsyazaisva.site
+DOMAIN-SUFFIX,kdscdswkfbtpw.space
+DOMAIN-SUFFIX,kdsf11.com
+DOMAIN-SUFFIX,kdsk32lfa.xyz
