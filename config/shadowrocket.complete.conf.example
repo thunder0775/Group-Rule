@@ -44,7 +44,6 @@ dns-direct-fallback-proxy = false
 # 私有地址应答视为污染
 private-ip-answer = true
 icmp-auto-reply = true
-always-reject-url-rewrite = false
 # 节点不支持 UDP 时拒绝，不要直连漏出去
 udp-policy-not-supported-behaviour = REJECT
 # 节点已是 IPv4 时保持 false。设为 true 会把 [Host] 的 IP 交给节点，节点就不再查 A
