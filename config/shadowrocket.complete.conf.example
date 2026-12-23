@@ -16,7 +16,6 @@ bypass-system = true
 # 跳过代理
 skip-proxy = 127.0.0.1, 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, localhost, *.local, captive.apple.com, *.ccb.com, *.abchina.com.cn, *.psbc.com
 tun-excluded-routes = 10.0.0.0/8, 100.64.0.0/10, 127.0.0.0/8, 169.254.0.0/16, 172.16.0.0/12, 192.0.0.0/24, 192.0.2.0/24, 192.88.99.0/24, 192.168.0.0/16, 198.51.100.0/24, 203.0.113.0/24, 224.0.0.0/4, 239.255.255.250/32, 255.255.255.255/32, fe80::/10, fc00::/7, ff00::/8, ::1/128
-exclude-simple-hostnames = true
 
 # 代理域名：隧道里解析，本机查询用。真正拨号由节点只查 A。这里不要改成直连 DNS
 dns-server = https://1.1.1.1/dns-query#proxy&no-h3,https://8.8.8.8/dns-query#proxy&no-h3
@@ -38,7 +37,6 @@ block-quic = all-proxy
 # 直连域名不用系统 DNS
 dns-direct-system = false
 # 不回退系统 DNS
-dns-fallback-system = false
 # 直连解析失败不要改走代理，否则国内 CDN 会被解析到国外
 dns-direct-fallback-proxy = false
 # 私有地址应答视为污染
@@ -50,7 +48,6 @@ udp-policy-not-supported-behaviour = REJECT
 use-local-host-item-for-proxy = false
 # 劫持全部明文 DNS，包含硬编码和 IPv6 DNS
 hijack-dns = 8.8.8.8:53,8.8.4.4:53,1.1.1.1:53,1.0.0.1:53,223.5.5.5:53,223.6.6.6:53,119.29.29.29:53,114.114.114.114:53
-tcp-keepalive = 30
 
 # 更新地址
 update-url = https://gist.githubusercontent.com/thunder0775/97e6e77af9d3253d4a215114280faa99/raw/%E5%88%86%E6%B5%81-%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1.conf
@@ -98,11 +95,11 @@ DOMAIN-SUFFIX,stun.cloudflare.com,REJECT
 DOMAIN-SUFFIX,stun.services.mozilla.com,REJECT
 
 # 01. 拦截最高优先级（refactor 五组，main 分支路径）
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-1.list,REJECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-2.list,REJECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-3.list,REJECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-4.list,REJECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-5.list,REJECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-1.list,REJECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-2.list,REJECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-3.list,REJECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-4.list,REJECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/reject-5.list,REJECT
 
 # 02. 自定义例外（保留 gist 个人例外）
 DOMAIN-SUFFIX,ccwu.cc,🚀 策略选择,force-remote-dns
@@ -110,18 +107,18 @@ DOMAIN-SUFFIX,dpdns.org,DIRECT
 DOMAIN-SUFFIX,dnshe.com,DIRECT
 
 # 03. 中国大陆域名直连
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-1.list,DIRECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-2.list,DIRECT,update-interval=86400
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-3.list,DIRECT,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-1.list,DIRECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-2.list,DIRECT
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/china-3.list,DIRECT
 
 # 04. AI + 干净例外：住宅，含 muse.ai/perplexity（五组合并后单文件，不再逐厂商 RULE-SET）
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/ai.list,🧠 AI,force-remote-dns,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/ai.list,🧠 AI,force-remote-dns
 
 # 05. TikTok 住宅
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/tiktok.list,🧠 AI,force-remote-dns,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/tiktok.list,🧠 AI,force-remote-dns
 
 # 06. 通用优选（原 streaming/gaming/developer/social/shopping/service/global 合并）
-RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/proxy.list,🚀 策略选择,force-remote-dns,update-interval=86400
+RULE-SET,https://raw.laoyoutiao.link/thunder0775/Group-Rule/main/rules/refactor/proxy.list,🚀 策略选择,force-remote-dns
 
 # 07. 显式 IP 的中国大陆兜底；no-resolve 防止 DNS 解析导致海外域名误判。
 GEOIP,CN,DIRECT,no-resolve
