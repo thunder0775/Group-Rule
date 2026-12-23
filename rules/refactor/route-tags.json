@@ -27,7 +27,7 @@
     "shadowrocket": "rules/refactor/ai.list",
     "xray": "geosite:gr-ai",
     "policy": "住宅",
-    "count": 163
+    "count": 161
   },
   "tiktok": {
     "shadowrocket": "rules/refactor/tiktok.list",

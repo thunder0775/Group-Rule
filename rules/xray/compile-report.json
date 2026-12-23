@@ -17,11 +17,11 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 399735,
+  "source_rule_count": 399733,
   "compiled_rule_count": 399722,
-  "ignored_rule_count": 13,
+  "ignored_rule_count": 11,
   "ignored_by_type": {
-    "IP-ASN": 13
+    "IP-ASN": 11
   },
   "geosite_size_bytes": 16492518,
   "geoip_size_bytes": 2451411,
@@ -68,7 +68,7 @@
     },
     "gr-ai": {
       "source": "rules/refactor/ai.list",
-      "source_rule_count": 163,
+      "source_rule_count": 161,
       "domain_rule_count": 159,
       "domain_by_type": {
         "0": 2,
@@ -77,14 +77,9 @@
       },
       "ip_cidr_count": 2,
       "compiled_rule_count": 161,
-      "ignored_rule_count": 2,
-      "ignored_by_type": {
-        "IP-ASN": 2
-      },
-      "ignored_rules": [
-        "rules/refactor/ai.list:161: IP-ASN,14061,no-resolve",
-        "rules/refactor/ai.list:162: IP-ASN,20473,no-resolve"
-      ]
+      "ignored_rule_count": 0,
+      "ignored_by_type": {},
+      "ignored_rules": []
     },
     "gr-tiktok": {
       "source": "rules/refactor/tiktok.list",
