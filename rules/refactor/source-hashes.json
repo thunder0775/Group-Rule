@@ -1,6 +1,7 @@
 {
   "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "be16d0892dac65f892abfa9ee3251bd37620634f56abfa8bc121c82c463dd86e",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
+  "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list": "bb62220ae6ba9ee37421d0ba8ec734dc9d71af2cc8cd7209685f0d4939d7cca2",
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": "933f6023bbcc8f4c57d7711a41a43776760b86de133d523a75b006beeae50746",
   "https://raw.githubusercontent.com/GrandpaNiuu/cn-direct-rules/main/dist/rule-set/cn.list": "6e33ab0c17debf3e7aafbe7e61acea46a107e7a2d2c81d999c988899e79bf4be",
   "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt": "7179c9403d24d2cd597e8046f90b9a21e0c7bd3d49e36465f12fb4c903fbf341",
