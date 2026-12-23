@@ -1,10 +1,4 @@
 # Group-Rule refactor: reject part 2/5
-DOMAIN-SUFFIX,data.batch-ajocampaignoutbound.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-caixa.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-campaignorchestrationva6prod1.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-doc.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-na.test.ajo.adobe.com
-DOMAIN-SUFFIX,data.batch-nab.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-pm.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-prog1.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-telefonica.test.ajo.adobe.com
@@ -3896,6 +3890,7 @@ DOMAIN-SUFFIX,dcf.espnsb.co.uk
 DOMAIN-SUFFIX,dcfdata.espn.com
 DOMAIN-SUFFIX,dcff90fa75.com
 DOMAIN-SUFFIX,dcfnihzg81pa.com
+DOMAIN-SUFFIX,dcfpwralvayak.website
 DOMAIN-SUFFIX,dcfxk68sp2.com
 DOMAIN-SUFFIX,dcgbuqiqsxrsv.online
 DOMAIN-SUFFIX,dcgej.sleepsophie.com.au
@@ -4194,6 +4189,7 @@ DOMAIN-SUFFIX,debugszinced.rest
 DOMAIN-SUFFIX,debunkgloried.com
 DOMAIN-SUFFIX,debutknee.com
 DOMAIN-SUFFIX,debutpoignantsudden.com
+DOMAIN-SUFFIX,dec494a96a.com
 DOMAIN-SUFFIX,decafeligiblyhad.com
 DOMAIN-SUFFIX,decansuspire.cfd
 DOMAIN-SUFFIX,decarchobiism.cfd
@@ -5757,6 +5753,7 @@ DOMAIN-SUFFIX,dimensions.mappy.com
 DOMAIN-SUFFIX,dimeprice.com
 DOMAIN-SUFFIX,dimessing-parker.com
 DOMAIN-SUFFIX,dimestore.com
+DOMAIN-SUFFIX,dimissgangan.com
 DOMAIN-SUFFIX,dimitydirks.cyou
 DOMAIN-SUFFIX,dimkfzxyvzhej.website
 DOMAIN-SUFFIX,dimmerkilly.cfd
@@ -6788,6 +6785,7 @@ DOMAIN-SUFFIX,dogedomzemeism.com
 DOMAIN-SUFFIX,doggercantala.click
 DOMAIN-SUFFIX,doggieruvulasenforth.cyou
 DOMAIN-SUFFIX,doggy.digitalninjas.com
+DOMAIN-SUFFIX,doghunter.net
 DOMAIN-SUFFIX,dogmantilers.qpon
 DOMAIN-SUFFIX,dogo.intel.cn
 DOMAIN-SUFFIX,dogo.intel.co.jp
@@ -7045,6 +7043,7 @@ DOMAIN-SUFFIX,dotreliable.com
 DOMAIN-SUFFIX,dotserver.douyucdn.cn
 DOMAIN-SUFFIX,dotshellmain.com
 DOMAIN-SUFFIX,dotshxfthymsg.site
+DOMAIN-SUFFIX,dottlergweducs.com
 DOMAIN-SUFFIX,dottlesraggyabitibi.qpon
 DOMAIN-SUFFIX,dotytsji.vicebrand.com.br
 DOMAIN-SUFFIX,double-check.com
@@ -9093,6 +9092,7 @@ DOMAIN-SUFFIX,dzbkl37t8az8q.cloudfront.net
 DOMAIN-SUFFIX,dzbsto.greensolarled.com
 DOMAIN-SUFFIX,dzbuad.dr505.com
 DOMAIN-SUFFIX,dzbxzjxlmqdom.website
+DOMAIN-SUFFIX,dzcjsgiopgmic.site
 DOMAIN-SUFFIX,dzdgfp673c1p0.cloudfront.net
 DOMAIN-SUFFIX,dzdyehthvvklf.online
 DOMAIN-SUFFIX,dzfcb.hydropeptide.com
@@ -9429,6 +9429,7 @@ DOMAIN-SUFFIX,e7a5b5e6-9c27-42ce-ad41-71c0dd885339.random.velpa.pl
 DOMAIN-SUFFIX,e7cod.com
 DOMAIN-SUFFIX,e7d104c4f5.com
 DOMAIN-SUFFIX,e7mbjepw1guexoit.rest
+DOMAIN-SUFFIX,e7wytlnrw4fycipipcmt1z6i.rest
 DOMAIN-SUFFIX,e7x2ccuv9.com
 DOMAIN-SUFFIX,e8.xu95z5e87w5vl4vtozhervozqfbe3qj2v8b7.cyou
 DOMAIN-SUFFIX,e81j0an3d.com
@@ -9763,6 +9764,7 @@ DOMAIN-SUFFIX,eaueb.shopsweatshaper.com
 DOMAIN-SUFFIX,eauicw.artnature.co.jp
 DOMAIN-SUFFIX,eauspauld.qpon
 DOMAIN-SUFFIX,eauvvknrrdvxv.space
+DOMAIN-SUFFIX,eauwfbbobrpze.website
 DOMAIN-SUFFIX,eavesdropbogusye.com
 DOMAIN-SUFFIX,eavmb.bugmd.com
 DOMAIN-SUFFIX,eawdhifx.com
@@ -10773,6 +10775,7 @@ DOMAIN-SUFFIX,efhljy.trendhim.bg
 DOMAIN-SUFFIX,efiktugboat.qpon
 DOMAIN-SUFFIX,efji4wl5ouowgv1r.cfd
 DOMAIN-SUFFIX,efjsvt.patyka.com
+DOMAIN-SUFFIX,efjxaystvdybe.site
 DOMAIN-SUFFIX,eflewandatnig.org
 DOMAIN-SUFFIX,efljvtbtvlypv.online
 DOMAIN-SUFFIX,efllovitttofl.site
@@ -12678,6 +12681,7 @@ DOMAIN-SUFFIX,ep.umobile.pl
 DOMAIN-SUFFIX,ep8g2.ng4g9vptjv752oku5jowyiiqyfw6q.cyou
 DOMAIN-SUFFIX,epaaab.com
 DOMAIN-SUFFIX,epacash.com
+DOMAIN-SUFFIX,epactpsf.com
 DOMAIN-SUFFIX,epaej.cortazu.com
 DOMAIN-SUFFIX,epajsxijrpzbh.online
 DOMAIN-SUFFIX,epalepnn55.com
@@ -15389,6 +15393,7 @@ DOMAIN-SUFFIX,falixa.com
 DOMAIN-SUFFIX,falkag.net
 DOMAIN-SUFFIX,falkcoppercookware.fr
 DOMAIN-SUFFIX,falkds.patho-in.de
+DOMAIN-SUFFIX,falklinon.com
 DOMAIN-SUFFIX,falkwo.com
 DOMAIN-SUFFIX,falkxw.high-everydaycouture.com
 DOMAIN-SUFFIX,fallaciousfifth.com
@@ -16516,6 +16521,7 @@ DOMAIN-SUFFIX,fgtzs.bugmd.com
 DOMAIN-SUFFIX,fguha.genseebeauty.com
 DOMAIN-SUFFIX,fgujp.whataroom.com
 DOMAIN-SUFFIX,fgupjlgtehnpp.space
+DOMAIN-SUFFIX,fguujydtuygbs.website
 DOMAIN-SUFFIX,fgvdd.nectarsleep.com
 DOMAIN-SUFFIX,fgvdojkawuyfv.online
 DOMAIN-SUFFIX,fgwgw.429men.com
@@ -17459,6 +17465,7 @@ DOMAIN-SUFFIX,fitnesssponsor.com
 DOMAIN-SUFFIX,fitrinsysrcxe.website
 DOMAIN-SUFFIX,fitrvgqe.com
 DOMAIN-SUFFIX,fitseuphory.cfd
+DOMAIN-SUFFIX,fittilyascentsnaukrar.cyou
 DOMAIN-SUFFIX,fitting-value.pro
 DOMAIN-SUFFIX,fittitfucose.com
 DOMAIN-SUFFIX,fittomniku.com
@@ -22882,6 +22889,7 @@ DOMAIN-SUFFIX,gmailapcq6.eblink5.com
 DOMAIN-SUFFIX,gmamwoopqacq.in
 DOMAIN-SUFFIX,gmanager.fly.business
 DOMAIN-SUFFIX,gmbfuh.myxlshop.nl
+DOMAIN-SUFFIX,gmbyplzrbpsii.online
 DOMAIN-SUFFIX,gmbzzbmqjeitv.website
 DOMAIN-SUFFIX,gmcfo.hercasematters.com
 DOMAIN-SUFFIX,gmcrxnkdru.com
@@ -32365,6 +32373,7 @@ DOMAIN-SUFFIX,hdfcwqwaqmnnn.website
 DOMAIN-SUFFIX,hdfn.online
 DOMAIN-SUFFIX,hdfrhnozpxpuf.online
 DOMAIN-SUFFIX,hdfspnhjnjaf.com
+DOMAIN-SUFFIX,hdfuzcftklilf.online
 DOMAIN-SUFFIX,hdggrhgzgptxg.site
 DOMAIN-SUFFIX,hdgzmborowqng.online
 DOMAIN-SUFFIX,hdhuxrsiymfbvs.com
@@ -33272,6 +33281,7 @@ DOMAIN-SUFFIX,hipjbr.size-factory.com
 DOMAIN-SUFFIX,hipkqt.contorion.de
 DOMAIN-SUFFIX,hipmalafwrk.in
 DOMAIN-SUFFIX,hipnessinsol.click
+DOMAIN-SUFFIX,hippabaignet.com
 DOMAIN-SUFFIX,hippedsonnets.com
 DOMAIN-SUFFIX,hippierrapiner.com
 DOMAIN-SUFFIX,hippinglawns.com
@@ -36097,6 +36107,7 @@ DOMAIN-SUFFIX,ievtzbqsunqwz.space
 DOMAIN-SUFFIX,ievyixavnjwsf.website
 DOMAIN-SUFFIX,iexfibdglnsxh.online
 DOMAIN-SUFFIX,iexgekxdoqlcn.website
+DOMAIN-SUFFIX,ieyivtwppvzvp.space
 DOMAIN-SUFFIX,ieypu9nunw.jnefecgfqx7hq14h8figrgjtw6y.cyou
 DOMAIN-SUFFIX,iezqpnzggramn.site
 DOMAIN-SUFFIX,iezxmddndn.com
@@ -40697,6 +40708,7 @@ DOMAIN-SUFFIX,ixyryc.cocoel.co.kr
 DOMAIN-SUFFIX,iy.cxtkctckl2qzv2.cyou
 DOMAIN-SUFFIX,iy.stayyoungpt.com
 DOMAIN-SUFFIX,iy0keh7qj7.com
+DOMAIN-SUFFIX,iyacorzhawjjs.site
 DOMAIN-SUFFIX,iyazotbnfrqoy.site
 DOMAIN-SUFFIX,iybordpmxdrno.online
 DOMAIN-SUFFIX,iycgjdosldcyw.online
@@ -42431,6 +42443,7 @@ DOMAIN-SUFFIX,joyhkbopgmscu.website
 DOMAIN-SUFFIX,joyjak.st
 DOMAIN-SUFFIX,joyourself.com
 DOMAIN-SUFFIX,joyousbead.biz
+DOMAIN-SUFFIX,joyouscanoe.mobi
 DOMAIN-SUFFIX,joyouschalk.com
 DOMAIN-SUFFIX,joyouscocoa.com
 DOMAIN-SUFFIX,joyouspool.com
@@ -43107,6 +43120,7 @@ DOMAIN-SUFFIX,junayed.gadgetoo.com.bd
 DOMAIN-SUFFIX,junayed.sijamart.com
 DOMAIN-SUFFIX,junbi-tracker.com
 DOMAIN-SUFFIX,juneworewyjyna.com
+DOMAIN-SUFFIX,junfavvism.in
 DOMAIN-SUFFIX,jungroup.com
 DOMAIN-SUFFIX,junior-a8cv.techacademy.jp
 DOMAIN-SUFFIX,junior.cursoauxiliardeveterinario.com.br
@@ -43369,6 +43383,7 @@ DOMAIN-SUFFIX,jxvwyr4l.xyz
 DOMAIN-SUFFIX,jxvylwrra.com
 DOMAIN-SUFFIX,jxwaghvsdx.com
 DOMAIN-SUFFIX,jxwjla.breville-romania.ro
+DOMAIN-SUFFIX,jxxaeeeapmtgi.website
 DOMAIN-SUFFIX,jxyoajgbdlkag.site
 DOMAIN-SUFFIX,jxyseijobkzzn.space
 DOMAIN-SUFFIX,jxyygqaqqkjqiu.com
@@ -44060,5 +44075,3 @@ DOMAIN-SUFFIX,kdlgpcradvcmi.space
 DOMAIN-SUFFIX,kdlsdk.neverfullydressed.co.uk
 DOMAIN-SUFFIX,kdluiznnaekvy.space
 DOMAIN-SUFFIX,kdlzhlzdielmy.site
-DOMAIN-SUFFIX,kdmizytjznodo.online
-DOMAIN-SUFFIX,kdmupcsngkdoz.website
