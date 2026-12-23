@@ -24,7 +24,8 @@
         "Vincent-Loeng reject.list 大源（目的大于性能）",
         "IPPure第一方赞助广告不拦: cdn.ippure.com进reject后实测页面变慢且残留广告框,api.123169.xyz与检测接口同域名不能整拦,已撤拦截恢复速度",
         "AdGuard DNS filter 官方源（||域名^ 转 DOMAIN-SUFFIX，@@ 例外白名单精确摘除防误杀；与现 reject 重叠约99.7%，主要保新鲜度与例外修正）",
-        "微信体感慢排查: wxs.qq.com是微信CDN整域误拦已摘(朋友圈广告 wxsnsdy 关键词保留),PCDN登录/NAT域名摘除防重试拖慢"
+        "微信体感慢排查: wxs.qq.com是微信CDN整域误拦已摘(朋友圈广告 wxsnsdy 关键词保留),PCDN登录/NAT域名摘除防重试拖慢",
+        "2026-12-23同类误拦审计:摘除功能域名(头像/CDN/推送/安全检测/移动网关/客服API/HTTPDNS/搜索),广告追踪类保留"
       ],
       "remote_sources": [
         {
@@ -56,7 +57,36 @@
         "DOMAIN,wxaintpcos.wxqcloud.qq.com.cn",
         "DOMAIN,wxa.wxs.qq.com",
         "DOMAIN,wximg.wxs.qq.com",
-        "DOMAIN,wxsmw.wxs.qq.com"
+        "DOMAIN,wxsmw.wxs.qq.com",
+        "DOMAIN-SUFFIX,qqlogo.qq.com",
+        "DOMAIN-SUFFIX,oss.weread.qq.com",
+        "DOMAIN,video.dispatch.tc.qq.com",
+        "DOMAIN,vlive.qqvideo.tc.qq.com",
+        "DOMAIN,lives.l.ott.video.qq.com",
+        "DOMAIN,safebrowsing.urlsec.qq.com",
+        "DOMAIN-SUFFIX,tpns.tencent.com",
+        "DOMAIN,jpush.html5.qq.com",
+        "DOMAIN,appcfg.v.qq.com",
+        "DOMAIN,sdkconfig.video.qq.com",
+        "DOMAIN-SUFFIX,cdnimg.3g.qq.com",
+        "DOMAIN,amdcopen.m.taobao.com",
+        "DOMAIN-SUFFIX,amdc.m.taobao.com",
+        "DOMAIN-SUFFIX,amdcopen.m.taobao.com",
+        "DOMAIN,hybrid.miniapp.taobao.com",
+        "DOMAIN,vod.cn-shanghai.aliyuncs.com",
+        "DOMAIN,chat1.jd.com",
+        "DOMAIN,mapi.m.jd.com",
+        "DOMAIN-SUFFIX,httpdns.bilivideo.com",
+        "DOMAIN-SUFFIX,upos-sz-mirrorcos.bilivideo.com",
+        "DOMAIN-SUFFIX,upos-sz-static.bilivideo.com",
+        "DOMAIN,search.ixigua.com",
+        "DOMAIN,search3-search.ixigua.com",
+        "DOMAIN,search5-search-hl.ixigua.com",
+        "DOMAIN,search5-search.ixigua.com",
+        "DOMAIN,api5-normal-quic-lf.ixigua.com",
+        "DOMAIN,static-s.iqiyi.com",
+        "DOMAIN-SUFFIX,images.sohu.com",
+        "DOMAIN-SUFFIX,js.sohu.com"
       ]
     },
     "china": {
