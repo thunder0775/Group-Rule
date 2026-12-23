@@ -1,4 +1,5 @@
 # Group-Rule refactor: reject part 2/5
+DOMAIN-SUFFIX,data.batch-ajocampaignoutbound.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-caixa.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-campaignorchestrationva6prod1.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-doc.test.ajo.adobe.com
@@ -7237,9 +7238,11 @@ DOMAIN-SUFFIX,dqdwbo.ellamila.com
 DOMAIN-SUFFIX,dqecz.titan.fitness
 DOMAIN-SUFFIX,dqefxd.kaigoworker.jp
 DOMAIN-SUFFIX,dqeiwvlkvdqrdg.com
+DOMAIN-SUFFIX,dqeoclposlaqr.online
 DOMAIN-SUFFIX,dqeozccymwpqw.online
 DOMAIN-SUFFIX,dqfhxv.paulcamper.de
 DOMAIN-SUFFIX,dqfre.helloadorn.com
+DOMAIN-SUFFIX,dqgbdsnezxfaq.site
 DOMAIN-SUFFIX,dqgcbjxw.relazionisane.net
 DOMAIN-SUFFIX,dqgnr.dreamisfree.com
 DOMAIN-SUFFIX,dqgrr623c.com
@@ -8041,6 +8044,7 @@ DOMAIN-SUFFIX,dsydvb.com
 DOMAIN-SUFFIX,dsyfrh.com
 DOMAIN-SUFFIX,dsygrxfwrlatx.online
 DOMAIN-SUFFIX,dsyhha.com
+DOMAIN-SUFFIX,dsyloljtpfhsj.website
 DOMAIN-SUFFIX,dsyqua.com
 DOMAIN-SUFFIX,dsyred.dollarhobbyz.com
 DOMAIN-SUFFIX,dsysuf.com
@@ -8604,6 +8608,7 @@ DOMAIN-SUFFIX,dvvkov.agrieuro.de
 DOMAIN-SUFFIX,dvvv9ld5b0.com
 DOMAIN-SUFFIX,dvw22rk.c2dat.shop
 DOMAIN-SUFFIX,dvwkvo.atmarktrade.com
+DOMAIN-SUFFIX,dvwotgehcmhei.site
 DOMAIN-SUFFIX,dvwovxmqzrnsb.space
 DOMAIN-SUFFIX,dvwowtnmyluv4.cloudfront.net
 DOMAIN-SUFFIX,dvwrcpmeeozgq.site
@@ -9423,6 +9428,7 @@ DOMAIN-SUFFIX,e77lmzbqou0n-a.akamaihd.net
 DOMAIN-SUFFIX,e7a5b5e6-9c27-42ce-ad41-71c0dd885339.random.velpa.pl
 DOMAIN-SUFFIX,e7cod.com
 DOMAIN-SUFFIX,e7d104c4f5.com
+DOMAIN-SUFFIX,e7mbjepw1guexoit.rest
 DOMAIN-SUFFIX,e7x2ccuv9.com
 DOMAIN-SUFFIX,e8.xu95z5e87w5vl4vtozhervozqfbe3qj2v8b7.cyou
 DOMAIN-SUFFIX,e81j0an3d.com
@@ -13398,6 +13404,7 @@ DOMAIN-SUFFIX,etote.italic.com
 DOMAIN-SUFFIX,etouffehalutz.cyou
 DOMAIN-SUFFIX,etpay.edge41.testandtarget.omniture.com
 DOMAIN-SUFFIX,etphoneme.com
+DOMAIN-SUFFIX,etpnxjtrcieqi.site
 DOMAIN-SUFFIX,etqbrr.moreschi.it
 DOMAIN-SUFFIX,etqu.cn
 DOMAIN-SUFFIX,etr.casanovacoaching.de
@@ -15987,6 +15994,7 @@ DOMAIN-SUFFIX,fdbxvbmowcgxu.space
 DOMAIN-SUFFIX,fdcfbvikm.com
 DOMAIN-SUFFIX,fdcgobvx.searchmind.dk
 DOMAIN-SUFFIX,fdchhx.medipeel.co.kr
+DOMAIN-SUFFIX,fddjjtmhcnwsi.space
 DOMAIN-SUFFIX,fddmimp37.com
 DOMAIN-SUFFIX,fdetolgput.com
 DOMAIN-SUFFIX,fdf.awefweegfxwergexw.icu
@@ -16588,6 +16596,7 @@ DOMAIN-SUFFIX,fhvfsitoizvah.online
 DOMAIN-SUFFIX,fhvgpbmarnsjv.website
 DOMAIN-SUFFIX,fhvmf.apmex.com
 DOMAIN-SUFFIX,fhwnmuoe.danskehospitalsklovne.dk
+DOMAIN-SUFFIX,fhwtqmkkxqxfq.online
 DOMAIN-SUFFIX,fhxolhfopegyp.site
 DOMAIN-SUFFIX,fhxyofvlnthdu.site
 DOMAIN-SUFFIX,fhyatbab.in
@@ -18534,6 +18543,7 @@ DOMAIN-SUFFIX,forwardslashetc.com
 DOMAIN-SUFFIX,forworksyconus.com
 DOMAIN-SUFFIX,forzbv.agriconomie.be
 DOMAIN-SUFFIX,forzhemen.com
+DOMAIN-SUFFIX,fosjbopwndlgd.space
 DOMAIN-SUFFIX,foskbohuqbwbe.site
 DOMAIN-SUFFIX,fossilzero.com
 DOMAIN-SUFFIX,fotao9.com
@@ -22856,6 +22866,7 @@ DOMAIN-SUFFIX,glxrina.site
 DOMAIN-SUFFIX,glxsos.site
 DOMAIN-SUFFIX,glxta.site
 DOMAIN-SUFFIX,glxtest.site
+DOMAIN-SUFFIX,glycansanticuspappies.cfd
 DOMAIN-SUFFIX,glyhldvqiaive.online
 DOMAIN-SUFFIX,glymqvvctmdkx.site
 DOMAIN-SUFFIX,glyyfm.hansungmall.net
@@ -33527,6 +33538,7 @@ DOMAIN-SUFFIX,hkxehfiynztiu.website
 DOMAIN-SUFFIX,hkxkdpxlemboe.space
 DOMAIN-SUFFIX,hkyaazbddokub.site
 DOMAIN-SUFFIX,hkyhswnkqihmtl.com
+DOMAIN-SUFFIX,hkykkiazmhh.de
 DOMAIN-SUFFIX,hl.dyq.cn
 DOMAIN-SUFFIX,hl.hellolighthouse.com
 DOMAIN-SUFFIX,hl7r.5plvbq7lr8htg93vi1fgebtzczj.cyou
@@ -42090,6 +42102,7 @@ DOMAIN-SUFFIX,jme.jmesales.com
 DOMAIN-SUFFIX,jmeyer-bmw.net.mydays.de
 DOMAIN-SUFFIX,jmfbfjcsyqqth.online
 DOMAIN-SUFFIX,jmfgxq.vitalsleep.com
+DOMAIN-SUFFIX,jmfihsxofcjut.website
 DOMAIN-SUFFIX,jmfjw.paige.com
 DOMAIN-SUFFIX,jmforfxoetndf.online
 DOMAIN-SUFFIX,jmfpb.barefaced.com
@@ -42414,6 +42427,7 @@ DOMAIN-SUFFIX,joydztyaambgn.site
 DOMAIN-SUFFIX,joyfuldieback.com
 DOMAIN-SUFFIX,joyfulharbor.com
 DOMAIN-SUFFIX,joyfullybarn.com
+DOMAIN-SUFFIX,joyhkbopgmscu.website
 DOMAIN-SUFFIX,joyjak.st
 DOMAIN-SUFFIX,joyourself.com
 DOMAIN-SUFFIX,joyousbead.biz
@@ -44048,5 +44062,3 @@ DOMAIN-SUFFIX,kdluiznnaekvy.space
 DOMAIN-SUFFIX,kdlzhlzdielmy.site
 DOMAIN-SUFFIX,kdmizytjznodo.online
 DOMAIN-SUFFIX,kdmupcsngkdoz.website
-DOMAIN-SUFFIX,kdmyatytentionia.com
-DOMAIN-SUFFIX,kdnvieos.my
