@@ -16,7 +16,7 @@
     "shadowrocket": "rules/refactor/china.list",
     "xray": "geosite:gr-china",
     "policy": "DIRECT",
-    "count": 126028,
+    "count": 126029,
     "shadowrocket_parts": [
       "rules/refactor/china-1.list",
       "rules/refactor/china-2.list",

@@ -17,15 +17,15 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 399880,
-  "compiled_rule_count": 399869,
+  "source_rule_count": 399881,
+  "compiled_rule_count": 399870,
   "ignored_rule_count": 11,
   "ignored_by_type": {
     "IP-ASN": 11
   },
-  "geosite_size_bytes": 16496131,
+  "geosite_size_bytes": 16496149,
   "geoip_size_bytes": 2451411,
-  "geosite_sha256": "bed96884ed6585cccfc1433d536d3c7f59a68a0f8294e50189d2a9aa8032219c",
+  "geosite_sha256": "3dffa1151e09803a637330c2f18215d850b188e2f902fae3ac2e120481c1e5ee",
   "geoip_sha256": "61ad27647375e85bb5753fd2d6fa51d68835f6615aefc6561c75e132aef0daf4",
   "categories": {
     "gr-reject": {
@@ -45,25 +45,25 @@
     },
     "gr-china": {
       "source": "rules/refactor/china.list",
-      "source_rule_count": 126028,
-      "domain_rule_count": 111300,
+      "source_rule_count": 126029,
+      "domain_rule_count": 111301,
       "domain_by_type": {
-        "2": 111275,
+        "2": 111276,
         "3": 25
       },
       "ip_cidr_count": 14722,
-      "compiled_rule_count": 126022,
+      "compiled_rule_count": 126023,
       "ignored_rule_count": 6,
       "ignored_by_type": {
         "IP-ASN": 6
       },
       "ignored_rules": [
-        "rules/refactor/china.list:111302: IP-ASN,132203,no-resolve",
-        "rules/refactor/china.list:111303: IP-ASN,37963,no-resolve",
-        "rules/refactor/china.list:111304: IP-ASN,38365,no-resolve",
-        "rules/refactor/china.list:111305: IP-ASN,396986,no-resolve",
-        "rules/refactor/china.list:111306: IP-ASN,45090,no-resolve",
-        "rules/refactor/china.list:111307: IP-ASN,45102,no-resolve"
+        "rules/refactor/china.list:111303: IP-ASN,132203,no-resolve",
+        "rules/refactor/china.list:111304: IP-ASN,37963,no-resolve",
+        "rules/refactor/china.list:111305: IP-ASN,38365,no-resolve",
+        "rules/refactor/china.list:111306: IP-ASN,396986,no-resolve",
+        "rules/refactor/china.list:111307: IP-ASN,45090,no-resolve",
+        "rules/refactor/china.list:111308: IP-ASN,45102,no-resolve"
       ]
     },
     "gr-ai": {

@@ -1,12 +1,12 @@
 # Xray cannot route these Shadowrocket rule types equivalently.
 # URL-REGEX matches URLs, not only hosts; USER-AGENT is not a routing matcher.
 # Original .list files remain unchanged. These lines are reported, not converted.
-rules/refactor/china.list:111302: IP-ASN,132203,no-resolve
-rules/refactor/china.list:111303: IP-ASN,37963,no-resolve
-rules/refactor/china.list:111304: IP-ASN,38365,no-resolve
-rules/refactor/china.list:111305: IP-ASN,396986,no-resolve
-rules/refactor/china.list:111306: IP-ASN,45090,no-resolve
-rules/refactor/china.list:111307: IP-ASN,45102,no-resolve
+rules/refactor/china.list:111303: IP-ASN,132203,no-resolve
+rules/refactor/china.list:111304: IP-ASN,37963,no-resolve
+rules/refactor/china.list:111305: IP-ASN,38365,no-resolve
+rules/refactor/china.list:111306: IP-ASN,396986,no-resolve
+rules/refactor/china.list:111307: IP-ASN,45090,no-resolve
+rules/refactor/china.list:111308: IP-ASN,45102,no-resolve
 rules/refactor/proxy.list:53049: IP-ASN,211157,no-resolve
 rules/refactor/proxy.list:53050: IP-ASN,44907,no-resolve
 rules/refactor/proxy.list:53051: IP-ASN,59930,no-resolve
