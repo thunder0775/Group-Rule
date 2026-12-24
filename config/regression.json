@@ -523,35 +523,35 @@
     },
     {
       "domain": "appleid.apple.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "idmsa.apple.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "gsa.apple.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "account.apple.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "appleid.cdn-apple.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "icloud.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "www.icloud.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "gateway.icloud.com",
-      "expect": "ai"
+      "expect": "china"
     },
     {
       "domain": "paypal.com",
@@ -679,11 +679,11 @@
     },
     {
       "domain": "apple.com",
-      "expect": "proxy"
+      "expect": "china"
     },
     {
       "domain": "www.apple.com",
-      "expect": "proxy"
+      "expect": "china"
     },
     {
       "domain": "microsoft.com",
@@ -695,6 +695,38 @@
     },
     {
       "domain": "update.googleapis.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "weatherkit.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "cdn.apple-mapkit.com",
+      "expect": "china"
+    },
+    {
+      "domain": "apps.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "bag.itunes.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "init.ess.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "fmfmobile.icloud.com",
+      "expect": "china"
+    },
+    {
+      "domain": "facebook.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "instagram.com",
       "expect": "proxy"
     }
   ]
