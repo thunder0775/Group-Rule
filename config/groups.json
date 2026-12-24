@@ -380,7 +380,8 @@
         "IP-ASN,45102,no-resolve",
         "IP-ASN,396986,no-resolve",
         "IP-ASN,38365,no-resolve",
-        "DOMAIN-SUFFIX,wechatpay.cn"
+        "DOMAIN-SUFFIX,wechatpay.cn",
+        "DOMAIN-SUFFIX,sequoia.apple.com"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
