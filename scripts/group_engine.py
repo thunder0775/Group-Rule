@@ -514,9 +514,23 @@ def build_groups():
             kind = rule.split(",", 1)[0].strip().upper()
             if kind in ("URL-REGEX", "USER-AGENT"):
                 continue
+            # proxy 整段 TLD 与 FINAL 同策略，删之不改变走向，只减匹配量
+            if group == "proxy" and kind == "DOMAIN-SUFFIX" and "." not in rule.split(",", 1)[1].strip():
+                continue
             if kind in ("IP-CIDR", "IP-CIDR6", "IP-ASN") and not rule.rstrip().endswith("no-resolve"):
                 rule = rule.rstrip() + ",no-resolve"
             cleaned.add(rule)
+        # 组内去冗余：已被同组父后缀覆盖的子域名/子后缀删除，走向不变
+        suffixes = {r.split(",", 1)[1].strip().lower() for r in cleaned
+                    if r.split(",", 1)[0].strip().upper() == "DOMAIN-SUFFIX"}
+        def _covered(rule):
+            kind, _, value = rule.partition(",")
+            if kind.strip().upper() not in ("DOMAIN", "DOMAIN-SUFFIX"):
+                return False
+            labels = value.strip().lower().split(".")
+            return any(".".join(labels[i:]) in suffixes
+                       for i in range(1, len(labels) - 1))
+        cleaned = {r for r in cleaned if not _covered(r)}
         final[group] = sorted(cleaned)
         seen.update(groups[group])
     for group in gcfg["priority"]:
