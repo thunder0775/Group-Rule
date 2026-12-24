@@ -106,7 +106,9 @@
         "DOMAIN,baichuan-sdk.taobao.com",
         "DOMAIN,cdn.ynuf.aliapp.org",
         "DOMAIN-KEYWORD,ynuf.alipay.com",
-        "DOMAIN-SUFFIX,sofire.bdstatic.com"
+        "DOMAIN-SUFFIX,sofire.bdstatic.com",
+        "DOMAIN-SUFFIX,getui.com",
+        "DOMAIN-KEYWORD,getui"
       ]
     },
     "china": {
@@ -396,7 +398,15 @@
         "DOMAIN-SUFFIX,ocsp.apple.com",
         "DOMAIN-SUFFIX,ocsp2.apple.com",
         "DOMAIN-SUFFIX,captive.apple.com",
-        "DOMAIN-SUFFIX,updates.cdn-apple.com"
+        "DOMAIN-SUFFIX,updates.cdn-apple.com",
+        "DOMAIN-SUFFIX,jpush.cn",
+        "DOMAIN-SUFFIX,jpush.io",
+        "DOMAIN-SUFFIX,vivo.com.cn",
+        "DOMAIN-SUFFIX,swdist.apple.com",
+        "DOMAIN-SUFFIX,swcdn.apple.com",
+        "DOMAIN-SUFFIX,swscan.apple.com",
+        "DOMAIN-SUFFIX,mesu.apple.com",
+        "DOMAIN-SUFFIX,gdmf.apple.com"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
