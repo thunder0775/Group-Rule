@@ -719,7 +719,13 @@
         "DOMAIN-KEYWORD,twimg",
         "DOMAIN-KEYWORD,twitter",
         "DOMAIN-KEYWORD,whatsapp",
-        "DOMAIN-KEYWORD,youtube"
+        "DOMAIN-KEYWORD,youtube",
+        "DOMAIN-SUFFIX,apple.com",
+        "DOMAIN-SUFFIX,icloud.com",
+        "DOMAIN-SUFFIX,aaplimg.com",
+        "DOMAIN-SUFFIX,apple-mapkit.com",
+        "DOMAIN-SUFFIX,cdn-apple.com",
+        "DOMAIN-SUFFIX,mzstatic.com"
       ]
     }
   },
