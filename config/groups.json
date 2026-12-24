@@ -108,7 +108,31 @@
         "DOMAIN-KEYWORD,ynuf.alipay.com",
         "DOMAIN-SUFFIX,sofire.bdstatic.com",
         "DOMAIN-SUFFIX,getui.com",
-        "DOMAIN-KEYWORD,getui"
+        "DOMAIN-KEYWORD,getui",
+        "DOMAIN,connectivitycheck.gstatic.com",
+        "DOMAIN-SUFFIX,connectivitycheck.gstatic.com",
+        "DOMAIN,clients3.google.com",
+        "DOMAIN-SUFFIX,clients3.google.com",
+        "DOMAIN,time.windows.com",
+        "DOMAIN-SUFFIX,time.windows.com",
+        "DOMAIN-SUFFIX,location.microsoft.com",
+        "DOMAIN-SUFFIX,crl.microsoft.com",
+        "DOMAIN-SUFFIX,ctldl.windowsupdate.com",
+        "DOMAIN-SUFFIX,download.windowsupdate.com",
+        "DOMAIN-SUFFIX,windowsupdate.microsoft.com",
+        "DOMAIN,ocsp.digicert.com",
+        "DOMAIN-SUFFIX,ocsp.digicert.com",
+        "DOMAIN-SUFFIX,icloud.com",
+        "DOMAIN,oauth2.googleapis.com",
+        "DOMAIN-SUFFIX,oauth2.googleapis.com",
+        "DOMAIN,account.live.com",
+        "DOMAIN-SUFFIX,account.live.com",
+        "DOMAIN,login.microsoft.com",
+        "DOMAIN-SUFFIX,login.microsoft.com",
+        "DOMAIN,signup.live.com",
+        "DOMAIN-SUFFIX,signup.live.com",
+        "DOMAIN,accounts.youtube.com",
+        "DOMAIN-SUFFIX,accounts.youtube.com"
       ]
     },
     "china": {
@@ -408,7 +432,16 @@
         "DOMAIN-SUFFIX,mesu.apple.com",
         "DOMAIN-SUFFIX,gdmf.apple.com",
         "DOMAIN-SUFFIX,getui.com",
-        "DOMAIN-SUFFIX,getui.cn"
+        "DOMAIN-SUFFIX,getui.cn",
+        "DOMAIN,connectivitycheck.gstatic.com",
+        "DOMAIN,clients3.google.com",
+        "DOMAIN,time.windows.com",
+        "DOMAIN-SUFFIX,location.microsoft.com",
+        "DOMAIN-SUFFIX,crl.microsoft.com",
+        "DOMAIN-SUFFIX,ctldl.windowsupdate.com",
+        "DOMAIN-SUFFIX,download.windowsupdate.com",
+        "DOMAIN-SUFFIX,windowsupdate.microsoft.com",
+        "DOMAIN,ocsp.digicert.com"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
@@ -591,7 +624,13 @@
         "DOMAIN-SUFFIX,itigergrowtha.com",
         "DOMAIN-SUFFIX,gsa.apple.com",
         "DOMAIN-SUFFIX,account.apple.com",
-        "DOMAIN-SUFFIX,appleid.cdn-apple.com"
+        "DOMAIN-SUFFIX,appleid.cdn-apple.com",
+        "DOMAIN-SUFFIX,icloud.com",
+        "DOMAIN,oauth2.googleapis.com",
+        "DOMAIN,account.live.com",
+        "DOMAIN,login.microsoft.com",
+        "DOMAIN,signup.live.com",
+        "DOMAIN,accounts.youtube.com"
       ],
       "remove_rules": [
         "DOMAIN-KEYWORD,openai",
@@ -621,7 +660,7 @@
     "tiktok": {
       "policy": "住宅",
       "xray_tag": "gr-tiktok",
-      "min_count": 30,
+      "min_count": 20,
       "sources_note": [
         "compiled/tiktok (blackmatrix7 TikTok)"
       ],
@@ -638,7 +677,7 @@
     "proxy": {
       "policy": "优选",
       "xray_tag": "gr-proxy",
-      "min_count": 50000,
+      "min_count": 45000,
       "sources_note": [
         "compiled/global+social+gaming+shopping+developer+service+streaming 合并"
       ],
