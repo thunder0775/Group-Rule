@@ -406,7 +406,9 @@
         "DOMAIN-SUFFIX,swcdn.apple.com",
         "DOMAIN-SUFFIX,swscan.apple.com",
         "DOMAIN-SUFFIX,mesu.apple.com",
-        "DOMAIN-SUFFIX,gdmf.apple.com"
+        "DOMAIN-SUFFIX,gdmf.apple.com",
+        "DOMAIN-SUFFIX,getui.com",
+        "DOMAIN-SUFFIX,getui.cn"
       ],
       "remove_rules": [
         "DOMAIN-SUFFIX,futunn.com",
