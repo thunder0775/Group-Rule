@@ -6,9 +6,7 @@ DOMAIN,accounts.youtube.com
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,appleid.apple.com
 DOMAIN,copilot.microsoft.com
-DOMAIN,idmsa.apple.com
 DOMAIN,login.live.com
 DOMAIN,login.microsoft.com
 DOMAIN,login.microsoftonline.com
@@ -22,10 +20,8 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,signup.live.com
 DOMAIN-KEYWORD,generativelanguage
 DOMAIN-KEYWORD,openaicom-api
-DOMAIN-SUFFIX,account.apple.com
 DOMAIN-SUFFIX,anthropic.auth0.com
 DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,appleid.cdn-apple.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.com
@@ -75,7 +71,6 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,gsa.apple.com
 DOMAIN-SUFFIX,heygen.com
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,htx.com
@@ -83,7 +78,6 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hulu.com
 DOMAIN-SUFFIX,huobi.com
 DOMAIN-SUFFIX,huobi.pro
-DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigergrowth.com

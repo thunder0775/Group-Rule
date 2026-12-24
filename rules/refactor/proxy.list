@@ -20,6 +20,7 @@ DOMAIN,angle.com.tw
 DOMAIN,api-esp-ap.piano.io
 DOMAIN,api-eu.mixpanel.com
 DOMAIN,api-p.videomarket.jp
+DOMAIN,api-siri-prod.apple.com
 DOMAIN,api.allorigins.win
 DOMAIN,api.crashguard.me
 DOMAIN,api.dicebear.com
@@ -842,6 +843,8 @@ DOMAIN,gohugo.io
 DOMAIN,gravatar.cat.net
 DOMAIN,gravatar.tapglb.com
 DOMAIN,gtranslate.io
+DOMAIN,guzzoni-apple-com.v.aaplimg.com
+DOMAIN,guzzoni.apple.com
 DOMAIN,h-netflix.online-metrix.net
 DOMAIN,hawky.pcgamer.com
 DOMAIN,hb4bbbbb.pmhcjk.com
@@ -1292,6 +1295,7 @@ DOMAIN,pool.jortage.com
 DOMAIN,prettier.io
 DOMAIN,previews.fleek.co
 DOMAIN,pro2-ui-assets-s3-fy.myportfolio.com
+DOMAIN,probe.siri.apple.com
 DOMAIN,prod-images.rippling.com
 DOMAIN,proxy.beyondwords.io
 DOMAIN,proxy.csidetm.com
@@ -1416,6 +1420,9 @@ DOMAIN,searchserverapi.com
 DOMAIN,seccdn.libravatar.org
 DOMAIN,secure-res.craft.do
 DOMAIN,secure.beer7live.com
+DOMAIN,seed-sequoia.siri.apple.com
+DOMAIN,seed-swallow.siri.apple.com
+DOMAIN,seed.siri.apple.com
 DOMAIN,sentry.ainopara.com
 DOMAIN,seo-wp.airdroid.com
 DOMAIN,service-icons.zeabur.com
@@ -1643,6 +1650,8 @@ DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,stream.mux.com
 DOMAIN,sub.creamycake.org
 DOMAIN,supercell.helpshift.com
+DOMAIN,swallow-apple-com.v.aaplimg.com
+DOMAIN,swallow.apple.com
 DOMAIN,swan.prod.merch.vpsvc.com
 DOMAIN,sync.getpublica.com
 DOMAIN,t.betterstack.com
@@ -4051,7 +4060,6 @@ DOMAIN-SUFFIX,aalah.me
 DOMAIN-SUFFIX,aamacau.com
 DOMAIN-SUFFIX,aapks.com
 DOMAIN-SUFFIX,aapl.tw
-DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,aaread.club
 DOMAIN-SUFFIX,aarestaurantsupply.com
 DOMAIN-SUFFIX,aavbook.club
@@ -5604,6 +5612,7 @@ DOMAIN-SUFFIX,amnyemachen.org
 DOMAIN-SUFFIX,amodoll.com
 DOMAIN-SUFFIX,amourangels.com
 DOMAIN-SUFFIX,amoyshare.com
+DOMAIN-SUFFIX,amp-api-updates.apps.apple.com
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,amp1.xxxy.biz
 DOMAIN-SUFFIX,amphibious.ca
@@ -6108,11 +6117,11 @@ DOMAIN-SUFFIX,apple-hk.com
 DOMAIN-SUFFIX,apple-imac.com
 DOMAIN-SUFFIX,apple-inc.net
 DOMAIN-SUFFIX,apple-livephotoskit.com
-DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-online.com
 DOMAIN-SUFFIX,apple-pay.com
 DOMAIN-SUFFIX,apple-pay.rs
 DOMAIN-SUFFIX,apple-pay.wang
+DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-store.net
 DOMAIN-SUFFIX,apple-store.wang
 DOMAIN-SUFFIX,apple-studies.com
@@ -6136,7 +6145,6 @@ DOMAIN-SUFFIX,apple.co.mz
 DOMAIN-SUFFIX,apple.co.nz
 DOMAIN-SUFFIX,apple.co.th
 DOMAIN-SUFFIX,apple.co.uk
-DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.af
 DOMAIN-SUFFIX,apple.com.au
 DOMAIN-SUFFIX,apple.com.bo
@@ -7595,6 +7603,7 @@ DOMAIN-SUFFIX,badxnxx.com
 DOMAIN-SUFFIX,bae.com.ar
 DOMAIN-SUFFIX,baeb.com
 DOMAIN-SUFFIX,bafta.org
+DOMAIN-SUFFIX,bag.itunes.apple.com
 DOMAIN-SUFFIX,bahai.us
 DOMAIN-SUFFIX,bahaiprayers.org
 DOMAIN-SUFFIX,bahamut.com.tw
@@ -11300,7 +11309,6 @@ DOMAIN-SUFFIX,cdinesh.in
 DOMAIN-SUFFIX,cdjp.org
 DOMAIN-SUFFIX,cdkworkshop.com
 DOMAIN-SUFFIX,cdmatech.com
-DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,cdn-centaurus.com
 DOMAIN-SUFFIX,cdn-cookieyes.com
 DOMAIN-SUFFIX,cdn-one.com
@@ -14088,6 +14096,7 @@ DOMAIN-SUFFIX,demonoid.is
 DOMAIN-SUFFIX,demonware.net
 DOMAIN-SUFFIX,demoprint.com
 DOMAIN-SUFFIX,demosisto.hk
+DOMAIN-SUFFIX,demosystems-assets.cdn-apple.com
 DOMAIN-SUFFIX,den.b0ne.com
 DOMAIN-SUFFIX,den.xxxy.biz
 DOMAIN-SUFFIX,dena.com
@@ -14234,6 +14243,8 @@ DOMAIN-SUFFIX,dev.fennel-lang.org
 DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,devcon.org
 DOMAIN-SUFFIX,developer-advisor.com
+DOMAIN-SUFFIX,developer.apple.com
+DOMAIN-SUFFIX,developerservices2.apple.com
 DOMAIN-SUFFIX,developria.com
 DOMAIN-SUFFIX,deversifi.com
 DOMAIN-SUFFIX,devgpt.com
@@ -14881,6 +14892,7 @@ DOMAIN-SUFFIX,doh.angry.im
 DOMAIN-SUFFIX,doh.buzz
 DOMAIN-SUFFIX,doh.datahata.by
 DOMAIN-SUFFIX,doh.disconnect.app
+DOMAIN-SUFFIX,doh.dns.apple.com
 DOMAIN-SUFFIX,doh.ffmuc.net
 DOMAIN-SUFFIX,doh.futa.gg
 DOMAIN-SUFFIX,doh.immerda.ch
@@ -21170,6 +21182,8 @@ DOMAIN-SUFFIX,gshow.com
 DOMAIN-SUFFIX,gshow.com.br
 DOMAIN-SUFFIX,gslink.us
 DOMAIN-SUFFIX,gspace.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com
 DOMAIN-SUFFIX,gsrc.io
 DOMAIN-SUFFIX,gstatic-cn.com
 DOMAIN-SUFFIX,gstatic.com
@@ -31956,6 +31970,7 @@ DOMAIN-SUFFIX,newrail.skywang.xyz
 DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,newrepublic.com
 DOMAIN-SUFFIX,news-24.fr
+DOMAIN-SUFFIX,news-edge.apple.com
 DOMAIN-SUFFIX,news-postseven.com
 DOMAIN-SUFFIX,news-us.org
 DOMAIN-SUFFIX,news.abs-cbn.com
@@ -31968,6 +31983,7 @@ DOMAIN-SUFFIX,news.de
 DOMAIN-SUFFIX,news.gallup.com
 DOMAIN-SUFFIX,news.godsdirectcontact.net
 DOMAIN-SUFFIX,news.housefun.com.tw
+DOMAIN-SUFFIX,news.iadsdk.apple.com
 DOMAIN-SUFFIX,news.kcij.org
 DOMAIN-SUFFIX,news.laborinfocn.com
 DOMAIN-SUFFIX,news.livedoor.com
@@ -35117,6 +35133,7 @@ DOMAIN-SUFFIX,play-bmm.shop
 DOMAIN-SUFFIX,play-bmmer.buzz
 DOMAIN-SUFFIX,play.54647gameshop.com
 DOMAIN-SUFFIX,play.easecation.net
+DOMAIN-SUFFIX,play.itunes.apple.com
 DOMAIN-SUFFIX,play.pl
 DOMAIN-SUFFIX,play4free.com
 DOMAIN-SUFFIX,playads.jp
@@ -35142,6 +35159,7 @@ DOMAIN-SUFFIX,playfabapi.com
 DOMAIN-SUFFIX,playfamily.ru
 DOMAIN-SUFFIX,playforceone.com
 DOMAIN-SUFFIX,playgroundai.com
+DOMAIN-SUFFIX,playgrounds-cdn.apple.com
 DOMAIN-SUFFIX,playgwent.com
 DOMAIN-SUFFIX,playhearthstone.com
 DOMAIN-SUFFIX,playmarket-for-pc.com
@@ -35240,12 +35258,14 @@ DOMAIN-SUFFIX,pocomu.com
 DOMAIN-SUFFIX,pocucn.com
 DOMAIN-SUFFIX,podbean.com
 DOMAIN-SUFFIX,podbooks.tw
+DOMAIN-SUFFIX,podcast.apple.com
 DOMAIN-SUFFIX,podcast.co
 DOMAIN-SUFFIX,podcast.ru
 DOMAIN-SUFFIX,podcastaddict.com
 DOMAIN-SUFFIX,podcastapp.io
 DOMAIN-SUFFIX,podcastranking.jp
 DOMAIN-SUFFIX,podcasts-online.org
+DOMAIN-SUFFIX,podcasts.apple.com
 DOMAIN-SUFFIX,podchaser.com
 DOMAIN-SUFFIX,poddtoppen.se
 DOMAIN-SUFFIX,podictionary.com
@@ -37432,6 +37452,7 @@ DOMAIN-SUFFIX,reggianimacchine.it
 DOMAIN-SUFFIX,region1.app-measurement.com
 DOMAIN-SUFFIX,regionalheute.de
 DOMAIN-SUFFIX,regiongold.com
+DOMAIN-SUFFIX,register.appattest.apple.com
 DOMAIN-SUFFIX,registercitizen.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
@@ -42914,6 +42935,7 @@ DOMAIN-SUFFIX,timesofindia.indiatimes.com
 DOMAIN-SUFFIX,timesofoman.com
 DOMAIN-SUFFIX,timesonline.co.uk
 DOMAIN-SUFFIX,timestalks.com
+DOMAIN-SUFFIX,timestamp.apple.com
 DOMAIN-SUFFIX,timetoast.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com

@@ -9860,6 +9860,7 @@ DOMAIN-SUFFIX,aamgame.net
 DOMAIN-SUFFIX,aamsmart.com
 DOMAIN-SUFFIX,aanroute.net
 DOMAIN-SUFFIX,aapinche.org
+DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,aardio.com
 DOMAIN-SUFFIX,aaronlam.xyz
 DOMAIN-SUFFIX,aaspt.net
@@ -12557,7 +12558,6 @@ DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,api-expo.com
 DOMAIN-SUFFIX,api-forwards.com
 DOMAIN-SUFFIX,api-m.com
-DOMAIN-SUFFIX,api-siri-prod.apple.com
 DOMAIN-SUFFIX,api-vod-qcloud.com
 DOMAIN-SUFFIX,api.anythinktech.com
 DOMAIN-SUFFIX,apiairasia.com
@@ -12675,6 +12675,8 @@ DOMAIN-SUFFIX,appkefu.com
 DOMAIN-SUFFIX,applausefz.com
 DOMAIN-SUFFIX,apple-corer.com
 DOMAIN-SUFFIX,apple-icloud.cn
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple110.com
 DOMAIN-SUFFIX,apple114.com
@@ -18833,7 +18835,6 @@ DOMAIN-SUFFIX,cappdr.org
 DOMAIN-SUFFIX,caps-china.org
 DOMAIN-SUFFIX,capsuleshanghai.com
 DOMAIN-SUFFIX,captain-cro.com
-DOMAIN-SUFFIX,captive.apple.com
 DOMAIN-SUFFIX,capturetheflag.fun
 DOMAIN-SUFFIX,capvision.com
 DOMAIN-SUFFIX,capwhale.com
@@ -19620,6 +19621,7 @@ DOMAIN-SUFFIX,cdmgiml.com
 DOMAIN-SUFFIX,cdmhwh.com
 DOMAIN-SUFFIX,cdmjwater.com
 DOMAIN-SUFFIX,cdms-china.com
+DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,cdn-build.com
 DOMAIN-SUFFIX,cdn-build.net
 DOMAIN-SUFFIX,cdn-cba.com
@@ -28266,7 +28268,6 @@ DOMAIN-SUFFIX,dehuigroup.com
 DOMAIN-SUFFIX,dehuisk.com
 DOMAIN-SUFFIX,dehuiyuan.com
 DOMAIN-SUFFIX,deifgs.com
-DOMAIN-SUFFIX,dejavu.apple.com
 DOMAIN-SUFFIX,dejiart.com
 DOMAIN-SUFFIX,dejiplaza.com
 DOMAIN-SUFFIX,dekeego.com
@@ -37167,7 +37168,6 @@ DOMAIN-SUFFIX,gdlz.com
 DOMAIN-SUFFIX,gdmagam.com
 DOMAIN-SUFFIX,gdmain.com
 DOMAIN-SUFFIX,gdmca.org
-DOMAIN-SUFFIX,gdmf.apple.com
 DOMAIN-SUFFIX,gdmhjjt.com
 DOMAIN-SUFFIX,gdmia.com
 DOMAIN-SUFFIX,gdminda.com
@@ -39248,7 +39248,6 @@ DOMAIN-SUFFIX,gryw666.com
 DOMAIN-SUFFIX,grzmz.com
 DOMAIN-SUFFIX,grzq.com
 DOMAIN-SUFFIX,gs-cdn.com
-DOMAIN-SUFFIX,gs-loc.apple.com
 DOMAIN-SUFFIX,gs090.com
 DOMAIN-SUFFIX,gs12122.com
 DOMAIN-SUFFIX,gs14.com
@@ -40059,7 +40058,6 @@ DOMAIN-SUFFIX,guzhenm.com
 DOMAIN-SUFFIX,guzhongtrade.com
 DOMAIN-SUFFIX,guzuci.com
 DOMAIN-SUFFIX,guzwiayz.com
-DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,gvg-redsun.com
 DOMAIN-SUFFIX,gvgoo.com
 DOMAIN-SUFFIX,gvi-tech.com
@@ -42013,6 +42011,3 @@ DOMAIN-SUFFIX,gz-ltjx.com
 DOMAIN-SUFFIX,gz-mrt.com
 DOMAIN-SUFFIX,gz-notary.com
 DOMAIN-SUFFIX,gz-shanguang.com
-DOMAIN-SUFFIX,gz-spi.com
-DOMAIN-SUFFIX,gz-tencentclb.cloud
-DOMAIN-SUFFIX,gz-tencentclb.com
