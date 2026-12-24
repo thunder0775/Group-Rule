@@ -1,4 +1,5 @@
 # Group-Rule refactor: reject part 2/5
+DOMAIN-SUFFIX,data.batch-telefonica.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-uhg.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ulta.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-wunderman.test.ajo.adobe.com
@@ -21818,7 +21819,6 @@ DOMAIN-SUFFIX,gettitachef-ss.olladeals.com
 DOMAIN-SUFFIX,gettopup.com
 DOMAIN-SUFFIX,gettraffnews.com
 DOMAIN-SUFFIX,gettubetv.com
-DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,getupcholeic.cyou
 DOMAIN-SUFFIX,getvistafocus-ss.checkoutera.com
