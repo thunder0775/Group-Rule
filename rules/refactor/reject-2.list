@@ -1,4 +1,6 @@
 # Group-Rule refactor: reject part 2/5
+DOMAIN-SUFFIX,data.batch-prog1.test.ajo.adobe.com
+DOMAIN-SUFFIX,data.batch-telefonica.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-uhg.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-ulta.test.ajo.adobe.com
 DOMAIN-SUFFIX,data.batch-wunderman.test.ajo.adobe.com
@@ -6270,6 +6272,7 @@ DOMAIN-SUFFIX,dkkm83qokh.com
 DOMAIN-SUFFIX,dkkmuz.bluebungalow.co.nz
 DOMAIN-SUFFIX,dkkqqhonowers.site
 DOMAIN-SUFFIX,dklbedash.com
+DOMAIN-SUFFIX,dklhxgtzucouu.website
 DOMAIN-SUFFIX,dkljj.eikonikos.com
 DOMAIN-SUFFIX,dklnp.josephshook.com
 DOMAIN-SUFFIX,dkm6b5q0h53z4.cloudfront.net
@@ -13212,6 +13215,7 @@ DOMAIN-SUFFIX,estclhkzegrik.space
 DOMAIN-SUFFIX,estcp.vibekayaks.ca
 DOMAIN-SUFFIX,esteelauderanr.net.mydays.de
 DOMAIN-SUFFIX,esteemfurytooth.com
+DOMAIN-SUFFIX,esterosolefin.com
 DOMAIN-SUFFIX,esthcue.qpon
 DOMAIN-SUFFIX,estiques.com
 DOMAIN-SUFFIX,estivaltomato.shop
@@ -20416,6 +20420,7 @@ DOMAIN-SUFFIX,g3m92egwo.com
 DOMAIN-SUFFIX,g4blin.ru
 DOMAIN-SUFFIX,g4d2cox74f.com
 DOMAIN-SUFFIX,g4dgp989f.com
+DOMAIN-SUFFIX,g4e4yybrgcvruzlp.cfd
 DOMAIN-SUFFIX,g4ggn42.mjlvchrphen86vgx3fwq.cyou
 DOMAIN-SUFFIX,g4m34qfnqz8qtqkyrmpcpokql.rest
 DOMAIN-SUFFIX,g4news.biz
@@ -21620,6 +21625,7 @@ DOMAIN-SUFFIX,gerbil.lespetitsbots.com
 DOMAIN-SUFFIX,gerbil.meenit.com
 DOMAIN-SUFFIX,gerdvsvshbsgg.online
 DOMAIN-SUFFIX,gereklufahdkb.online
+DOMAIN-SUFFIX,gergdsbjhpvan.site
 DOMAIN-SUFFIX,gerimpigfoot.com
 DOMAIN-SUFFIX,gerland.ol.fr
 DOMAIN-SUFFIX,germaniavid.com
@@ -24514,6 +24520,7 @@ DOMAIN-SUFFIX,greatdexchange.com
 DOMAIN-SUFFIX,greatkitten.biz
 DOMAIN-SUFFIX,greatlifebargains2024.com
 DOMAIN-SUFFIX,greatpuppydogs.com
+DOMAIN-SUFFIX,greatroad.me
 DOMAIN-SUFFIX,greatroad.pro
 DOMAIN-SUFFIX,greatvay.xyz
 DOMAIN-SUFFIX,greatviews.de
@@ -31716,6 +31723,7 @@ DOMAIN-SUFFIX,hakamwahwah.com
 DOMAIN-SUFFIX,hakbgofalvjbs.space
 DOMAIN-SUFFIX,hakeemjobarbe.cyou
 DOMAIN-SUFFIX,hakerzy.net
+DOMAIN-SUFFIX,hakgwoliuzcmq.site
 DOMAIN-SUFFIX,hakluqornnp.in
 DOMAIN-SUFFIX,haktrs.nationalpen.co.uk
 DOMAIN-SUFFIX,hakuba.janis.or.jp
@@ -35227,6 +35235,7 @@ DOMAIN-SUFFIX,hxwpmqeetodij.online
 DOMAIN-SUFFIX,hxxhqf.luxusferienhaus.de
 DOMAIN-SUFFIX,hxxhwe.nextdealshop.com
 DOMAIN-SUFFIX,hxxxmvri.ebroauto.bg
+DOMAIN-SUFFIX,hxyctgtkzoraz.site
 DOMAIN-SUFFIX,hxyzkpzzbzekl.site
 DOMAIN-SUFFIX,hxzjiz.msckreuzfahrten.at
 DOMAIN-SUFFIX,hy.6wvbolpy598ilbnoj1ocgxwqq6k178jj.cyou
@@ -42033,6 +42042,7 @@ DOMAIN-SUFFIX,jkmoef.vestcasa.com.br
 DOMAIN-SUFFIX,jknarp.kakaku.com
 DOMAIN-SUFFIX,jknfb.memoi.com
 DOMAIN-SUFFIX,jknkhhrjglcsh.site
+DOMAIN-SUFFIX,jknvpcojupygi.space
 DOMAIN-SUFFIX,jkoap.apotekarski-vodic.com
 DOMAIN-SUFFIX,jkocuhxama.in
 DOMAIN-SUFFIX,jkodbweyhuhis.online
@@ -42683,6 +42693,7 @@ DOMAIN-SUFFIX,jrkihvllezsla.space
 DOMAIN-SUFFIX,jrkziw.pystravel.vn
 DOMAIN-SUFFIX,jrmmekdihiivp.site
 DOMAIN-SUFFIX,jrmmn.fuego.io
+DOMAIN-SUFFIX,jrmsrfejsbdvx.space
 DOMAIN-SUFFIX,jrnjcrgmiyzty.website
 DOMAIN-SUFFIX,jrnplooafwfjn.space
 DOMAIN-SUFFIX,jrnsiqvkusmol.site
@@ -44059,8 +44070,3 @@ DOMAIN-SUFFIX,kdfmxpdsstyfo.online
 DOMAIN-SUFFIX,kdfthimcxottk.online
 DOMAIN-SUFFIX,kdfxyazua.com
 DOMAIN-SUFFIX,kdg7d.mentor-strategii.pl
-DOMAIN-SUFFIX,kdhgwxwkpbxbf.site
-DOMAIN-SUFFIX,kdhhpgbbnfgwl.online
-DOMAIN-SUFFIX,kdhjzc.pmdbeauty.com
-DOMAIN-SUFFIX,kdhmzv.oculosmeninaflor.com.br
-DOMAIN-SUFFIX,kdhndfhje.snusdiscount.dk
