@@ -12567,6 +12567,7 @@ DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,api-expo.com
 DOMAIN-SUFFIX,api-forwards.com
 DOMAIN-SUFFIX,api-m.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
 DOMAIN-SUFFIX,api-vod-qcloud.com
 DOMAIN-SUFFIX,api.anythinktech.com
 DOMAIN-SUFFIX,apiairasia.com
@@ -40066,6 +40067,7 @@ DOMAIN-SUFFIX,guzhenm.com
 DOMAIN-SUFFIX,guzhongtrade.com
 DOMAIN-SUFFIX,guzuci.com
 DOMAIN-SUFFIX,guzwiayz.com
+DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,gvg-redsun.com
 DOMAIN-SUFFIX,gvgoo.com
 DOMAIN-SUFFIX,gvi-tech.com
@@ -42013,4 +42015,3 @@ DOMAIN-SUFFIX,gz-hipower.com
 DOMAIN-SUFFIX,gz-huayuan.com
 DOMAIN-SUFFIX,gz-hz.com
 DOMAIN-SUFFIX,gz-julong.com
-DOMAIN-SUFFIX,gz-junan.com
