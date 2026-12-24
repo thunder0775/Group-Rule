@@ -1,29 +1,20 @@
 # Group-Rule refactor: china part 1/3
 DOMAIN,auth.wosms.cn
-DOMAIN,config.cmpassport.com
+DOMAIN,clients3.google.com
+DOMAIN,connectivitycheck.gstatic.com
 DOMAIN,csgo.wmsj.cn
-DOMAIN,dl.steam.clngaa.com
-DOMAIN,dl.steam.ksyna.com
 DOMAIN,dota2.wmsj.cn
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
-DOMAIN,enrichgw.10010.com
-DOMAIN,gstore.val.manlaxy.com
 DOMAIN,hmrz.wo.cn
 DOMAIN,id.mail.wo.cn
-DOMAIN,log.cmpassport.com
 DOMAIN,mdn.open.wo.cn
-DOMAIN,nishub1.10010.com
+DOMAIN,ocsp.digicert.com
 DOMAIN,opencloud.wostore.cn
-DOMAIN,st.dl.bscstorage.net
-DOMAIN,st.dl.eccdnx.com
 DOMAIN,st.dl.pinyuncloud.com
 DOMAIN,steampipe.steamcontent.tnkjmec.com
-DOMAIN,steampowered.com.8686c.com
-DOMAIN,steamstatic.com.8686c.com
+DOMAIN,time.windows.com
 DOMAIN,wmsjsteam.com
-DOMAIN,xz.pphimalayanrt.com
-DOMAIN,ye.dun.163yun.com
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -10286,7 +10277,6 @@ DOMAIN-SUFFIX,ads66.com
 DOMAIN-SUFFIX,adsalecdn.com
 DOMAIN-SUFFIX,adsalecprj.com
 DOMAIN-SUFFIX,adsctl.com
-DOMAIN-SUFFIX,adsense.google.cn
 DOMAIN-SUFFIX,adseye.com
 DOMAIN-SUFFIX,adseyeservice.com
 DOMAIN-SUFFIX,adsfancy.com
@@ -12700,7 +12690,6 @@ DOMAIN-SUFFIX,applepopo.com
 DOMAIN-SUFFIX,appletuan.com
 DOMAIN-SUFFIX,applex.net
 DOMAIN-SUFFIX,applezhang.com
-DOMAIN-SUFFIX,applicationinsights.azure.cn
 DOMAIN-SUFFIX,applinzi.com
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,applogo.net
@@ -19796,7 +19785,6 @@ DOMAIN-SUFFIX,cdnyt69.com
 DOMAIN-SUFFIX,cdnyyds999.com
 DOMAIN-SUFFIX,cdoers.com
 DOMAIN-SUFFIX,cdpgroupltd.com
-DOMAIN-SUFFIX,cdphcm.sony.com.cn
 DOMAIN-SUFFIX,cdqcnt.com
 DOMAIN-SUFFIX,cdqcp.com
 DOMAIN-SUFFIX,cdqcw.net
@@ -25913,6 +25901,7 @@ DOMAIN-SUFFIX,crisydney.com
 DOMAIN-SUFFIX,criwashington.com
 DOMAIN-SUFFIX,crjfw.com
 DOMAIN-SUFFIX,crl.alphassl.com
+DOMAIN-SUFFIX,crl.microsoft.com
 DOMAIN-SUFFIX,crl2.alphassl.com
 DOMAIN-SUFFIX,crlf0710.com
 DOMAIN-SUFFIX,crlg.com
@@ -26380,6 +26369,7 @@ DOMAIN-SUFFIX,ctkon.com
 DOMAIN-SUFFIX,ctkq.com
 DOMAIN-SUFFIX,ctlcdn.com
 DOMAIN-SUFFIX,ctlcdn.net
+DOMAIN-SUFFIX,ctldl.windowsupdate.com
 DOMAIN-SUFFIX,ctlife.tv
 DOMAIN-SUFFIX,ctma.net
 DOMAIN-SUFFIX,ctmcq.com
@@ -27982,8 +27972,6 @@ DOMAIN-SUFFIX,dcmagcn.com
 DOMAIN-SUFFIX,dcmap.deploy.akamai.com
 DOMAIN-SUFFIX,dcmap2.deploy.akamai.com
 DOMAIN-SUFFIX,dcmk17.com
-DOMAIN-SUFFIX,dcn01.ps4.update.playstation.net
-DOMAIN-SUFFIX,dcn01.ps5.update.playstation.net
 DOMAIN-SUFFIX,dcpc.com
 DOMAIN-SUFFIX,dcpfb.com
 DOMAIN-SUFFIX,dcqsq.com
@@ -29591,7 +29579,6 @@ DOMAIN-SUFFIX,dns-dns.net
 DOMAIN-SUFFIX,dns-sky.com
 DOMAIN-SUFFIX,dns-url.com
 DOMAIN-SUFFIX,dns-waf.com
-DOMAIN-SUFFIX,dns.alidns.com
 DOMAIN-SUFFIX,dns.com
 DOMAIN-SUFFIX,dns.pub
 DOMAIN-SUFFIX,dns002.com
@@ -30217,6 +30204,7 @@ DOMAIN-SUFFIX,downjoy.com
 DOMAIN-SUFFIX,downke.com
 DOMAIN-SUFFIX,downkr.com
 DOMAIN-SUFFIX,downkuai.com
+DOMAIN-SUFFIX,download.windowsupdate.com
 DOMAIN-SUFFIX,downloads.ltd
 DOMAIN-SUFFIX,downok.com
 DOMAIN-SUFFIX,downos.com
@@ -39266,7 +39254,6 @@ DOMAIN-SUFFIX,gs12122.com
 DOMAIN-SUFFIX,gs14.com
 DOMAIN-SUFFIX,gs1cn.org
 DOMAIN-SUFFIX,gs2-geo.psn.akadns99.net
-DOMAIN-SUFFIX,gs2.ww.prod.dl.playstation.net
 DOMAIN-SUFFIX,gs307.com
 DOMAIN-SUFFIX,gs6699.com
 DOMAIN-SUFFIX,gsadds.com
@@ -39345,7 +39332,6 @@ DOMAIN-SUFFIX,gsstic.com
 DOMAIN-SUFFIX,gsstock.com
 DOMAIN-SUFFIX,gsstsdgs.com
 DOMAIN-SUFFIX,gsswtz.com
-DOMAIN-SUFFIX,gst.prod.dl.playstation.net
 DOMAIN-SUFFIX,gstarcad.com
 DOMAIN-SUFFIX,gstonegames.com
 DOMAIN-SUFFIX,gstsz.com
@@ -42022,3 +42008,11 @@ DOMAIN-SUFFIX,gz-huayuan.com
 DOMAIN-SUFFIX,gz-hz.com
 DOMAIN-SUFFIX,gz-julong.com
 DOMAIN-SUFFIX,gz-junan.com
+DOMAIN-SUFFIX,gz-lodihair.com
+DOMAIN-SUFFIX,gz-ltjx.com
+DOMAIN-SUFFIX,gz-mrt.com
+DOMAIN-SUFFIX,gz-notary.com
+DOMAIN-SUFFIX,gz-shanguang.com
+DOMAIN-SUFFIX,gz-spi.com
+DOMAIN-SUFFIX,gz-tencentclb.cloud
+DOMAIN-SUFFIX,gz-tencentclb.com

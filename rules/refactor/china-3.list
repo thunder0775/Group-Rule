@@ -1,10 +1,4 @@
 # Group-Rule refactor: china part 3/3
-DOMAIN-SUFFIX,sperogenix.com
-DOMAIN-SUFFIX,spfbiotech.com
-DOMAIN-SUFFIX,spforum.net
-DOMAIN-SUFFIX,spfosd.com
-DOMAIN-SUFFIX,spg-ls.com
-DOMAIN-SUFFIX,spgacmotorsc.com
 DOMAIN-SUFFIX,spgcw.com
 DOMAIN-SUFFIX,spgykj.com
 DOMAIN-SUFFIX,sph00852.com
@@ -9126,7 +9120,6 @@ DOMAIN-SUFFIX,vuejs.press
 DOMAIN-SUFFIX,vuepush.com
 DOMAIN-SUFFIX,vuevideo.net
 DOMAIN-SUFFIX,vulbox.com
-DOMAIN-SUFFIX,vulcan.dl.playstation.net
 DOMAIN-SUFFIX,vulrange.com
 DOMAIN-SUFFIX,vultrcn.com
 DOMAIN-SUFFIX,vultrvps.com
@@ -11533,6 +11526,7 @@ DOMAIN-SUFFIX,windows10zj.com
 DOMAIN-SUFFIX,windows11.pro
 DOMAIN-SUFFIX,windows7en.com
 DOMAIN-SUFFIX,windowstool.net
+DOMAIN-SUFFIX,windowsupdate.microsoft.com
 DOMAIN-SUFFIX,windowszj.com
 DOMAIN-SUFFIX,windpayer.com
 DOMAIN-SUFFIX,winds.red

@@ -1,12 +1,4 @@
 # Group-Rule refactor: china part 2/3
-DOMAIN-SUFFIX,gz-lodihair.com
-DOMAIN-SUFFIX,gz-ltjx.com
-DOMAIN-SUFFIX,gz-mrt.com
-DOMAIN-SUFFIX,gz-notary.com
-DOMAIN-SUFFIX,gz-shanguang.com
-DOMAIN-SUFFIX,gz-spi.com
-DOMAIN-SUFFIX,gz-tencentclb.cloud
-DOMAIN-SUFFIX,gz-tencentclb.com
 DOMAIN-SUFFIX,gz-tencentclb.net
 DOMAIN-SUFFIX,gz-tencentclb.work
 DOMAIN-SUFFIX,gz-wx.com
@@ -19781,7 +19773,6 @@ DOMAIN-SUFFIX,lkkcdn.com
 DOMAIN-SUFFIX,lkkdesign.com
 DOMAIN-SUFFIX,lkker.com
 DOMAIN-SUFFIX,lkme.cc
-DOMAIN-SUFFIX,lknovel.lightnovel.cn
 DOMAIN-SUFFIX,lknvcti.com
 DOMAIN-SUFFIX,lkong.com
 DOMAIN-SUFFIX,lkong.net
@@ -19971,6 +19962,7 @@ DOMAIN-SUFFIX,loansliml.com
 DOMAIN-SUFFIX,local-ip.online
 DOMAIN-SUFFIX,local.hk
 DOMAIN-SUFFIX,localxcafe.com
+DOMAIN-SUFFIX,location.microsoft.com
 DOMAIN-SUFFIX,locatran.com
 DOMAIN-SUFFIX,locez.com
 DOMAIN-SUFFIX,locimg.com
@@ -28848,7 +28840,6 @@ DOMAIN-SUFFIX,open-falcon.org
 DOMAIN-SUFFIX,open-open.com
 DOMAIN-SUFFIX,open-search.org
 DOMAIN-SUFFIX,open-verify.cc
-DOMAIN-SUFFIX,open.e.189.cn
 DOMAIN-SUFFIX,open1024.com
 DOMAIN-SUFFIX,open147.com
 DOMAIN-SUFFIX,open189.net
@@ -36741,7 +36732,6 @@ DOMAIN-SUFFIX,schlzn.com
 DOMAIN-SUFFIX,schneidercampus.com
 DOMAIN-SUFFIX,scholarmate.com
 DOMAIN-SUFFIX,scholat.com
-DOMAIN-SUFFIX,school.cucas.edu.cn
 DOMAIN-SUFFIX,school51.com
 DOMAIN-SUFFIX,school888.com
 DOMAIN-SUFFIX,schoolpi.net
@@ -37793,7 +37783,6 @@ DOMAIN-SUFFIX,serverless-devs.com
 DOMAIN-SUFFIX,serverproof.net
 DOMAIN-SUFFIX,service86.com
 DOMAIN-SUFFIX,servicemesher.com
-DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,serviceweixin.com
 DOMAIN-SUFFIX,servilabmedical.com
@@ -37965,7 +37954,6 @@ DOMAIN-SUFFIX,sgshero.com
 DOMAIN-SUFFIX,sgshuyuan.com
 DOMAIN-SUFFIX,sgsic.com
 DOMAIN-SUFFIX,sgsotools.com
-DOMAIN-SUFFIX,sgst.prod.dl.playstation.net
 DOMAIN-SUFFIX,sgsugou.com
 DOMAIN-SUFFIX,sgsxw.com
 DOMAIN-SUFFIX,sgsxybiz.com
@@ -42022,3 +42010,9 @@ DOMAIN-SUFFIX,speedws.info
 DOMAIN-SUFFIX,speedws.org
 DOMAIN-SUFFIX,speedzonerc.com
 DOMAIN-SUFFIX,speiyou.com
+DOMAIN-SUFFIX,sperogenix.com
+DOMAIN-SUFFIX,spfbiotech.com
+DOMAIN-SUFFIX,spforum.net
+DOMAIN-SUFFIX,spfosd.com
+DOMAIN-SUFFIX,spg-ls.com
+DOMAIN-SUFFIX,spgacmotorsc.com
