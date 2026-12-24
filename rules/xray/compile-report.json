@@ -17,28 +17,28 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 396753,
-  "compiled_rule_count": 396742,
+  "source_rule_count": 396844,
+  "compiled_rule_count": 396833,
   "ignored_rule_count": 11,
   "ignored_by_type": {
     "IP-ASN": 11
   },
-  "geosite_size_bytes": 16407735,
+  "geosite_size_bytes": 16409968,
   "geoip_size_bytes": 2451217,
-  "geosite_sha256": "95425246f60e84fad15508256be3533e4d6c5f1046423861a7d2b95e40d1d377",
+  "geosite_sha256": "7c4fff4181f62732e999d0eeeaac32a0ea9babcb2b36b82522015109f0833439",
   "geoip_sha256": "9958cb1c4ceef81e84922ec9bcd0537d779770ccffb8e3f41e8cc7e6f3686564",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 219949,
-      "domain_rule_count": 219388,
+      "source_rule_count": 220040,
+      "domain_rule_count": 219479,
       "domain_by_type": {
         "0": 278,
-        "2": 218502,
+        "2": 218593,
         "3": 608
       },
       "ip_cidr_count": 561,
-      "compiled_rule_count": 219949,
+      "compiled_rule_count": 220040,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
