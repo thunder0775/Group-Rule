@@ -17,53 +17,53 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 400038,
-  "compiled_rule_count": 400027,
+  "source_rule_count": 399744,
+  "compiled_rule_count": 399733,
   "ignored_rule_count": 11,
   "ignored_by_type": {
     "IP-ASN": 11
   },
-  "geosite_size_bytes": 16498972,
+  "geosite_size_bytes": 16493724,
   "geoip_size_bytes": 2451217,
-  "geosite_sha256": "f79cf1fb63a7279d3cffa1b03515679a3c5592bbca54a7545dc82910c6393741",
+  "geosite_sha256": "dbe65da3c0a2a31023c4330e9536f49536494865ecca9baaf6504612c3475480",
   "geoip_sha256": "9958cb1c4ceef81e84922ec9bcd0537d779770ccffb8e3f41e8cc7e6f3686564",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 220634,
-      "domain_rule_count": 220073,
+      "source_rule_count": 220326,
+      "domain_rule_count": 219765,
       "domain_by_type": {
         "0": 278,
-        "2": 219009,
+        "2": 218701,
         "3": 786
       },
       "ip_cidr_count": 561,
-      "compiled_rule_count": 220634,
+      "compiled_rule_count": 220326,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
     },
     "gr-china": {
       "source": "rules/refactor/china.list",
-      "source_rule_count": 126029,
-      "domain_rule_count": 111301,
+      "source_rule_count": 126043,
+      "domain_rule_count": 111315,
       "domain_by_type": {
-        "2": 111276,
+        "2": 111290,
         "3": 25
       },
       "ip_cidr_count": 14722,
-      "compiled_rule_count": 126023,
+      "compiled_rule_count": 126037,
       "ignored_rule_count": 6,
       "ignored_by_type": {
         "IP-ASN": 6
       },
       "ignored_rules": [
-        "rules/refactor/china.list:111303: IP-ASN,132203,no-resolve",
-        "rules/refactor/china.list:111304: IP-ASN,37963,no-resolve",
-        "rules/refactor/china.list:111305: IP-ASN,38365,no-resolve",
-        "rules/refactor/china.list:111306: IP-ASN,396986,no-resolve",
-        "rules/refactor/china.list:111307: IP-ASN,45090,no-resolve",
-        "rules/refactor/china.list:111308: IP-ASN,45102,no-resolve"
+        "rules/refactor/china.list:111317: IP-ASN,132203,no-resolve",
+        "rules/refactor/china.list:111318: IP-ASN,37963,no-resolve",
+        "rules/refactor/china.list:111319: IP-ASN,38365,no-resolve",
+        "rules/refactor/china.list:111320: IP-ASN,396986,no-resolve",
+        "rules/refactor/china.list:111321: IP-ASN,45090,no-resolve",
+        "rules/refactor/china.list:111322: IP-ASN,45102,no-resolve"
       ]
     },
     "gr-ai": {
