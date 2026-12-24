@@ -1,0 +1,733 @@
+{
+  "说明": "回归表：每次生成后自动匹配，走向与预期不符即失败不发布。优先级 reject>china>ai>tiktok>proxy，未命中记 FINAL。",
+  "cases": [
+    {
+      "domain": "wxsnsdy.wxs.qq.com",
+      "expect": "reject"
+    },
+    {
+      "domain": "wxsnsdythumb.wxs.qq.com",
+      "expect": "reject"
+    },
+    {
+      "domain": "connect.facebook.net",
+      "expect": "reject"
+    },
+    {
+      "domain": "doubleclick.net",
+      "expect": "reject"
+    },
+    {
+      "domain": "googleadservices.com",
+      "expect": "reject"
+    },
+    {
+      "domain": "weixin.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "wx.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "api.weixin.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "qpic.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "qlogo.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "gtimg.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "wxs.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "wxa.wxs.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "tenpay.com",
+      "expect": "china"
+    },
+    {
+      "domain": "wechatpay.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "szshort.mixpay.wechatpay.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "dns.weixin.qq.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "launchwxacode.wxqcloud.qq.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "apd-pcdnwxlogin.teg.tencent-cloud.net",
+      "expect": "china"
+    },
+    {
+      "domain": "servicewechat.com",
+      "expect": "china"
+    },
+    {
+      "domain": "wechat.com",
+      "expect": "china"
+    },
+    {
+      "domain": "sequoia.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "guzzoni.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "siri.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "api-siri-prod.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "smoot.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ls.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "gs-loc.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "swallow.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "dejavu.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mzstatic.com",
+      "expect": "china"
+    },
+    {
+      "domain": "phobos.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "push.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "courier.push.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ocsp.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ocsp2.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "captive.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "updates.cdn-apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "swdist.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "swcdn.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "swscan.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mesu.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "gdmf.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "apple.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "icloud.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "connectivitycheck.gstatic.com",
+      "expect": "china"
+    },
+    {
+      "domain": "clients3.google.com",
+      "expect": "china"
+    },
+    {
+      "domain": "time.windows.com",
+      "expect": "china"
+    },
+    {
+      "domain": "location.microsoft.com",
+      "expect": "china"
+    },
+    {
+      "domain": "crl.microsoft.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ctldl.windowsupdate.com",
+      "expect": "china"
+    },
+    {
+      "domain": "download.windowsupdate.com",
+      "expect": "china"
+    },
+    {
+      "domain": "windowsupdate.microsoft.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ocsp.digicert.com",
+      "expect": "china"
+    },
+    {
+      "domain": "microsoft.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "office.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "alipay.com",
+      "expect": "china"
+    },
+    {
+      "domain": "ynuf.alipay.com",
+      "expect": "china"
+    },
+    {
+      "domain": "alipaydn.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mybank.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "taobao.com",
+      "expect": "china"
+    },
+    {
+      "domain": "amdc.m.taobao.com",
+      "expect": "china"
+    },
+    {
+      "domain": "tmall.com",
+      "expect": "china"
+    },
+    {
+      "domain": "alicdn.com",
+      "expect": "china"
+    },
+    {
+      "domain": "baichuan-sdk.alicdn.com",
+      "expect": "china"
+    },
+    {
+      "domain": "jd.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mapi.m.jd.com",
+      "expect": "china"
+    },
+    {
+      "domain": "jdstatic.com",
+      "expect": "china"
+    },
+    {
+      "domain": "pinduoduo.com",
+      "expect": "china"
+    },
+    {
+      "domain": "meituan.com",
+      "expect": "china"
+    },
+    {
+      "domain": "dianping.com",
+      "expect": "china"
+    },
+    {
+      "domain": "douyin.com",
+      "expect": "china"
+    },
+    {
+      "domain": "mssdk.zijieapi.com",
+      "expect": "china"
+    },
+    {
+      "domain": "toutiao.com",
+      "expect": "china"
+    },
+    {
+      "domain": "bilibili.com",
+      "expect": "china"
+    },
+    {
+      "domain": "httpdns.bilivideo.com",
+      "expect": "china"
+    },
+    {
+      "domain": "kuaishou.com",
+      "expect": "china"
+    },
+    {
+      "domain": "zhihu.com",
+      "expect": "china"
+    },
+    {
+      "domain": "xiaohongshu.com",
+      "expect": "china"
+    },
+    {
+      "domain": "baidu.com",
+      "expect": "china"
+    },
+    {
+      "domain": "sofire.bdstatic.com",
+      "expect": "china"
+    },
+    {
+      "domain": "bdstatic.com",
+      "expect": "china"
+    },
+    {
+      "domain": "163.com",
+      "expect": "china"
+    },
+    {
+      "domain": "weibo.com",
+      "expect": "china"
+    },
+    {
+      "domain": "sinajs.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "amap.com",
+      "expect": "china"
+    },
+    {
+      "domain": "diditaxi.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "12306.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "icbc.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "abchina.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "deepseek.com",
+      "expect": "china"
+    },
+    {
+      "domain": "kimi.com",
+      "expect": "china"
+    },
+    {
+      "domain": "moonshot.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "getui.com",
+      "expect": "china"
+    },
+    {
+      "domain": "sdk.open.talk.getui.com",
+      "expect": "china"
+    },
+    {
+      "domain": "jpush.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "jpush.io",
+      "expect": "china"
+    },
+    {
+      "domain": "vivo.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "qq.com.cn",
+      "expect": "china"
+    },
+    {
+      "domain": "tencent.com",
+      "expect": "china"
+    },
+    {
+      "domain": "weread.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "oss.weread.qq.com",
+      "expect": "china"
+    },
+    {
+      "domain": "chatgpt.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "auth.openai.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "api.openai.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "openai.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "claude.ai",
+      "expect": "ai"
+    },
+    {
+      "domain": "api.anthropic.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "muse.ai",
+      "expect": "ai"
+    },
+    {
+      "domain": "gemini.google.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "aistudio.google.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "copilot.microsoft.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "copilot.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "sora.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "perplexity.ai",
+      "expect": "ai"
+    },
+    {
+      "domain": "grok.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "poe.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "midjourney.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "accounts.google.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "myaccount.google.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "oauth2.googleapis.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "accounts.youtube.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "account.microsoft.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "login.microsoftonline.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "login.live.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "account.live.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "login.microsoft.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "signup.live.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "appleid.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "idmsa.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "gsa.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "account.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "appleid.cdn-apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "icloud.com",
+      "expect": "china"
+    },
+    {
+      "domain": "www.icloud.com",
+      "expect": "china"
+    },
+    {
+      "domain": "gateway.icloud.com",
+      "expect": "china"
+    },
+    {
+      "domain": "paypal.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "stripe.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "wise.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "binance.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "okx.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "coinbase.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "futunn.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "moomoo.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "longbridge.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "tigerbrokers.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "netflix.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "disneyplus.com",
+      "expect": "ai"
+    },
+    {
+      "domain": "tiktok.com",
+      "expect": "tiktok"
+    },
+    {
+      "domain": "www.tiktok.com",
+      "expect": "tiktok"
+    },
+    {
+      "domain": "x.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "twitter.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "spotify.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "www.google.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "mail.google.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "youtube.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "github.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "api.github.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "telegram.org",
+      "expect": "proxy"
+    },
+    {
+      "domain": "api.telegram.org",
+      "expect": "proxy"
+    },
+    {
+      "domain": "mtalk.google.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "fcm.googleapis.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "www.bing.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "msn.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "nflxvideo.net",
+      "expect": "proxy"
+    },
+    {
+      "domain": "bamgrid.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "capcut.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "www.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "microsoft.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "download.microsoft.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "update.googleapis.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "weatherkit.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "cdn.apple-mapkit.com",
+      "expect": "china"
+    },
+    {
+      "domain": "apps.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "bag.itunes.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "init.ess.apple.com",
+      "expect": "china"
+    },
+    {
+      "domain": "fmfmobile.icloud.com",
+      "expect": "china"
+    },
+    {
+      "domain": "facebook.com",
+      "expect": "proxy"
+    },
+    {
+      "domain": "instagram.com",
+      "expect": "proxy"
+    }
+  ]
+}

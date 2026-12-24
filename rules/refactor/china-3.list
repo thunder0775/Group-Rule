@@ -1,10 +1,4 @@
 # Group-Rule refactor: china part 3/3
-DOMAIN-SUFFIX,sperogenix.com
-DOMAIN-SUFFIX,spfbiotech.com
-DOMAIN-SUFFIX,spforum.net
-DOMAIN-SUFFIX,spfosd.com
-DOMAIN-SUFFIX,spg-ls.com
-DOMAIN-SUFFIX,spgacmotorsc.com
 DOMAIN-SUFFIX,spgcw.com
 DOMAIN-SUFFIX,spgykj.com
 DOMAIN-SUFFIX,sph00852.com
@@ -1257,7 +1251,6 @@ DOMAIN-SUFFIX,sw163.com
 DOMAIN-SUFFIX,sw2008.com
 DOMAIN-SUFFIX,sw996.com
 DOMAIN-SUFFIX,swakopuranium.com
-DOMAIN-SUFFIX,swallow.apple.com
 DOMAIN-SUFFIX,swan366.com
 DOMAIN-SUFFIX,swanchemical.com
 DOMAIN-SUFFIX,swang8.com
@@ -1269,12 +1262,10 @@ DOMAIN-SUFFIX,swat-js.com
 DOMAIN-SUFFIX,swatou.com
 DOMAIN-SUFFIX,swaywm.com
 DOMAIN-SUFFIX,swbbsc.com
-DOMAIN-SUFFIX,swcdn.apple.com
 DOMAIN-SUFFIX,swceb.com
 DOMAIN-SUFFIX,swchina.org
 DOMAIN-SUFFIX,swckc.com
 DOMAIN-SUFFIX,swdcmg.com
-DOMAIN-SUFFIX,swdist.apple.com
 DOMAIN-SUFFIX,swdyz.com
 DOMAIN-SUFFIX,sweet-data.com
 DOMAIN-SUFFIX,sweetalkos.com
@@ -1338,7 +1329,6 @@ DOMAIN-SUFFIX,swpubar.com
 DOMAIN-SUFFIX,swq242xc54.com
 DOMAIN-SUFFIX,swrjzxw.com
 DOMAIN-SUFFIX,swsbw.com
-DOMAIN-SUFFIX,swscan.apple.com
 DOMAIN-SUFFIX,swsegroup.com
 DOMAIN-SUFFIX,swskj.com
 DOMAIN-SUFFIX,swsm.net
@@ -7692,7 +7682,6 @@ DOMAIN-SUFFIX,upchinaproduct.com
 DOMAIN-SUFFIX,update1.cyou
 DOMAIN-SUFFIX,update2.cyou
 DOMAIN-SUFFIX,update8.com
-DOMAIN-SUFFIX,updates.cdn-apple.com
 DOMAIN-SUFFIX,updeals.com
 DOMAIN-SUFFIX,updf.com
 DOMAIN-SUFFIX,updrv.com
@@ -9126,7 +9115,6 @@ DOMAIN-SUFFIX,vuejs.press
 DOMAIN-SUFFIX,vuepush.com
 DOMAIN-SUFFIX,vuevideo.net
 DOMAIN-SUFFIX,vulbox.com
-DOMAIN-SUFFIX,vulcan.dl.playstation.net
 DOMAIN-SUFFIX,vulrange.com
 DOMAIN-SUFFIX,vultrcn.com
 DOMAIN-SUFFIX,vultrvps.com
@@ -11533,6 +11521,7 @@ DOMAIN-SUFFIX,windows10zj.com
 DOMAIN-SUFFIX,windows11.pro
 DOMAIN-SUFFIX,windows7en.com
 DOMAIN-SUFFIX,windowstool.net
+DOMAIN-SUFFIX,windowsupdate.microsoft.com
 DOMAIN-SUFFIX,windowszj.com
 DOMAIN-SUFFIX,windpayer.com
 DOMAIN-SUFFIX,winds.red

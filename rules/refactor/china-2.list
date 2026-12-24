@@ -1,9 +1,4 @@
 # Group-Rule refactor: china part 2/3
-DOMAIN-SUFFIX,gz-lodihair.com
-DOMAIN-SUFFIX,gz-ltjx.com
-DOMAIN-SUFFIX,gz-mrt.com
-DOMAIN-SUFFIX,gz-notary.com
-DOMAIN-SUFFIX,gz-shanguang.com
 DOMAIN-SUFFIX,gz-spi.com
 DOMAIN-SUFFIX,gz-tencentclb.cloud
 DOMAIN-SUFFIX,gz-tencentclb.com
@@ -7852,6 +7847,7 @@ DOMAIN-SUFFIX,icljt.com
 DOMAIN-SUFFIX,icloud-apple.cn
 DOMAIN-SUFFIX,icloud-content.com.cn
 DOMAIN-SUFFIX,icloud-power.com
+DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud.net.cn
 DOMAIN-SUFFIX,icloudapple.cn
@@ -19781,7 +19777,6 @@ DOMAIN-SUFFIX,lkkcdn.com
 DOMAIN-SUFFIX,lkkdesign.com
 DOMAIN-SUFFIX,lkker.com
 DOMAIN-SUFFIX,lkme.cc
-DOMAIN-SUFFIX,lknovel.lightnovel.cn
 DOMAIN-SUFFIX,lknvcti.com
 DOMAIN-SUFFIX,lkong.com
 DOMAIN-SUFFIX,lkong.net
@@ -19971,6 +19966,7 @@ DOMAIN-SUFFIX,loansliml.com
 DOMAIN-SUFFIX,local-ip.online
 DOMAIN-SUFFIX,local.hk
 DOMAIN-SUFFIX,localxcafe.com
+DOMAIN-SUFFIX,location.microsoft.com
 DOMAIN-SUFFIX,locatran.com
 DOMAIN-SUFFIX,locez.com
 DOMAIN-SUFFIX,locimg.com
@@ -20426,7 +20422,6 @@ DOMAIN-SUFFIX,lrvin.com
 DOMAIN-SUFFIX,ls-doll.com
 DOMAIN-SUFFIX,ls-gb.com
 DOMAIN-SUFFIX,ls-hospital.com
-DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,ls.link
 DOMAIN-SUFFIX,ls0513.com
 DOMAIN-SUFFIX,ls1935.com
@@ -23045,7 +23040,6 @@ DOMAIN-SUFFIX,mesowe.com
 DOMAIN-SUFFIX,mesresearch.com
 DOMAIN-SUFFIX,messawith.com
 DOMAIN-SUFFIX,messecloud.com
-DOMAIN-SUFFIX,mesu.apple.com
 DOMAIN-SUFFIX,meta-stone.com
 DOMAIN-SUFFIX,meta-verse.co
 DOMAIN-SUFFIX,meta-xuantan.com
@@ -28362,9 +28356,7 @@ DOMAIN-SUFFIX,oclkj.com
 DOMAIN-SUFFIX,ocn187.com
 DOMAIN-SUFFIX,ocpuritech.com
 DOMAIN-SUFFIX,ocsjs.com
-DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,ocsp.us.cdnetworks.com
-DOMAIN-SUFFIX,ocsp2.apple.com
 DOMAIN-SUFFIX,ocssaas.com
 DOMAIN-SUFFIX,oct-asia.com
 DOMAIN-SUFFIX,oct-cts.com
@@ -28848,7 +28840,6 @@ DOMAIN-SUFFIX,open-falcon.org
 DOMAIN-SUFFIX,open-open.com
 DOMAIN-SUFFIX,open-search.org
 DOMAIN-SUFFIX,open-verify.cc
-DOMAIN-SUFFIX,open.e.189.cn
 DOMAIN-SUFFIX,open1024.com
 DOMAIN-SUFFIX,open147.com
 DOMAIN-SUFFIX,open189.net
@@ -30243,7 +30234,6 @@ DOMAIN-SUFFIX,phmacn.com
 DOMAIN-SUFFIX,phnamedns.com
 DOMAIN-SUFFIX,phnixhome.com
 DOMAIN-SUFFIX,phnixpool.com
-DOMAIN-SUFFIX,phobos.apple.com
 DOMAIN-SUFFIX,phodal.com
 DOMAIN-SUFFIX,phoemix.net
 DOMAIN-SUFFIX,phoenix-ea.com
@@ -31490,7 +31480,6 @@ DOMAIN-SUFFIX,purui020.com
 DOMAIN-SUFFIX,puruimachinery.com
 DOMAIN-SUFFIX,pusa123.com
 DOMAIN-SUFFIX,push-herbchem.com
-DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,push2u.com
 DOMAIN-SUFFIX,pushauction.com
 DOMAIN-SUFFIX,pushcfg.com
@@ -36741,7 +36730,6 @@ DOMAIN-SUFFIX,schlzn.com
 DOMAIN-SUFFIX,schneidercampus.com
 DOMAIN-SUFFIX,scholarmate.com
 DOMAIN-SUFFIX,scholat.com
-DOMAIN-SUFFIX,school.cucas.edu.cn
 DOMAIN-SUFFIX,school51.com
 DOMAIN-SUFFIX,school888.com
 DOMAIN-SUFFIX,schoolpi.net
@@ -37780,7 +37768,6 @@ DOMAIN-SUFFIX,septwolves-group.com
 DOMAIN-SUFFIX,septwolves.com
 DOMAIN-SUFFIX,sepumps.com
 DOMAIN-SUFFIX,sequ.biz
-DOMAIN-SUFFIX,sequoia.apple.com
 DOMAIN-SUFFIX,sequoiacap.com
 DOMAIN-SUFFIX,sequoiadb.com
 DOMAIN-SUFFIX,sereypath.com
@@ -37793,7 +37780,6 @@ DOMAIN-SUFFIX,serverless-devs.com
 DOMAIN-SUFFIX,serverproof.net
 DOMAIN-SUFFIX,service86.com
 DOMAIN-SUFFIX,servicemesher.com
-DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,serviceweixin.com
 DOMAIN-SUFFIX,servilabmedical.com
@@ -37965,7 +37951,6 @@ DOMAIN-SUFFIX,sgshero.com
 DOMAIN-SUFFIX,sgshuyuan.com
 DOMAIN-SUFFIX,sgsic.com
 DOMAIN-SUFFIX,sgsotools.com
-DOMAIN-SUFFIX,sgst.prod.dl.playstation.net
 DOMAIN-SUFFIX,sgsugou.com
 DOMAIN-SUFFIX,sgsxw.com
 DOMAIN-SUFFIX,sgsxybiz.com
@@ -40703,7 +40688,6 @@ DOMAIN-SUFFIX,siranbio.com
 DOMAIN-SUFFIX,sireda.com
 DOMAIN-SUFFIX,sirenyouxiang.com
 DOMAIN-SUFFIX,sirfang.com
-DOMAIN-SUFFIX,siri.apple.com
 DOMAIN-SUFFIX,sirweara.com
 DOMAIN-SUFFIX,siryin.com
 DOMAIN-SUFFIX,siscantech.com
@@ -41278,7 +41262,6 @@ DOMAIN-SUFFIX,smogfly.net
 DOMAIN-SUFFIX,smogflycloud.com
 DOMAIN-SUFFIX,smogflycloud.net
 DOMAIN-SUFFIX,smohan.net
-DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,smoothgroup.cc
 DOMAIN-SUFFIX,smoreroll.com
 DOMAIN-SUFFIX,smovie168.com
@@ -42022,3 +42005,9 @@ DOMAIN-SUFFIX,speedws.info
 DOMAIN-SUFFIX,speedws.org
 DOMAIN-SUFFIX,speedzonerc.com
 DOMAIN-SUFFIX,speiyou.com
+DOMAIN-SUFFIX,sperogenix.com
+DOMAIN-SUFFIX,spfbiotech.com
+DOMAIN-SUFFIX,spforum.net
+DOMAIN-SUFFIX,spfosd.com
+DOMAIN-SUFFIX,spg-ls.com
+DOMAIN-SUFFIX,spgacmotorsc.com
