@@ -17,28 +17,28 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 396844,
-  "compiled_rule_count": 396833,
+  "source_rule_count": 396914,
+  "compiled_rule_count": 396903,
   "ignored_rule_count": 11,
   "ignored_by_type": {
     "IP-ASN": 11
   },
-  "geosite_size_bytes": 16409968,
-  "geoip_size_bytes": 2451217,
-  "geosite_sha256": "7c4fff4181f62732e999d0eeeaac32a0ea9babcb2b36b82522015109f0833439",
-  "geoip_sha256": "9958cb1c4ceef81e84922ec9bcd0537d779770ccffb8e3f41e8cc7e6f3686564",
+  "geosite_size_bytes": 16411699,
+  "geoip_size_bytes": 2461879,
+  "geosite_sha256": "ba8bc79925ba53f6417d9f04e9edfabc18009049f5757bc5033a6b6a70a60c5c",
+  "geoip_sha256": "a982b4773179c70b34e82ba0721fa69c79ca2a8cdf2730a5ee3e9ebfc2ab6923",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 220040,
-      "domain_rule_count": 219479,
+      "source_rule_count": 220106,
+      "domain_rule_count": 219545,
       "domain_by_type": {
         "0": 278,
-        "2": 218593,
+        "2": 218659,
         "3": 608
       },
       "ip_cidr_count": 561,
-      "compiled_rule_count": 220040,
+      "compiled_rule_count": 220106,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
@@ -98,25 +98,25 @@
     },
     "gr-proxy": {
       "source": "rules/refactor/proxy.list",
-      "source_rule_count": 50585,
-      "domain_rule_count": 50452,
+      "source_rule_count": 50589,
+      "domain_rule_count": 50456,
       "domain_by_type": {
         "0": 38,
-        "2": 48603,
+        "2": 48607,
         "3": 1811
       },
       "ip_cidr_count": 128,
-      "compiled_rule_count": 50580,
+      "compiled_rule_count": 50584,
       "ignored_rule_count": 5,
       "ignored_by_type": {
         "IP-ASN": 5
       },
       "ignored_rules": [
-        "rules/refactor/proxy.list:50454: IP-ASN,211157,no-resolve",
-        "rules/refactor/proxy.list:50455: IP-ASN,44907,no-resolve",
-        "rules/refactor/proxy.list:50456: IP-ASN,59930,no-resolve",
-        "rules/refactor/proxy.list:50457: IP-ASN,62014,no-resolve",
-        "rules/refactor/proxy.list:50458: IP-ASN,62041,no-resolve"
+        "rules/refactor/proxy.list:50458: IP-ASN,211157,no-resolve",
+        "rules/refactor/proxy.list:50459: IP-ASN,44907,no-resolve",
+        "rules/refactor/proxy.list:50460: IP-ASN,59930,no-resolve",
+        "rules/refactor/proxy.list:50461: IP-ASN,62014,no-resolve",
+        "rules/refactor/proxy.list:50462: IP-ASN,62041,no-resolve"
       ]
     }
   }
