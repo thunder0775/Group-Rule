@@ -1,5 +1,5 @@
 {
-  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "cc19fefec204dbee6ebb4ecedda622edb9cbf9c123c8487d4c62d4acc7ec7d9f",
+  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "86fc8c571e8da5c0d1915b4c12b1bc96b4d077637d526438ec0a2f2033c71f07",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list": "bb62220ae6ba9ee37421d0ba8ec734dc9d71af2cc8cd7209685f0d4939d7cca2",
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": "79b955be87d0e6eb1c453a2c57900b482f1709496d75a95de0fe35c0df8a5ffa",
@@ -37,6 +37,6 @@
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list": "94262918311e66c8a3bcf5a65173ff0c4e1ceaa29e24644acafadc127121a295",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Twitter/Twitter.list": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
-  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "4906be9e133f03a8b2feefe90d5e2affd96e643090cae2b4df713d608dd62f2e",
+  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "b157d8773c48a37aee83128c1bf419bf6aa6fb9ffbc0114bf1e8a34be0f622c2",
   "https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/main/sr_app_ad.module": "43d6559fa9932ba0884d1617a18f6c5359c418c1b93f1a15bf243b8e589b3959"
 }
