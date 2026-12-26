@@ -7,8 +7,8 @@ rules/refactor/china.list:111312: IP-ASN,38365,no-resolve
 rules/refactor/china.list:111313: IP-ASN,396986,no-resolve
 rules/refactor/china.list:111314: IP-ASN,45090,no-resolve
 rules/refactor/china.list:111315: IP-ASN,45102,no-resolve
-rules/refactor/proxy.list:50459: IP-ASN,211157,no-resolve
-rules/refactor/proxy.list:50460: IP-ASN,44907,no-resolve
-rules/refactor/proxy.list:50461: IP-ASN,59930,no-resolve
-rules/refactor/proxy.list:50462: IP-ASN,62014,no-resolve
-rules/refactor/proxy.list:50463: IP-ASN,62041,no-resolve
+rules/refactor/proxy.list:50460: IP-ASN,211157,no-resolve
+rules/refactor/proxy.list:50461: IP-ASN,44907,no-resolve
+rules/refactor/proxy.list:50462: IP-ASN,59930,no-resolve
+rules/refactor/proxy.list:50463: IP-ASN,62014,no-resolve
+rules/refactor/proxy.list:50464: IP-ASN,62041,no-resolve
