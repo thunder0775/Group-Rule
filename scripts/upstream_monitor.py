@@ -61,6 +61,20 @@ def fetch_hash(url: str) -> tuple[str, str | None, str | None]:
             "Accept-Encoding": "identity",
         },
     )
+    for attempt, delay in enumerate((0, 3, 8, 20)):
+        if delay:
+            time.sleep(delay)
+        try:
+            return _fetch_hash_once(url, request)
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                return url, None, f"HTTP {exc.code}"
+        except (URLError, TimeoutError, OSError) as exc:
+            if attempt == 3:
+                return url, None, str(exc)
+
+
+def _fetch_hash_once(url: str, request) -> tuple[str, str | None, str | None]:
     try:
         with urlopen(request, timeout=TIMEOUT) as response:
             digest = hashlib.sha256()
@@ -74,10 +88,8 @@ def fetch_hash(url: str) -> tuple[str, str | None, str | None]:
                     return url, None, f"response exceeds {MAX_BYTES} bytes"
                 digest.update(chunk)
             return url, digest.hexdigest(), None
-    except HTTPError as exc:
-        return url, None, f"HTTP {exc.code}"
-    except (URLError, TimeoutError, OSError) as exc:
-        return url, None, str(exc)
+    except (HTTPError, URLError, TimeoutError, OSError):
+        raise
 
 
 def fetch_all(urls: list[str]) -> tuple[dict[str, str], dict[str, str]]:
