@@ -1,8 +1,4 @@
 # Group-Rule refactor: reject part 4/5
-DOMAIN-SUFFIX,qa-analytics.com
-DOMAIN-SUFFIX,qa-events-schema.viacom.tech
-DOMAIN-SUFFIX,qa-metrics.aspose.com
-DOMAIN-SUFFIX,qa-sst.zola.com
 DOMAIN-SUFFIX,qa-track.ssg.com
 DOMAIN-SUFFIX,qa.hdclips.fun
 DOMAIN-SUFFIX,qa.smshello.consumercellular.com
@@ -2755,6 +2751,7 @@ DOMAIN-SUFFIX,rcehpbzhvhbxh.space
 DOMAIN-SUFFIX,rceiaxbzegdpz.website
 DOMAIN-SUFFIX,rcevcm.lyst.co.uk
 DOMAIN-SUFFIX,rcf3occ8.de
+DOMAIN-SUFFIX,rcfxhq4bk5tw4xiexqiwtpmlpp.cfd
 DOMAIN-SUFFIX,rcglhxjdr.com
 DOMAIN-SUFFIX,rcgltzpeupmpi.space
 DOMAIN-SUFFIX,rcgozrkawzwfa.site
@@ -2903,6 +2900,7 @@ DOMAIN-SUFFIX,rdtk.scalemyclinic.com.au
 DOMAIN-SUFFIX,rdtk.trackerls.com
 DOMAIN-SUFFIX,rdtk.troma-now.com
 DOMAIN-SUFFIX,rdtnrsjxybybd.site
+DOMAIN-SUFFIX,rdtosxjeinsyj.space
 DOMAIN-SUFFIX,rdtracer.com
 DOMAIN-SUFFIX,rdtrack.csd.shop
 DOMAIN-SUFFIX,rdtrck2.com
@@ -5934,6 +5932,7 @@ DOMAIN-SUFFIX,rpwmoogfutpdh.space
 DOMAIN-SUFFIX,rpwnse.bagborroworsteal.com
 DOMAIN-SUFFIX,rpwuwb.lamparayluz.es
 DOMAIN-SUFFIX,rpxivezmgxguv.site
+DOMAIN-SUFFIX,rpxpjothgdzua.website
 DOMAIN-SUFFIX,rpyfymluiytke.website
 DOMAIN-SUFFIX,rpygulnnitaeg.space
 DOMAIN-SUFFIX,rpyplk.com
@@ -8995,6 +8994,7 @@ DOMAIN-SUFFIX,sabbatsslighty.cfd
 DOMAIN-SUFFIX,sabbedgutwort.click
 DOMAIN-SUFFIX,saber.srvcs.tumblr.com
 DOMAIN-SUFFIX,sabergood.com
+DOMAIN-SUFFIX,sabersplaint.click
 DOMAIN-SUFFIX,sabio.us
 DOMAIN-SUFFIX,sabirspartancarayan.cfd
 DOMAIN-SUFFIX,sabjkwfbzjeip.space
@@ -21242,6 +21242,7 @@ DOMAIN-SUFFIX,situremelt.com
 DOMAIN-SUFFIX,siugoy.monbento.co.uk
 DOMAIN-SUFFIX,siusmv.coraltravel.pl
 DOMAIN-SUFFIX,siutaodka.com
+DOMAIN-SUFFIX,sivaismcorpse.click
 DOMAIN-SUFFIX,sivietrremwoa.site
 DOMAIN-SUFFIX,sivodrrizzzo.in
 DOMAIN-SUFFIX,sivycafybemude.com
@@ -27466,6 +27467,7 @@ DOMAIN-SUFFIX,solidmeadow.biz
 DOMAIN-SUFFIX,solidmeadow.org
 DOMAIN-SUFFIX,solidsub.com
 DOMAIN-SUFFIX,solidvalley.me
+DOMAIN-SUFFIX,solidvalley.pro
 DOMAIN-SUFFIX,solionenzymes.com
 DOMAIN-SUFFIX,solionsbebops.cyou
 DOMAIN-SUFFIX,solisnote.study
@@ -28335,6 +28337,7 @@ DOMAIN-SUFFIX,spakkjxonfaks.space
 DOMAIN-SUFFIX,spaldceded.qpon
 DOMAIN-SUFFIX,spam.rottne.com
 DOMAIN-SUFFIX,spam.velpa.pl
+DOMAIN-SUFFIX,spanechoko.rest
 DOMAIN-SUFFIX,spaniardinformationbookworm.com
 DOMAIN-SUFFIX,spanids.dictionary.com
 DOMAIN-SUFFIX,spanids.reference.com
@@ -44035,3 +44038,7 @@ DOMAIN-SUFFIX,stape.resultha.com
 DOMAIN-SUFFIX,stape.rethoric.ai
 DOMAIN-SUFFIX,stape.revidex.com.br
 DOMAIN-SUFFIX,stape.revisaodevida2026.com.br
+DOMAIN-SUFFIX,stape.revistacatolicismo.com.br
+DOMAIN-SUFFIX,stape.revistafinanciera.cl
+DOMAIN-SUFFIX,stape.revolthealthcare.com
+DOMAIN-SUFFIX,stape.revolthealthnetwork.com
