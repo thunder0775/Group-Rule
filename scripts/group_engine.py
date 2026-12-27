@@ -22,6 +22,7 @@ import json
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -84,12 +85,21 @@ class EngineError(RuntimeError):
 
 
 def fetch(url: str, timeout: int, max_bytes: int) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Group-Rule group_engine"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = resp.read(max_bytes + 1)
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        raise EngineError(f"上游抓取失败 {url}: {exc}") from exc
+    # 上游 raw 偶发 503/429（Backend.max_conn），有限重试后仍 fail-closed。
+    for attempt, delay in enumerate((0, 3, 8, 20)):
+        if delay:
+            time.sleep(delay)
+        req = urllib.request.Request(url, headers={"User-Agent": "Group-Rule group_engine"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = resp.read(max_bytes + 1)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise EngineError(f"上游抓取失败 {url}: {exc}") from exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt == 3:
+                raise EngineError(f"上游抓取失败 {url}: {exc}") from exc
     if len(data) > max_bytes:
         raise EngineError(f"上游超过 max_bytes={max_bytes}: {url}")
     SOURCE_HASHES[url] = hashlib.sha256(data).hexdigest()
