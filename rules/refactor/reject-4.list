@@ -1,4 +1,6 @@
 # Group-Rule refactor: reject part 4/5
+DOMAIN-SUFFIX,qa-analytics.com
+DOMAIN-SUFFIX,qa-events-schema.viacom.tech
 DOMAIN-SUFFIX,qa-metrics.aspose.com
 DOMAIN-SUFFIX,qa-sst.zola.com
 DOMAIN-SUFFIX,qa-track.ssg.com
@@ -4581,6 +4583,7 @@ DOMAIN-SUFFIX,rferl.c.goolara.net
 DOMAIN-SUFFIX,rfesgftfefdesrfewsterwtfgewtfe.store
 DOMAIN-SUFFIX,rffmh.shopgoldleaf.com
 DOMAIN-SUFFIX,rffsds.fsastore.com
+DOMAIN-SUFFIX,rffzozzvorcfa.website
 DOMAIN-SUFFIX,rfgkp.kathrynwilson.com
 DOMAIN-SUFFIX,rfgsajvbqvrjb.space
 DOMAIN-SUFFIX,rfhjg.millsandboon.co.uk
@@ -5952,6 +5955,7 @@ DOMAIN-SUFFIX,rqguexlgwmhoe.space
 DOMAIN-SUFFIX,rqgxucwakdebr.online
 DOMAIN-SUFFIX,rqhadd.vop.co.kr
 DOMAIN-SUFFIX,rqhknoywabunz.space
+DOMAIN-SUFFIX,rqhmwagdrfpydd.com
 DOMAIN-SUFFIX,rqhsfmwwy.com
 DOMAIN-SUFFIX,rqhtgf.pierrecardin.com.tr
 DOMAIN-SUFFIX,rqibmc.fashionette.ch
@@ -26694,6 +26698,7 @@ DOMAIN-SUFFIX,smfnq.publishandprosper.ai
 DOMAIN-SUFFIX,smfunerbhfgpi.site
 DOMAIN-SUFFIX,smgftc.tsumiki-sec.com
 DOMAIN-SUFFIX,smgolg.ddenne.com
+DOMAIN-SUFFIX,smgrioepzonll.com
 DOMAIN-SUFFIX,smgru.net
 DOMAIN-SUFFIX,smhcyf.ely-sia.net
 DOMAIN-SUFFIX,smhpy.perkclothing.com
@@ -28551,6 +28556,7 @@ DOMAIN-SUFFIX,spillmettle.click
 DOMAIN-SUFFIX,spillsecale.qpon
 DOMAIN-SUFFIX,spin83qr.com
 DOMAIN-SUFFIX,spinachhypocrisy.com
+DOMAIN-SUFFIX,spinageelevate.com
 DOMAIN-SUFFIX,spinbox.com
 DOMAIN-SUFFIX,spinbox.freedom.com
 DOMAIN-SUFFIX,spinbox.net
@@ -44029,4 +44035,3 @@ DOMAIN-SUFFIX,stape.resultha.com
 DOMAIN-SUFFIX,stape.rethoric.ai
 DOMAIN-SUFFIX,stape.revidex.com.br
 DOMAIN-SUFFIX,stape.revisaodevida2026.com.br
-DOMAIN-SUFFIX,stape.revistacatolicismo.com.br
