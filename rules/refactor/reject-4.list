@@ -1,4 +1,6 @@
 # Group-Rule refactor: reject part 4/5
+DOMAIN-SUFFIX,qa-sst.zola.com
+DOMAIN-SUFFIX,qa-track.ssg.com
 DOMAIN-SUFFIX,qa.hdclips.fun
 DOMAIN-SUFFIX,qa.smshello.consumercellular.com
 DOMAIN-SUFFIX,qa.xxmvideos.club
@@ -807,6 +809,7 @@ DOMAIN-SUFFIX,qlvobmtnqrocw.online
 DOMAIN-SUFFIX,qlvxcj.masongarments.com
 DOMAIN-SUFFIX,qlwzyqlwowzpu.online
 DOMAIN-SUFFIX,qlyvinhfifdwv.site
+DOMAIN-SUFFIX,qlzorcjacbyhr.online
 DOMAIN-SUFFIX,qm26htyni5ytyutyxjz6oj63j3y.cfd
 DOMAIN-SUFFIX,qmaetxaxtapqa.online
 DOMAIN-SUFFIX,qmaixqtbcbapj.site
@@ -2012,6 +2015,7 @@ DOMAIN-SUFFIX,qzdfeuspwetft.space
 DOMAIN-SUFFIX,qzdkxfibnvcxx.website
 DOMAIN-SUFFIX,qzdqta.com
 DOMAIN-SUFFIX,qzdsycgjsiakb.site
+DOMAIN-SUFFIX,qzfcuexydjwnn.site
 DOMAIN-SUFFIX,qzfrzp.bewooden.cz
 DOMAIN-SUFFIX,qzfxcf.coastal.com
 DOMAIN-SUFFIX,qzgn652dp.com
@@ -5983,6 +5987,7 @@ DOMAIN-SUFFIX,rqvsws.carreblanc.com
 DOMAIN-SUFFIX,rqwel.com
 DOMAIN-SUFFIX,rqxrt.rqxsystem.com.br
 DOMAIN-SUFFIX,rqxvfhoiigmow.space
+DOMAIN-SUFFIX,rqyqrzyyeaidl.site
 DOMAIN-SUFFIX,rqyxdk.myanimelist.net
 DOMAIN-SUFFIX,rqzcuqeexmjgh.site
 DOMAIN-SUFFIX,rqzpv.designstuff.com.au
@@ -19707,6 +19712,7 @@ DOMAIN-SUFFIX,shakysummonedtriumph.com
 DOMAIN-SUFFIX,shakysurprise.com
 DOMAIN-SUFFIX,shalakorevered.com
 DOMAIN-SUFFIX,shaledpyrexicchayote.cyou
+DOMAIN-SUFFIX,shallaldaviely.com
 DOMAIN-SUFFIX,shallonparriedgolfed.qpon
 DOMAIN-SUFFIX,shallowart.com
 DOMAIN-SUFFIX,shallowblade.com
@@ -44001,3 +44007,5 @@ DOMAIN-SUFFIX,stape.resultadomaximo.com.br
 DOMAIN-SUFFIX,stape.resultha.com
 DOMAIN-SUFFIX,stape.rethoric.ai
 DOMAIN-SUFFIX,stape.revidex.com.br
+DOMAIN-SUFFIX,stape.revisaodevida2026.com.br
+DOMAIN-SUFFIX,stape.revistacatolicismo.com.br

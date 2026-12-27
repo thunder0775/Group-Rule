@@ -1,8 +1,8 @@
 {
-  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "6a092a5da3731df7ed865d514b031b06ceffc9b9e710c7eb9a76ace784cf0a10",
+  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "ae686c04dca55c77628ad104abd2358c07e732c86478e64f6b80789e5ee05715",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list": "bb62220ae6ba9ee37421d0ba8ec734dc9d71af2cc8cd7209685f0d4939d7cca2",
-  "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": "d363c785db2f17660c16d1990e0d2810efb1e3239314ff5e78a2e51b23db9aab",
+  "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": "9c7bb91e52da6113a70c68a3743bff043be8ed8d481bc9128ce1ba74c09e5070",
   "https://raw.githubusercontent.com/GrandpaNiuu/cn-direct-rules/main/dist/rule-set/cn.list": "6e33ab0c17debf3e7aafbe7e61acea46a107e7a2d2c81d999c988899e79bf4be",
   "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt": "7179c9403d24d2cd597e8046f90b9a21e0c7bd3d49e36465f12fb4c903fbf341",
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/apple.list": "7071d09cc505c5eead63e6c28230730e1f2cd61bf7cb7c9b73aa7b20bedaa218",
@@ -37,6 +37,6 @@
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list": "94262918311e66c8a3bcf5a65173ff0c4e1ceaa29e24644acafadc127121a295",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Twitter/Twitter.list": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
-  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "2ead506f7cabefb9b8f44f4a46fb1a55c9a7ddfad0b71e9096863a943ba912a9",
+  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "a3fe7fa41f4e463c646fb8f98c8a2212462d203a98bbbf750908faf408630eb9",
   "https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/main/sr_app_ad.module": "43d6559fa9932ba0884d1617a18f6c5359c418c1b93f1a15bf243b8e589b3959"
 }
