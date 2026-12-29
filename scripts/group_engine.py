@@ -118,15 +118,21 @@ def parse_rules(text: str, policy: str | None = None) -> list[str]:
         line = raw.strip()
         if not line or line.startswith(("#", "//", "[")):
             continue
-        # 上游改 Clash YAML CIDR 列表（- "91.108.4.0/22"）时按 IP 段收录。
+        # 上游改 Clash YAML 列表：- "91.108.4.0/22" 为 IP 段，
+        # - "+.example.com" 为后缀，- "example.com" 为精确域名。
         if line.startswith("- "):
-            value = line[2:].strip().strip("\"'")
+            value = line[2:].strip().strip("\"'").lower().rstrip(".")
             try:
                 net = ipaddress.ip_network(value, strict=False)
             except ValueError:
-                continue
-            kind = "IP-CIDR6" if net.version == 6 else "IP-CIDR"
-            out.append(f"{kind},{value}")
+                net = None
+            if net is not None:
+                kind = "IP-CIDR6" if net.version == 6 else "IP-CIDR"
+                out.append(f"{kind},{value}")
+            elif value.startswith("+.") and "." in value[2:]:
+                out.append(f"DOMAIN-SUFFIX,{value[2:]}")
+            elif "." in value and " " not in value:
+                out.append(f"DOMAIN,{value}")
             continue
         parts = line.split(",")
         kind = parts[0].strip().upper()
@@ -502,13 +508,11 @@ def build_groups():
                          if r.split(",", 1)[1] not in exceptions]
                 report.setdefault("adguard_exceptions", {})[group] = len(exceptions)
             else:
-                # groups.json 远程大源按旧引擎口径原文保留（含域名大小写）
+                # 远程大源统一走 parse_rules（兼容上游改 Clash YAML 列表格式）
                 only = {x.upper() for x in source.get("only_types", [])}
-                rules = [line.strip() for line in
-                         data.decode("utf-8-sig", "replace").splitlines()
-                         if line.strip() and not line.lstrip().startswith("#")
-                         and line.strip().split(",", 1)[0].upper() in RULE_TYPES
-                         and (not only or line.strip().split(",", 1)[0].upper() in only)]
+                rules = [r for r in parse_rules(
+                    data.decode("utf-8-sig", "replace"))
+                    if not only or r.split(",", 1)[0] in only]
             if len(set(rules)) < source.get("min_rules", 1):
                 raise EngineError(
                     f"远程源 {source.get('name', source['url'])} 条数低于 min_rules")
