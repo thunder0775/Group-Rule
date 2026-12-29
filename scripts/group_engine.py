@@ -18,6 +18,7 @@ Fail-closed：任一上游抓取失败、为空、超限，或任一组低于 mi
 from __future__ import annotations
 
 import hashlib
+import ipaddress
 import json
 import pathlib
 import re
@@ -116,6 +117,16 @@ def parse_rules(text: str, policy: str | None = None) -> list[str]:
     for raw in text.splitlines():
         line = raw.strip()
         if not line or line.startswith(("#", "//", "[")):
+            continue
+        # 上游改 Clash YAML CIDR 列表（- "91.108.4.0/22"）时按 IP 段收录。
+        if line.startswith("- "):
+            value = line[2:].strip().strip("\"'")
+            try:
+                net = ipaddress.ip_network(value, strict=False)
+            except ValueError:
+                continue
+            kind = "IP-CIDR6" if net.version == 6 else "IP-CIDR"
+            out.append(f"{kind},{value}")
             continue
         parts = line.split(",")
         kind = parts[0].strip().upper()
