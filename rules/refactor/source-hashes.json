@@ -1,13 +1,13 @@
 {
-  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "cc10e487621bbd5b8d25be308c8f2acef6aa69273dcb50554aa2cbe3ab2bfda7",
+  "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt": "f0a79ba55733b3a1f845e86a52f9ed8f39baa086c94466ec0a775c1a67e7d842",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4",
   "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaIp.list": "bb62220ae6ba9ee37421d0ba8ec734dc9d71af2cc8cd7209685f0d4939d7cca2",
   "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module": "0a7b71a4134f3d7fd32021a6c3b1a4d18fbae4ff20856d557d8dc7b81ba2a544",
   "https://raw.githubusercontent.com/GrandpaNiuu/cn-direct-rules/main/dist/rule-set/cn.list": "6e33ab0c17debf3e7aafbe7e61acea46a107e7a2d2c81d999c988899e79bf4be",
   "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt": "16e873a2aeb009d3ca9eca2cf0f0e69dcf2b226285f1ca281b9956dcb651c93e",
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/apple.list": "ac1eed15f575cd149ed16c6c4e8caac33e1a6bc37c94a9559320d82830cf6e87",
-  "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list": "53668d14df686106872776869199245c431523d447489b428b25fc8e8db47a44",
-  "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list": "3dc90b7171f2d29bfaa70cd6674c2fd0dcc811a7872f7d9b12f3665758e361df",
+  "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/proxy.list": "54ae2f9adb004e6bd319b66f6c15f16aac9877dadbf90161d8e333ec44fe2eef",
+  "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/reject.list": "b7f73e4b3821112515cced8a370b25dcb3027942f3bf38191c66408722465793",
   "https://raw.githubusercontent.com/Vincent-Loeng/shadowrocket-rules/release/telegramcidr.list": "ba7702ef41dfb3fef3d9c1181f216bb6daae8f75a362dbb1dee1da406156c14c",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Advertising/Advertising.list": "632c0e509457a1c08be37b2e4a47a28b618ab67a4f6d7f3b4af305fc21facff7",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Amazon/Amazon.list": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
@@ -37,6 +37,6 @@
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/TikTok/TikTok.list": "94262918311e66c8a3bcf5a65173ff0c4e1ceaa29e24644acafadc127121a295",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Twitter/Twitter.list": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
   "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
-  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "bdedc70166b18d4cf34777ca5e0e1c35b8c6ad22f4c448d2a7446ca06b96c1fc",
+  "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/rule/Global.list": "3b32808f62188972df4374e33d0590d42604b3f6dad99f7177b70052050fb5a1",
   "https://raw.githubusercontent.com/huijingfei/Shadowrocket-Rules/main/sr_app_ad.module": "43d6559fa9932ba0884d1617a18f6c5359c418c1b93f1a15bf243b8e589b3959"
 }
