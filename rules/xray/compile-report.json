@@ -2,7 +2,7 @@
   "format": "Xray GeoSiteList / GeoIPList protobuf",
   "base_geosite": "geosite.dat",
   "base_geoip": "geoip-lite.dat",
-  "base_geosite_categories": 1584,
+  "base_geosite_categories": 1587,
   "base_geoip_categories": 22,
   "added_geosite_categories": [
     "gr-reject",
@@ -17,28 +17,28 @@
     "gr-ai",
     "gr-proxy"
   ],
-  "source_rule_count": 401085,
-  "compiled_rule_count": 401071,
+  "source_rule_count": 401280,
+  "compiled_rule_count": 401266,
   "ignored_rule_count": 11,
   "ignored_by_type": {
     "IP-ASN": 11
   },
-  "geosite_size_bytes": 16519606,
-  "geoip_size_bytes": 2359451,
-  "geosite_sha256": "6eb2f2681ebe3f8afb077d8663b522aa887f7f1c3ab34262c47d42fc5b381c0c",
-  "geoip_sha256": "20abb7e7f2b7dcaa5b4d7e26f8c7138130b3cff992b53466409a9d63ac687f0c",
+  "geosite_size_bytes": 16531126,
+  "geoip_size_bytes": 2359797,
+  "geosite_sha256": "46c2d031b704e9ba93a1f18ffdac62006e97a613eb4ca67b8b8226b0612631cc",
+  "geoip_sha256": "c00c71b6f563ef0d86fbf4a86258a5d7a954d2b2ddcceb073ff065591511bf0d",
   "categories": {
     "gr-reject": {
       "source": "rules/refactor/reject.list",
-      "source_rule_count": 224233,
-      "domain_rule_count": 223672,
+      "source_rule_count": 224427,
+      "domain_rule_count": 223866,
       "domain_by_type": {
         "0": 278,
-        "2": 222733,
+        "2": 222927,
         "3": 661
       },
       "ip_cidr_count": 561,
-      "compiled_rule_count": 224233,
+      "compiled_rule_count": 224427,
       "ignored_rule_count": 0,
       "ignored_by_type": {},
       "ignored_rules": []
@@ -98,25 +98,25 @@
     },
     "gr-proxy": {
       "source": "rules/refactor/proxy.list",
-      "source_rule_count": 50705,
-      "domain_rule_count": 50569,
+      "source_rule_count": 50706,
+      "domain_rule_count": 50570,
       "domain_by_type": {
         "0": 38,
-        "2": 48641,
+        "2": 48642,
         "3": 1890
       },
       "ip_cidr_count": 128,
-      "compiled_rule_count": 50697,
+      "compiled_rule_count": 50698,
       "ignored_rule_count": 5,
       "ignored_by_type": {
         "IP-ASN": 5
       },
       "ignored_rules": [
-        "rules/refactor/proxy.list:50571: IP-ASN,211157,no-resolve",
-        "rules/refactor/proxy.list:50572: IP-ASN,44907,no-resolve",
-        "rules/refactor/proxy.list:50573: IP-ASN,59930,no-resolve",
-        "rules/refactor/proxy.list:50574: IP-ASN,62014,no-resolve",
-        "rules/refactor/proxy.list:50575: IP-ASN,62041,no-resolve"
+        "rules/refactor/proxy.list:50572: IP-ASN,211157,no-resolve",
+        "rules/refactor/proxy.list:50573: IP-ASN,44907,no-resolve",
+        "rules/refactor/proxy.list:50574: IP-ASN,59930,no-resolve",
+        "rules/refactor/proxy.list:50575: IP-ASN,62014,no-resolve",
+        "rules/refactor/proxy.list:50576: IP-ASN,62041,no-resolve"
       ]
     }
   }
